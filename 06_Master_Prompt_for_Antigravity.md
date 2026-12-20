@@ -10,6 +10,8 @@ First, read every document in this package, in particular:
 - `04_UI_UX_and_Google_Stitch_Workflow.md`
 - `05_Documentation_Deliverables_and_Approval_Gates.md`
 - `07_Open_Source_and_Existing_Product_Landscape.md`
+- `08_Native_UI_Interface_Research_Focus.md`
+- `09_Deferred_Expansion_Charter_Claude_and_Codex.md` (inactive until triggered by: *“Let's look for Claude and Codex as well.”*)
 
 Treat them as one coherent package. If you find contradictions, list them and recommend a resolution rather than silently choosing one.
 
@@ -83,11 +85,11 @@ No implementation begins until the user and ChatGPT have reviewed the discovery 
 
 
 
-## Mandatory product research focus: native graphical interfaces
+## Mandatory product research focus: Antigravity standalone Chat (Windows)
 
-Keep the primary product and market research centred on:
-- Google Antigravity standalone Chat UI (first integration target).
-- Claude native desktop experience and Claude Code UI (treat these as distinct surfaces).
-- OpenAI Codex app / ChatGPT desktop agent interface.
+Keep the active primary product and market research centred on:
+- **Google Antigravity standalone Chat UI on Windows** (the sole active integration target).
 
-Study the real screens and workflows: navigation, conversations, prompt composer, model/mode selection, context indicators, usage/quota visibility, task/agent status, approvals and permissions, diffs/review, history, notifications, settings, errors and recovery. The product should complement these native apps, not replace them. CLI/API/IDE/log research is secondary and should be included only to assess data access or feasibility. Do not make a CLI-first product recommendation. Follow `08_Native_UI_Interface_Research_Focus.md`.
+**Deferred scope:** Claude (Claude Desktop / Claude Code UI) and OpenAI Codex are **explicitly excluded** from active research, requirements, and MVP. Do not research or design for them unless the user says: **“Let's look for Claude and Codex as well.”** (See `09_Deferred_Expansion_Charter_Claude_and_Codex.md`.)
+
+Study the real Antigravity standalone Chat screens and workflows: navigation, conversations, prompt composer, model/mode selection, context indicators, usage/quota visibility, task/agent status, approvals and permissions, diffs/review, history, notifications, settings, errors and recovery. The product should complement this native app, not replace it. CLI/API/IDE/log research is secondary and should be included only to assess data access or feasibility. Do not make a CLI-first product recommendation. Follow `08_Native_UI_Interface_Research_Focus.md`.

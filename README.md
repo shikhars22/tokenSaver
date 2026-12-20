@@ -14,6 +14,8 @@
 5. `04_UI_UX_and_Google_Stitch_Workflow.md` — UI/UX discovery and iterative Stitch workflow.
 6. `05_Documentation_Deliverables_and_Approval_Gates.md` — build-ready documentation and approval gates.
 7. `06_Master_Prompt_for_Antigravity.md` — copy/paste kickoff prompt that enforces the sequence.
+8. `08_Native_UI_Interface_Research_Focus.md` — native UI interface research focus (Antigravity standalone Chat active; Claude/Codex deferred).
+9. `09_Deferred_Expansion_Charter_Claude_and_Codex.md` — deferred expansion charter (activated when the user says: *"Let's look for Claude and Codex as well."*).
 
 ## Contents
 
@@ -25,6 +27,8 @@
 6. `05_Documentation_Deliverables_and_Approval_Gates.md` — documentation package and approvals.
 7. `06_Master_Prompt_for_Antigravity.md` — kickoff prompt.
 8. `07_Open_Source_and_Existing_Product_Landscape.md` — free/open-source project evaluation.
+9. `08_Native_UI_Interface_Research_Focus.md` — native UI interface research focus (Antigravity standalone Chat active; Claude/Codex deferred).
+10. `09_Deferred_Expansion_Charter_Claude_and_Codex.md` — deferred expansion charter (activated when the user says: *"Let's look for Claude and Codex as well."*).
 
 
 ## Instructions
@@ -38,7 +42,8 @@
 
 ## Important constraints
 
-- First integration target: Antigravity standalone Chat on Windows.
+- **Active scope (MVP & current discovery):** **Google Antigravity standalone Chat on Windows only.**
+- **Deferred scope:** Claude (Claude Desktop / Claude Code) and OpenAI Codex are **explicitly excluded** from current research, requirements, and MVP. They are held in `09_Deferred_Expansion_Charter_Claude_and_Codex.md` and are activated only when the user says: **“Let's look for Claude and Codex as well.”**
 - The product must not assume undocumented/private APIs, prompt interception, conversation events, quota endpoints, or MCP App support.
 - Distinguish measured usage, estimated usage, subscription quota units, token counts, and actual API spend.
 - Local-first architecture and low recurring cost are preferred.
@@ -48,4 +53,4 @@
 
 ## Additional UI research focus
 
-Read `08_Native_UI_Interface_Research_Focus.md`. The primary research surfaces are Antigravity standalone Chat, Claude's native desktop / Claude Code interfaces, and the Codex app. Keep CLI and API research secondary; do not let it displace native graphical-interface research.
+Read `08_Native_UI_Interface_Research_Focus.md`. The **active** primary research surface is **Google Antigravity standalone Chat on Windows**. Keep CLI and API research secondary; do not let it displace native graphical-interface research. Claude and Codex surfaces are deferred to `09_Deferred_Expansion_Charter_Claude_and_Codex.md`.

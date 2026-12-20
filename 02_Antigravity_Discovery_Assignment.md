@@ -101,7 +101,7 @@ Recommend one architecture, but explain trade-offs and rejected alternatives.
 
 ## 4. Integration capability matrix
 
-For each candidate integration (Antigravity, Claude, ChatGPT, Gemini, OpenAI API, Anthropic API, Gemini API, MCP, LangGraph, n8n, and others you consider relevant), assess:
+For the active MVP integration (**Google Antigravity standalone Chat on Windows**, plus any secondary Antigravity/Gemini/MCP/local-telemetry paths needed to support it; Claude and Codex integrations are deferred per `09_Deferred_Expansion_Charter_Claude_and_Codex.md`), assess:
 
 - Usage collection.
 - Quota visibility.

@@ -112,7 +112,7 @@ The dashboard provides historical insight, analysis, configuration, and recommen
 - Consumption attribution: coding, debugging, repository scans, planning, tool calls, long context, repeated conversations, research, and background work, but only where evidence supports the classification.
 - Productivity indicators: cost/tokens per completed task, iterations per task, rework frequency, and time-to-completion where measurable.
 - Recommendations and action centre.
-- Universal AI activity timeline, aggregating supported integrations such as Antigravity, ChatGPT, Claude, LangGraph, n8n, and other systems when instrumentation exists.
+- Antigravity activity timeline for standalone Chat on Windows (multi-provider aggregation for Claude, Codex, ChatGPT, LangGraph, n8n, etc. is deferred per `09_Deferred_Expansion_Charter_Claude_and_Codex.md`).
 - Integration health monitor: connection, last sync, collector status, compatibility, and stale data.
 - Export and backup options to be evaluated.
 
@@ -167,7 +167,7 @@ Use a modular connector architecture:
 
 Potential integration families:
 
-- AI assistants: Antigravity, Claude Desktop, ChatGPT, Gemini, and other assistant platforms.
+- Active MVP target: **Google Antigravity standalone Chat on Windows**. (Other assistants such as Claude Desktop, Claude Code, and OpenAI Codex are explicitly excluded from MVP and deferred to `09_Deferred_Expansion_Charter_Claude_and_Codex.md`.)
 - Model APIs: OpenAI, Anthropic, Gemini, Azure OpenAI, and compatible endpoints.
 - Agent frameworks: LangGraph, CrewAI, AutoGen, n8n, Semantic Kernel, and custom MCP agents.
 - Observability/protocols: MCP, OpenTelemetry, provider usage APIs, webhooks, and local collectors.
@@ -320,6 +320,8 @@ These are research questions and must be verified.
 
 
 
-## Provisional target-surface priority (to be validated in Phase 0)
+## Active target-surface scope (Antigravity only)
 
-Primary user-facing ecosystems: **Google Antigravity standalone Chat, Claude native desktop / Claude Code, and OpenAI Codex app**. Antigravity standalone Chat is the first integration target. Claude Desktop and Claude Code must be treated separately; Codex app and Codex CLI must also be treated separately. The intended companion should work alongside these graphical applications. CLI, IDE and API integrations are secondary unless research demonstrates they are necessary for reliable, safe data collection. These priorities are provisional and must evolve through the market research in document 00 and the interface research in document 08.
+Active primary ecosystem: **Google Antigravity standalone Chat on Windows only**. The intended companion should work alongside this graphical application. CLI, IDE and API integrations are secondary unless research demonstrates they are necessary for reliable, safe data collection.
+
+**Explicitly excluded from current requirements & MVP:** Claude (Claude Desktop / Claude Code) and OpenAI Codex are deferred to `09_Deferred_Expansion_Charter_Claude_and_Codex.md` and will only be added when the user says: **“Let's look for Claude and Codex as well.”**

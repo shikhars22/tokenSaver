@@ -1,11 +1,13 @@
 # 00 — Product Manager Market Research & Problem Discovery
 
 
-## Primary market-research focus: Antigravity, Claude and Codex graphical interfaces
+## Primary market-research focus: Antigravity standalone Chat graphical interface (Windows)
 
-The research priority is the actual graphical user experience of Google Antigravity standalone Chat, Claude's native desktop / Claude Code interfaces, and the OpenAI Codex app. Do not make this a CLI-first or generic LLM observability study. Separate products and surfaces carefully, especially Claude Desktop vs Claude Code and Antigravity standalone Chat vs IDE/CLI. Study native navigation, prompt composition, context indicators, quota visibility, agent status, permissions, task review, history, settings, notifications and failure/recovery flows. See `08_Native_UI_Interface_Research_Focus.md` for the detailed research charter and required deliverables.
+The active research priority is the actual graphical user experience of **Google Antigravity standalone Chat on Windows**. Do not make this a CLI-first or generic LLM observability study. Separate Antigravity standalone Chat from its IDE/CLI surfaces carefully. Study native navigation, prompt composition, context indicators, quota visibility, agent status, permissions, task review, history, settings, notifications and failure/recovery flows. See `08_Native_UI_Interface_Research_Focus.md` for the detailed research charter and required deliverables.
 
-CLI, API, logs and IDE extensions are secondary evidence or possible technical integration mechanisms—not the primary product experience. Market findings and the product opportunity statement must be grounded in the three target interfaces.
+**Deferred scope:** Claude (Claude Desktop / Claude Code) and OpenAI Codex are **explicitly excluded** from active Phase 0 research, requirements, and MVP. They are preserved in `09_Deferred_Expansion_Charter_Claude_and_Codex.md` and will only be researched when the user says: **“Let's look for Claude and Codex as well.”**
+
+CLI, API, logs and IDE extensions are secondary evidence or possible technical integration mechanisms—not the primary product experience. Market findings and the product opportunity statement must be grounded in Google Antigravity standalone Chat on Windows.
 
 **Product:** AI Usage Guardian (working name)  
 **Document status:** Mandatory Phase 0 assignment — execute before revising requirements  
@@ -44,7 +46,7 @@ Investigate at least these possible segments, but allow research to identify oth
 1. Individual developers using AI coding assistants heavily.
 2. Vibe coders, solo builders and indie hackers.
 3. Technical leads / engineering managers responsible for AI tooling budgets or productivity.
-4. AI power users who subscribe to several assistants (Antigravity, Claude, ChatGPT, Gemini, Cursor, Codex, Copilot, etc.).
+4. AI power users who subscribe to Antigravity and other AI assistants (note: multi-provider Claude/Codex expansion is deferred per `09_Deferred_Expansion_Charter_Claude_and_Codex.md`).
 5. Teams / organizations needing governance, observability, privacy and spend controls.
 6. Non-developer knowledge workers using subscription-based AI assistants.
 7. Developers using API-based LLM applications and agent frameworks.
@@ -110,7 +112,7 @@ Do not infer capability from marketing copy alone. Check official docs, release 
 ### D. Community research: Reddit, Quora and other forums
 
 Search relevant communities, including (not limited to):
-- Reddit: r/google_antigravity, r/AntigravityGoogle, r/ClaudeAI, r/ClaudeCode, r/ChatGPT, r/Cursor, r/GithubCopilot, r/LocalLLaMA, r/AI_Agents, r/vibecoding, r/PromptEngineering, r/developersIndia.
+- Reddit: r/google_antigravity, r/AntigravityGoogle, r/vibecoding, r/PromptEngineering, r/AI_Agents, r/LocalLLaMA, r/developersIndia (and general AI quota discussions; dedicated Claude/Codex research is deferred per `09_Deferred_Expansion_Charter_Claude_and_Codex.md`).
 - Quora: relevant questions on AI coding assistant limits, prompt engineering, token usage, AI subscriptions, context windows and agent productivity.
 - Hacker News, GitHub Issues/Discussions, product forums, provider community forums and public Discord/forum archives when accessible without login or restriction.
 

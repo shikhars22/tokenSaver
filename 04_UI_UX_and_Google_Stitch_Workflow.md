@@ -67,4 +67,4 @@ Do not claim a mockup is implemented functionality.
 
 ## Primary reference interfaces
 
-The design research must primarily benchmark Antigravity standalone Chat, Claude's native desktop / Claude Code interfaces, and the Codex app. Capture and compare their actual graphical workflows before designing the companion widget and dashboard. CLI status lines are not substitutes for native-interface research. Keep each product surface distinct and document OS/version/date for every screenshot or video reference.
+The design research must primarily benchmark **Google Antigravity standalone Chat on Windows**. Capture and document its actual graphical workflows before designing the companion widget and dashboard. CLI status lines are not substitutes for native-interface research. Document OS/version/date for every screenshot or video reference. (Benchmarking Claude and Codex interfaces is deferred per `09_Deferred_Expansion_Charter_Claude_and_Codex.md`.)
