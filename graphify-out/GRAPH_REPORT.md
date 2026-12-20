@@ -1,7 +1,7 @@
 # Graph Report - tokenSaver  (2026-12-20)
 
 ## Corpus Check
-- 18 files · ~32,704 words
+- 18 files · ~33,702 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -59,16 +59,16 @@
 10. `AI Usage Guardian Discovery Package (README)` - 9 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Security hardening: localhost auth, Host/Origin allowlist, server-side RBAC, and` --uses--> `Role`  [INFERRED]
-  backend\app\security.py → backend\app\models.py
-- `Write session token for local Windows tray IPC.` --uses--> `Role`  [INFERRED]
-  backend\app\security.py → backend\app\models.py
-- `Return 403 JSONResponse on missing/untrusted Host or untrusted Origin.` --uses--> `Role`  [INFERRED]
-  backend\app\security.py → backend\app\models.py
-- `Verify per-session bearer token against server-side role registry.` --uses--> `Role`  [INFERRED]
-  backend\app\security.py → backend\app\models.py
-- `Enforce RBAC permission matrix.` --uses--> `Role`  [INFERRED]
-  backend\app\security.py → backend\app\models.py
+- `Role` --uses--> `Security hardening: localhost auth, Host/Origin allowlist, server-side RBAC, and`  [INFERRED]
+  backend\app\models.py → backend\app\security.py
+- `Role` --uses--> `Write session token for local Windows tray IPC.`  [INFERRED]
+  backend\app\models.py → backend\app\security.py
+- `Role` --uses--> `Return 403 JSONResponse on missing/untrusted Host or untrusted Origin.`  [INFERRED]
+  backend\app\models.py → backend\app\security.py
+- `Role` --uses--> `Verify per-session bearer token against server-side role registry.`  [INFERRED]
+  backend\app\models.py → backend\app\security.py
+- `Role` --uses--> `Enforce RBAC permission matrix.`  [INFERRED]
+  backend\app\models.py → backend\app\security.py
 
 ## Hyperedges (group relationships)
 - **Three Primary Native Graphical Interfaces** — 08_native_ui_interface_research_focus_antigravity_standalone_chat, 08_native_ui_interface_research_focus_claude_surfaces, 08_native_ui_interface_research_focus_codex_app [EXTRACTED 1.00]
