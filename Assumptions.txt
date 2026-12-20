@@ -1,0 +1,10 @@
+1. Active scope is limited to Google Antigravity standalone Chat on Windows only.
+2. Claude (Claude Desktop, Claude Code) and OpenAI Codex are excluded until explicitly triggered via "Let's look for Claude and Codex as well."
+3. Phase 0 discovery prioritizes the Google AI Pro account over other account tiers.
+4. Discovery and planning must stay read-only and discovery-only (no application code, package installs, or quota-consuming tests) until requirements and gates are approved.
+5. All project files, skills, and logs reside inside the `tokenSaver` project directory (with camelCase used for newly created subfolders/files such as `stageOneResearch/`, `promptLogs/`, and `mockups/`).
+6. All prompts are logged to `tokenSaver/promptLogs/runningPrompts.txt` for ongoing analysis.
+7. Existing `00`–`09` Markdown files and `README.md` remain the baseline discovery package alongside the newly added subfolders.
+8. Antigravity 2.4 with the 2.0 chat-window interface is the primary working environment, with minimal IDE usage.
+9. Automated testing (with simulated providers) and Google Stitch UI/UX review are required before implementation.
+10. External second-opinion reviews (such as ChatGPT or Perplexity) are used to challenge findings before locking requirements.

@@ -1,0 +1,12 @@
+# Running Prompt Log (tokenSaver)
+
+[2026-12-20T20:16:26+05:30] Brainstorm kickoff: act as participant, review ChatGPT note-down docs, estimate token cost/remaining prompts.
+[2026-12-20T20:19:50+05:30] Check Antigravity usage/tokens left, graphify tokenSaver folder, create GitHub repo, upload folder.
+[2026-12-20T20:24:09+05:30] Create solution-development-lifecycle skill with formalized UAT and autonomous SDLC workflow.
+[2026-12-20T20:25:41+05:30] Scope active discovery to Antigravity standalone Chat on Windows only; defer Claude and Codex to 09_Deferred_Expansion_Charter_Claude_and_Codex.md; create final ZIP.
+[2026-12-20T20:26:50+05:30] Automatically save new skills in user GitHub folder via workspace rule.
+[2026-12-20T20:30:39+05:30] Store skills inside project's own skills/ subfolder (tokenSaver/skills/) and update rule/skill.
+[2026-12-20T20:34:45+05:30] Explain reason for zip folder creation.
+[2026-12-20T20:35:22+05:30] Provide numbered list of next steps.
+[2026-12-20T20:36:40+05:30] Present initial plan and clarification questions before beginning.
+[2026-12-20T20:40:49+05:30] Organize tokenSaver with camelCase subfolders, prioritize AI Pro for Phase 0, draft Stage 1 outline with mockup placeholders, log prompts, and analyze Antigravity 2.4 / 2.0 chat-window folder structure.
