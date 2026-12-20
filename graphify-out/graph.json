@@ -76,6 +76,1059 @@
   },
   "nodes": [
     {
+      "label": "main.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L1",
+      "id": "backend_app_main_py",
+      "community": 0,
+      "norm_label": "main.py"
+    },
+    {
+      "label": "create_app()",
+      "file_type": "code",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L44",
+      "id": "main_create_app",
+      "community": 8,
+      "norm_label": "create_app()"
+    },
+    {
+      "label": "FastAPI local-first backend for AI Quota Saver.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L1",
+      "id": "main_rationale_1",
+      "community": 0,
+      "norm_label": "fastapi local-first backend for ai quota saver."
+    },
+    {
+      "label": "models.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L1",
+      "id": "backend_app_models_py",
+      "community": 0,
+      "norm_label": "models.py"
+    },
+    {
+      "label": "DataNature",
+      "file_type": "code",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L11",
+      "id": "models_datanature",
+      "community": 5,
+      "norm_label": "datanature"
+    },
+    {
+      "label": "str",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "str",
+      "community": 1,
+      "norm_label": "str"
+    },
+    {
+      "label": "Enum",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "enum",
+      "community": 1,
+      "norm_label": "enum"
+    },
+    {
+      "label": "Role",
+      "file_type": "code",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L18",
+      "id": "models_role",
+      "community": 1,
+      "norm_label": "role"
+    },
+    {
+      "label": "CoverageInfo",
+      "file_type": "code",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L25",
+      "id": "models_coverageinfo",
+      "community": 1,
+      "norm_label": "coverageinfo"
+    },
+    {
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "basemodel",
+      "community": 0,
+      "norm_label": "basemodel"
+    },
+    {
+      "label": "QuotaBucket",
+      "file_type": "code",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L34",
+      "id": "models_quotabucket",
+      "community": 5,
+      "norm_label": "quotabucket"
+    },
+    {
+      "label": "QuotaOverview",
+      "file_type": "code",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L43",
+      "id": "models_quotaoverview",
+      "community": 0,
+      "norm_label": "quotaoverview"
+    },
+    {
+      "label": "ConversationRecord",
+      "file_type": "code",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L60",
+      "id": "models_conversationrecord",
+      "community": 0,
+      "norm_label": "conversationrecord"
+    },
+    {
+      "label": "ManualSnapshotRequest",
+      "file_type": "code",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L74",
+      "id": "models_manualsnapshotrequest",
+      "community": 0,
+      "norm_label": "manualsnapshotrequest"
+    },
+    {
+      "label": "WhatIfRequest",
+      "file_type": "code",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L81",
+      "id": "models_whatifrequest",
+      "community": 0,
+      "norm_label": "whatifrequest"
+    },
+    {
+      "label": "WhatIfResponse",
+      "file_type": "code",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L88",
+      "id": "models_whatifresponse",
+      "community": 0,
+      "norm_label": "whatifresponse"
+    },
+    {
+      "label": "PromptOptimizeRequest",
+      "file_type": "code",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L98",
+      "id": "models_promptoptimizerequest",
+      "community": 0,
+      "norm_label": "promptoptimizerequest"
+    },
+    {
+      "label": "PromptOptimizeResponse",
+      "file_type": "code",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L103",
+      "id": "models_promptoptimizeresponse",
+      "community": 0,
+      "norm_label": "promptoptimizeresponse"
+    },
+    {
+      "label": "Domain models for AI Quota Saver with strict provenance and unit separation.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L1",
+      "id": "models_rationale_1",
+      "community": 0,
+      "norm_label": "domain models for ai quota saver with strict provenance and unit separation."
+    },
+    {
+      "label": "security.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L1",
+      "id": "backend_app_security_py",
+      "community": 0,
+      "norm_label": "security.py"
+    },
+    {
+      "label": "write_session_token_file()",
+      "file_type": "code",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L46",
+      "id": "security_write_session_token_file",
+      "community": 8,
+      "norm_label": "write_session_token_file()"
+    },
+    {
+      "label": "redact_secrets()",
+      "file_type": "code",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L53",
+      "id": "security_redact_secrets",
+      "community": 1,
+      "norm_label": "redact_secrets()"
+    },
+    {
+      "label": "_extract_host()",
+      "file_type": "code",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L63",
+      "id": "security_extract_host",
+      "community": 0,
+      "norm_label": "_extract_host()"
+    },
+    {
+      "label": "check_host_and_origin()",
+      "file_type": "code",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L71",
+      "id": "security_check_host_and_origin",
+      "community": 0,
+      "norm_label": "check_host_and_origin()"
+    },
+    {
+      "label": "require_auth()",
+      "file_type": "code",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L85",
+      "id": "security_require_auth",
+      "community": 0,
+      "norm_label": "require_auth()"
+    },
+    {
+      "label": "require_permission()",
+      "file_type": "code",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L96",
+      "id": "security_require_permission",
+      "community": 0,
+      "norm_label": "require_permission()"
+    },
+    {
+      "label": "contains_banned_endpoint()",
+      "file_type": "code",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L105",
+      "id": "security_contains_banned_endpoint",
+      "community": 4,
+      "norm_label": "contains_banned_endpoint()"
+    },
+    {
+      "label": "Security hardening: localhost auth, Host/Origin allowlist, server-side RBAC, and",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L1",
+      "id": "security_rationale_1",
+      "community": 0,
+      "norm_label": "security hardening: localhost auth, host/origin allowlist, server-side rbac, and"
+    },
+    {
+      "label": "Write session token for local Windows tray IPC.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L47",
+      "id": "security_rationale_47",
+      "community": 8,
+      "norm_label": "write session token for local windows tray ipc."
+    },
+    {
+      "label": "Scrub API keys, bearer tokens, and secret assignments from strings/logs.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L54",
+      "id": "security_rationale_54",
+      "community": 1,
+      "norm_label": "scrub api keys, bearer tokens, and secret assignments from strings/logs."
+    },
+    {
+      "label": "Return 403 JSONResponse on missing/untrusted Host or untrusted Origin.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L72",
+      "id": "security_rationale_72",
+      "community": 0,
+      "norm_label": "return 403 jsonresponse on missing/untrusted host or untrusted origin."
+    },
+    {
+      "label": "Verify per-session bearer token against server-side role registry.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L86",
+      "id": "security_rationale_86",
+      "community": 0,
+      "norm_label": "verify per-session bearer token against server-side role registry."
+    },
+    {
+      "label": "Enforce RBAC permission matrix.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L97",
+      "id": "security_rationale_97",
+      "community": 0,
+      "norm_label": "enforce rbac permission matrix."
+    },
+    {
+      "label": "Static guard helper for CI: detect unconditionally prohibited endpoints.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L106",
+      "id": "security_rationale_106",
+      "community": 4,
+      "norm_label": "static guard helper for ci: detect unconditionally prohibited endpoints."
+    },
+    {
+      "label": "storage.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L1",
+      "id": "backend_app_storage_py",
+      "community": 0,
+      "norm_label": "storage.py"
+    },
+    {
+      "label": "LocalStorage",
+      "file_type": "code",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L15",
+      "id": "storage_localstorage",
+      "community": 1,
+      "norm_label": "localstorage"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L18",
+      "id": "storage_localstorage_init",
+      "community": 1,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": "_connect()",
+      "file_type": "code",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L24",
+      "id": "storage_connect",
+      "community": 1,
+      "norm_label": "_connect()"
+    },
+    {
+      "label": "._init_schema()",
+      "file_type": "code",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L35",
+      "id": "storage_localstorage_init_schema",
+      "community": 1,
+      "norm_label": "._init_schema()"
+    },
+    {
+      "label": ".save_manual_snapshot()",
+      "file_type": "code",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L85",
+      "id": "storage_localstorage_save_manual_snapshot",
+      "community": 1,
+      "norm_label": ".save_manual_snapshot()"
+    },
+    {
+      "label": ".get_latest_snapshot()",
+      "file_type": "code",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L106",
+      "id": "storage_localstorage_get_latest_snapshot",
+      "community": 1,
+      "norm_label": ".get_latest_snapshot()"
+    },
+    {
+      "label": ".upsert_usage_steps_batch()",
+      "file_type": "code",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L111",
+      "id": "storage_localstorage_upsert_usage_steps_batch",
+      "community": 1,
+      "norm_label": ".upsert_usage_steps_batch()"
+    },
+    {
+      "label": ".upsert_conversation_meta()",
+      "file_type": "code",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L130",
+      "id": "storage_localstorage_upsert_conversation_meta",
+      "community": 1,
+      "norm_label": ".upsert_conversation_meta()"
+    },
+    {
+      "label": ".get_token_totals()",
+      "file_type": "code",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L151",
+      "id": "storage_localstorage_get_token_totals",
+      "community": 1,
+      "norm_label": ".get_token_totals()"
+    },
+    {
+      "label": ".list_conversations()",
+      "file_type": "code",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L164",
+      "id": "storage_localstorage_list_conversations",
+      "community": 1,
+      "norm_label": ".list_conversations()"
+    },
+    {
+      "label": ".log_audit()",
+      "file_type": "code",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L203",
+      "id": "storage_localstorage_log_audit",
+      "community": 1,
+      "norm_label": ".log_audit()"
+    },
+    {
+      "label": ".wipe_all_data()",
+      "file_type": "code",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L211",
+      "id": "storage_localstorage_wipe_all_data",
+      "community": 1,
+      "norm_label": ".wipe_all_data()"
+    },
+    {
+      "label": "Local SQLite WAL storage for AI Quota Saver with proper connection closing.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L1",
+      "id": "storage_rationale_1",
+      "community": 0,
+      "norm_label": "local sqlite wal storage for ai quota saver with proper connection closing."
+    },
+    {
+      "label": "Thread-safe SQLite WAL store for snapshots, redacted token events, and audit log",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L16",
+      "id": "storage_rationale_16",
+      "community": 0,
+      "norm_label": "thread-safe sqlite wal store for snapshots, redacted token events, and audit log"
+    },
+    {
+      "label": "agy_cli_adapter.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L1",
+      "id": "backend_app_adapters_agy_cli_adapter_py",
+      "community": 5,
+      "norm_label": "agy_cli_adapter.py"
+    },
+    {
+      "label": "AgyCliAdapter",
+      "file_type": "code",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L12",
+      "id": "agy_cli_adapter_agycliadapter",
+      "community": 5,
+      "norm_label": "agycliadapter"
+    },
+    {
+      "label": ".find_binary()",
+      "file_type": "code",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L18",
+      "id": "agy_cli_adapter_agycliadapter_find_binary",
+      "community": 5,
+      "norm_label": ".find_binary()"
+    },
+    {
+      "label": "_parse_pct()",
+      "file_type": "code",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L22",
+      "id": "agy_cli_adapter_parse_pct",
+      "community": 5,
+      "norm_label": "_parse_pct()"
+    },
+    {
+      "label": ".fetch_quota_buckets()",
+      "file_type": "code",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L29",
+      "id": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
+      "community": 5,
+      "norm_label": ".fetch_quota_buckets()"
+    },
+    {
+      "label": "Hardened optional adapter for official `agy usage --json` CLI.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L1",
+      "id": "agy_cli_adapter_rationale_1",
+      "community": 5,
+      "norm_label": "hardened optional adapter for official `agy usage --json` cli."
+    },
+    {
+      "label": "Runs `agy usage --json` with strict subprocess hardening and graceful fallback.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L13",
+      "id": "agy_cli_adapter_rationale_13",
+      "community": 5,
+      "norm_label": "runs `agy usage --json` with strict subprocess hardening and graceful fallback."
+    },
+    {
+      "label": "Return (agy_available, five_hour_bucket, weekly_bucket, warning).",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L30",
+      "id": "agy_cli_adapter_rationale_30",
+      "community": 5,
+      "norm_label": "return (agy_available, five_hour_bucket, weekly_bucket, warning)."
+    },
+    {
+      "label": "transcript_adapter.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L1",
+      "id": "backend_app_adapters_transcript_adapter_py",
+      "community": 0,
+      "norm_label": "transcript_adapter.py"
+    },
+    {
+      "label": "SchemaDriftError",
+      "file_type": "code",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L15",
+      "id": "transcript_adapter_schemadrifterror",
+      "community": 1,
+      "norm_label": "schemadrifterror"
+    },
+    {
+      "label": "Exception",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "exception",
+      "community": 1,
+      "norm_label": "exception"
+    },
+    {
+      "label": "AntigravityTranscriptAdapter",
+      "file_type": "code",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L19",
+      "id": "transcript_adapter_antigravitytranscriptadapter",
+      "community": 1,
+      "norm_label": "antigravitytranscriptadapter"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L22",
+      "id": "transcript_adapter_antigravitytranscriptadapter_init",
+      "community": 1,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".compute_coverage()",
+      "file_type": "code",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L27",
+      "id": "transcript_adapter_antigravitytranscriptadapter_compute_coverage",
+      "community": 1,
+      "norm_label": ".compute_coverage()"
+    },
+    {
+      "label": "._read_titles_readonly()",
+      "file_type": "code",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L54",
+      "id": "transcript_adapter_antigravitytranscriptadapter_read_titles_readonly",
+      "community": 1,
+      "norm_label": "._read_titles_readonly()"
+    },
+    {
+      "label": ".sync_to_storage()",
+      "file_type": "code",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L70",
+      "id": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "community": 1,
+      "norm_label": ".sync_to_storage()"
+    },
+    {
+      "label": "Read-only, version-guarded adapter for Antigravity local files with streaming &",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L1",
+      "id": "transcript_adapter_rationale_1",
+      "community": 0,
+      "norm_label": "read-only, version-guarded adapter for antigravity local files with streaming &"
+    },
+    {
+      "label": "Raised when local Antigravity transcript schema drifts unexpectedly.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L16",
+      "id": "transcript_adapter_rationale_16",
+      "community": 1,
+      "norm_label": "raised when local antigravity transcript schema drifts unexpectedly."
+    },
+    {
+      "label": "Safely ingests token/model metadata from ~/.gemini/antigravity without storing r",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L20",
+      "id": "transcript_adapter_rationale_20",
+      "community": 1,
+      "norm_label": "safely ingests token/model metadata from ~/.gemini/antigravity without storing r"
+    },
+    {
+      "label": "Stream transcript.jsonl and commit atomically per conversation; trip circuit bre",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L71",
+      "id": "transcript_adapter_rationale_71",
+      "community": 1,
+      "norm_label": "stream transcript.jsonl and commit atomically per conversation; trip circuit bre"
+    },
+    {
+      "label": "optimizer.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\services\\optimizer.py",
+      "source_location": "L1",
+      "id": "backend_app_services_optimizer_py",
+      "community": 0,
+      "norm_label": "optimizer.py"
+    },
+    {
+      "label": "optimize_prompt()",
+      "file_type": "code",
+      "source_file": "backend\\app\\services\\optimizer.py",
+      "source_location": "L11",
+      "id": "optimizer_optimize_prompt",
+      "community": 0,
+      "norm_label": "optimize_prompt()"
+    },
+    {
+      "label": "Goal-First Prompt Optimizer (Capability C) \u2014 no silent submission, simple-task b",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\services\\optimizer.py",
+      "source_location": "L1",
+      "id": "optimizer_rationale_1",
+      "community": 0,
+      "norm_label": "goal-first prompt optimizer (capability c) \u2014 no silent submission, simple-task b"
+    },
+    {
+      "label": "simulator.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\services\\simulator.py",
+      "source_location": "L1",
+      "id": "backend_app_services_simulator_py",
+      "community": 0,
+      "norm_label": "simulator.py"
+    },
+    {
+      "label": "simulate_workload()",
+      "file_type": "code",
+      "source_file": "backend\\app\\services\\simulator.py",
+      "source_location": "L8",
+      "id": "simulator_simulate_workload",
+      "community": 0,
+      "norm_label": "simulate_workload()"
+    },
+    {
+      "label": "What-If Workload Simulator (Estimated capacity only \u2014 never conflates API $ with",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\services\\simulator.py",
+      "source_location": "L1",
+      "id": "simulator_rationale_1",
+      "community": 0,
+      "norm_label": "what-if workload simulator (estimated capacity only \u2014 never conflates api $ with"
+    },
+    {
+      "label": "test_suite.py",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L1",
+      "id": "backend_tests_test_suite_py",
+      "community": 4,
+      "norm_label": "test_suite.py"
+    },
+    {
+      "label": "client_and_dirs()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L27",
+      "id": "test_suite_client_and_dirs",
+      "community": 8,
+      "norm_label": "client_and_dirs()"
+    },
+    {
+      "label": "_auth_headers()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L68",
+      "id": "test_suite_auth_headers",
+      "community": 4,
+      "norm_label": "_auth_headers()"
+    },
+    {
+      "label": "test_health_auth_and_host_guard()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L72",
+      "id": "test_suite_test_health_auth_and_host_guard",
+      "community": 4,
+      "norm_label": "test_health_auth_and_host_guard()"
+    },
+    {
+      "label": "test_rbac_viewer_cannot_delete_or_escalate_via_header()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L80",
+      "id": "test_suite_test_rbac_viewer_cannot_delete_or_escalate_via_header",
+      "community": 4,
+      "norm_label": "test_rbac_viewer_cannot_delete_or_escalate_via_header()"
+    },
+    {
+      "label": "test_overview_coverage_and_idempotent_ingestion()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L95",
+      "id": "test_suite_test_overview_coverage_and_idempotent_ingestion",
+      "community": 4,
+      "norm_label": "test_overview_coverage_and_idempotent_ingestion()"
+    },
+    {
+      "label": "test_manual_snapshot_and_wipe()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L108",
+      "id": "test_suite_test_manual_snapshot_and_wipe",
+      "community": 4,
+      "norm_label": "test_manual_snapshot_and_wipe()"
+    },
+    {
+      "label": "test_schema_drift_circuit_breaker()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L131",
+      "id": "test_suite_test_schema_drift_circuit_breaker",
+      "community": 4,
+      "norm_label": "test_schema_drift_circuit_breaker()"
+    },
+    {
+      "label": "test_secret_redaction_and_zero_non_loopback_egress()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L143",
+      "id": "test_suite_test_secret_redaction_and_zero_non_loopback_egress",
+      "community": 4,
+      "norm_label": "test_secret_redaction_and_zero_non_loopback_egress()"
+    },
+    {
+      "label": "test_tray_widget_loopback_validation()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L162",
+      "id": "test_suite_test_tray_widget_loopback_validation",
+      "community": 4,
+      "norm_label": "test_tray_widget_loopback_validation()"
+    },
+    {
+      "label": "test_prompt_optimizer_eval_suite()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L172",
+      "id": "test_suite_test_prompt_optimizer_eval_suite",
+      "community": 4,
+      "norm_label": "test_prompt_optimizer_eval_suite()"
+    },
+    {
+      "label": "test_static_guard_no_banned_endpoints()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L194",
+      "id": "test_suite_test_static_guard_no_banned_endpoints",
+      "community": 4,
+      "norm_label": "test_static_guard_no_banned_endpoints()"
+    },
+    {
+      "label": "Automated backend test suite, security checks, and Prompt Optimizer evals.",
+      "file_type": "rationale",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L1",
+      "id": "test_suite_rationale_1",
+      "community": 4,
+      "norm_label": "automated backend test suite, security checks, and prompt optimizer evals."
+    },
+    {
+      "label": "vite.config.ts",
+      "file_type": "code",
+      "source_file": "frontend\\vite.config.ts",
+      "source_location": "L1",
+      "id": "frontend_vite_config_ts",
+      "community": 16,
+      "norm_label": "vite.config.ts"
+    },
+    {
+      "label": "App.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\App.tsx",
+      "source_location": "L1",
+      "id": "frontend_src_app_tsx",
+      "community": 7,
+      "norm_label": "app.tsx"
+    },
+    {
+      "label": "syncFromLocalBackend()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\App.tsx",
+      "source_location": "L46",
+      "id": "app_syncfromlocalbackend",
+      "community": 7,
+      "norm_label": "syncfromlocalbackend()"
+    },
+    {
+      "label": "handleToggleMode()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\App.tsx",
+      "source_location": "L74",
+      "id": "app_handletogglemode",
+      "community": 7,
+      "norm_label": "handletogglemode()"
+    },
+    {
+      "label": "handleApplySnapshot()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\App.tsx",
+      "source_location": "L86",
+      "id": "app_handleapplysnapshot",
+      "community": 7,
+      "norm_label": "handleapplysnapshot()"
+    },
+    {
+      "label": "handleOptimize()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\App.tsx",
+      "source_location": "L137",
+      "id": "app_handleoptimize",
+      "community": 7,
+      "norm_label": "handleoptimize()"
+    },
+    {
+      "label": "main.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\main.tsx",
+      "source_location": "L1",
+      "id": "frontend_src_main_tsx",
+      "community": 17,
+      "norm_label": "main.tsx"
+    },
+    {
+      "label": "setupTests.ts",
+      "file_type": "code",
+      "source_file": "frontend\\src\\setupTests.ts",
+      "source_location": "L1",
+      "id": "frontend_src_setuptests_ts",
+      "community": 18,
+      "norm_label": "setuptests.ts"
+    },
+    {
+      "label": "types.ts",
+      "file_type": "code",
+      "source_file": "frontend\\src\\types.ts",
+      "source_location": "L1",
+      "id": "frontend_src_types_ts",
+      "community": 19,
+      "norm_label": "types.ts"
+    },
+    {
+      "label": "TactileControls.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\components\\TactileControls.tsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_tactilecontrols_tsx",
+      "community": 20,
+      "norm_label": "tactilecontrols.tsx"
+    },
+    {
+      "label": "demoData.ts",
+      "file_type": "code",
+      "source_file": "frontend\\src\\data\\demoData.ts",
+      "source_location": "L1",
+      "id": "frontend_src_data_demodata_ts",
+      "community": 21,
+      "norm_label": "demodata.ts"
+    },
+    {
+      "label": "App.test.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\__tests__\\App.test.tsx",
+      "source_location": "L1",
+      "id": "frontend_src_tests_app_test_tsx",
+      "community": 22,
+      "norm_label": "app.test.tsx"
+    },
+    {
+      "label": "tray_app.py",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L1",
+      "id": "tray_widget_tray_app_py",
+      "community": 3,
+      "norm_label": "tray_app.py"
+    },
+    {
+      "label": "_validate_loopback_url()",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L22",
+      "id": "tray_app_validate_loopback_url",
+      "community": 4,
+      "norm_label": "_validate_loopback_url()"
+    },
+    {
+      "label": "_load_session_token()",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L35",
+      "id": "tray_app_load_session_token",
+      "community": 3,
+      "norm_label": "_load_session_token()"
+    },
+    {
+      "label": "_enable_windows_dpi_awareness()",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L45",
+      "id": "tray_app_enable_windows_dpi_awareness",
+      "community": 3,
+      "norm_label": "_enable_windows_dpi_awareness()"
+    },
+    {
+      "label": "fetch_local_overview()",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L52",
+      "id": "tray_app_fetch_local_overview",
+      "community": 3,
+      "norm_label": "fetch_local_overview()"
+    },
+    {
+      "label": "_create_tray_icon_image()",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L64",
+      "id": "tray_app_create_tray_icon_image",
+      "community": 3,
+      "norm_label": "_create_tray_icon_image()"
+    },
+    {
+      "label": "MiniWidgetWindow",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L72",
+      "id": "tray_app_miniwidgetwindow",
+      "community": 3,
+      "norm_label": "miniwidgetwindow"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L75",
+      "id": "tray_app_miniwidgetwindow_init",
+      "community": 3,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".refresh_async()",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L125",
+      "id": "tray_app_miniwidgetwindow_refresh_async",
+      "community": 3,
+      "norm_label": ".refresh_async()"
+    },
+    {
+      "label": "._refresh_worker()",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L128",
+      "id": "tray_app_miniwidgetwindow_refresh_worker",
+      "community": 3,
+      "norm_label": "._refresh_worker()"
+    },
+    {
+      "label": "._apply_ui()",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L140",
+      "id": "tray_app_miniwidgetwindow_apply_ui",
+      "community": 3,
+      "norm_label": "._apply_ui()"
+    },
+    {
+      "label": ".quit()",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L144",
+      "id": "tray_app_miniwidgetwindow_quit",
+      "community": 3,
+      "norm_label": ".quit()"
+    },
+    {
+      "label": ".run()",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L147",
+      "id": "tray_app_miniwidgetwindow_run",
+      "community": 3,
+      "norm_label": ".run()"
+    },
+    {
+      "label": "run_tray()",
+      "file_type": "code",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L151",
+      "id": "tray_app_run_tray",
+      "community": 3,
+      "norm_label": "run_tray()"
+    },
+    {
+      "label": "Experience A \u2014 Lightweight Windows System Tray & DPI-aware Floating Widget (<50",
+      "file_type": "rationale",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L1",
+      "id": "tray_app_rationale_1",
+      "community": 3,
+      "norm_label": "experience a \u2014 lightweight windows system tray & dpi-aware floating widget (<50"
+    },
+    {
+      "label": "Read overview strictly from loopback FastAPI backend (zero non-loopback egress).",
+      "file_type": "rationale",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L53",
+      "id": "tray_app_rationale_53",
+      "community": 3,
+      "norm_label": "read overview strictly from loopback fastapi backend (zero non-loopback egress)."
+    },
+    {
+      "label": "English-first, matte-black & safety-orange floating companion card.",
+      "file_type": "rationale",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L73",
+      "id": "tray_app_rationale_73",
+      "community": 3,
+      "norm_label": "english-first, matte-black & safety-orange floating companion card."
+    },
+    {
       "label": "AI Usage Guardian Discovery Package (README)",
       "file_type": "document",
       "source_file": "README.md",
@@ -84,9 +1137,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "readme_discovery_package",
       "community": 2,
-      "norm_label": "ai usage guardian discovery package (readme)"
+      "norm_label": "ai usage guardian discovery package (readme)",
+      "id": "readme_discovery_package"
     },
     {
       "label": "Discovery-Only Constraint (No Implementation)",
@@ -97,9 +1150,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "readme_discovery_only_constraint",
-      "community": 4,
-      "norm_label": "discovery-only constraint (no implementation)"
+      "community": 10,
+      "norm_label": "discovery-only constraint (no implementation)",
+      "id": "readme_discovery_only_constraint"
     },
     {
       "label": "Mandatory Discovery Sequence",
@@ -110,9 +1163,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "readme_mandatory_sequence",
-      "community": 7,
-      "norm_label": "mandatory discovery sequence"
+      "community": 12,
+      "norm_label": "mandatory discovery sequence",
+      "id": "readme_mandatory_sequence"
     },
     {
       "label": "No Undocumented or Private APIs Constraint",
@@ -123,9 +1176,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "readme_no_undocumented_apis_constraint",
-      "community": 3,
-      "norm_label": "no undocumented or private apis constraint"
+      "community": 2,
+      "norm_label": "no undocumented or private apis constraint",
+      "id": "readme_no_undocumented_apis_constraint"
     },
     {
       "label": "00 Product Manager Market Research & Discovery",
@@ -136,9 +1189,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "00_product_manager_market_research_and_discovery_doc",
-      "community": 1,
-      "norm_label": "00 product manager market research & discovery"
+      "community": 2,
+      "norm_label": "00 product manager market research & discovery",
+      "id": "00_product_manager_market_research_and_discovery_doc"
     },
     {
       "label": "Phase 0 Market Research & Problem Discovery",
@@ -149,9 +1202,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "00_product_manager_market_research_and_discovery_phase_0",
-      "community": 1,
-      "norm_label": "phase 0 market research & problem discovery"
+      "community": 2,
+      "norm_label": "phase 0 market research & problem discovery",
+      "id": "00_product_manager_market_research_and_discovery_phase_0"
     },
     {
       "label": "Free Public Sources Only Constraint",
@@ -162,9 +1215,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "00_product_manager_market_research_and_discovery_free_sources_constraint",
-      "community": 8,
-      "norm_label": "free public sources only constraint"
+      "community": 13,
+      "norm_label": "free public sources only constraint",
+      "id": "00_product_manager_market_research_and_discovery_free_sources_constraint"
     },
     {
       "label": "Voice-of-Customer Evidence Ledger (CSV)",
@@ -175,9 +1228,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "00_product_manager_market_research_and_discovery_evidence_ledger",
-      "community": 11,
-      "norm_label": "voice-of-customer evidence ledger (csv)"
+      "community": 23,
+      "norm_label": "voice-of-customer evidence ledger (csv)",
+      "id": "00_product_manager_market_research_and_discovery_evidence_ledger"
     },
     {
       "label": "YouTube Best-Practice Watchlist (8-12 Videos)",
@@ -188,9 +1241,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "00_product_manager_market_research_and_discovery_youtube_watchlist",
-      "community": 12,
-      "norm_label": "youtube best-practice watchlist (8-12 videos)"
+      "community": 24,
+      "norm_label": "youtube best-practice watchlist (8-12 videos)",
+      "id": "00_product_manager_market_research_and_discovery_youtube_watchlist"
     },
     {
       "label": "Target User Segments & Personas",
@@ -201,9 +1254,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "00_product_manager_market_research_and_discovery_user_segments",
-      "community": 13,
-      "norm_label": "target user segments & personas"
+      "community": 25,
+      "norm_label": "target user segments & personas",
+      "id": "00_product_manager_market_research_and_discovery_user_segments"
     },
     {
       "label": "Quota Unpredictability & Hidden Buckets",
@@ -214,9 +1267,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "00_product_manager_market_research_and_discovery_quota_unpredictability",
-      "community": 0,
-      "norm_label": "quota unpredictability & hidden buckets"
+      "community": 6,
+      "norm_label": "quota unpredictability & hidden buckets",
+      "id": "00_product_manager_market_research_and_discovery_quota_unpredictability"
     },
     {
       "label": "Product Positioning & MVP Wedge Options",
@@ -227,9 +1280,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "00_product_manager_market_research_and_discovery_positioning_options",
-      "community": 14,
-      "norm_label": "product positioning & mvp wedge options"
+      "community": 26,
+      "norm_label": "product positioning & mvp wedge options",
+      "id": "00_product_manager_market_research_and_discovery_positioning_options"
     },
     {
       "label": "Quora Automated Access Limitation",
@@ -240,9 +1293,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "00_product_manager_market_research_and_discovery_quora_limitation",
-      "community": 15,
-      "norm_label": "quora automated access limitation"
+      "community": 27,
+      "norm_label": "quora automated access limitation",
+      "id": "00_product_manager_market_research_and_discovery_quora_limitation"
     },
     {
       "label": "Evidence-Linked Requirements Change Proposal",
@@ -253,9 +1306,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "00_product_manager_market_research_and_discovery_requirements_change_proposal",
-      "community": 1,
-      "norm_label": "evidence-linked requirements change proposal"
+      "community": 2,
+      "norm_label": "evidence-linked requirements change proposal",
+      "id": "00_product_manager_market_research_and_discovery_requirements_change_proposal"
     },
     {
       "label": "01 Product Definition and Requirements (v0.2 Provisional)",
@@ -266,9 +1319,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "01_product_definition_and_requirements_doc",
-      "community": 1,
-      "norm_label": "01 product definition and requirements (v0.2 provisional)"
+      "community": 2,
+      "norm_label": "01 product definition and requirements (v0.2 provisional)",
+      "id": "01_product_definition_and_requirements_doc"
     },
     {
       "label": "AI Usage Guardian Product Vision",
@@ -279,9 +1332,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "01_product_definition_and_requirements_ai_usage_guardian",
-      "community": 0,
-      "norm_label": "ai usage guardian product vision"
+      "community": 6,
+      "norm_label": "ai usage guardian product vision",
+      "id": "01_product_definition_and_requirements_ai_usage_guardian"
     },
     {
       "label": "Local-First & Privacy-Preserving Architecture",
@@ -292,9 +1345,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "01_product_definition_and_requirements_local_first_principle",
-      "community": 10,
-      "norm_label": "local-first & privacy-preserving architecture"
+      "community": 14,
+      "norm_label": "local-first & privacy-preserving architecture",
+      "id": "01_product_definition_and_requirements_local_first_principle"
     },
     {
       "label": "Measured vs Estimated vs Stale Data Distinction",
@@ -305,9 +1358,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "01_product_definition_and_requirements_measured_vs_estimated",
-      "community": 5,
-      "norm_label": "measured vs estimated vs stale data distinction"
+      "community": 9,
+      "norm_label": "measured vs estimated vs stale data distinction",
+      "id": "01_product_definition_and_requirements_measured_vs_estimated"
     },
     {
       "label": "Experience A: Windows Desktop Companion Widget (WGT-001 to WGT-010)",
@@ -318,9 +1371,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "01_product_definition_and_requirements_desktop_companion_widget",
-      "community": 0,
-      "norm_label": "experience a: windows desktop companion widget (wgt-001 to wgt-010)"
+      "community": 6,
+      "norm_label": "experience a: windows desktop companion widget (wgt-001 to wgt-010)",
+      "id": "01_product_definition_and_requirements_desktop_companion_widget"
     },
     {
       "label": "Experience B: Central Analytics Dashboard (DASH-001 to DASH-010)",
@@ -331,9 +1384,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "01_product_definition_and_requirements_central_analytics_dashboard",
-      "community": 0,
-      "norm_label": "experience b: central analytics dashboard (dash-001 to dash-010)"
+      "community": 6,
+      "norm_label": "experience b: central analytics dashboard (dash-001 to dash-010)",
+      "id": "01_product_definition_and_requirements_central_analytics_dashboard"
     },
     {
       "label": "Capability C: Goal-First Prompt Optimizer Skill",
@@ -344,9 +1397,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "01_product_definition_and_requirements_goal_first_prompt_optimizer",
-      "community": 0,
-      "norm_label": "capability c: goal-first prompt optimizer skill"
+      "community": 6,
+      "norm_label": "capability c: goal-first prompt optimizer skill",
+      "id": "01_product_definition_and_requirements_goal_first_prompt_optimizer"
     },
     {
       "label": "Universal Modular Connector Architecture",
@@ -357,9 +1410,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "01_product_definition_and_requirements_modular_connector_architecture",
-      "community": 5,
-      "norm_label": "universal modular connector architecture"
+      "community": 9,
+      "norm_label": "universal modular connector architecture",
+      "id": "01_product_definition_and_requirements_modular_connector_architecture"
     },
     {
       "label": "Common Data Model & Provenance",
@@ -370,9 +1423,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "01_product_definition_and_requirements_common_data_model",
-      "community": 5,
-      "norm_label": "common data model & provenance"
+      "community": 9,
+      "norm_label": "common data model & provenance",
+      "id": "01_product_definition_and_requirements_common_data_model"
     },
     {
       "label": "Windows 16 GB RAM No-GPU Test Environment",
@@ -383,9 +1436,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "01_product_definition_and_requirements_windows_16gb_target",
-      "community": 6,
-      "norm_label": "windows 16 gb ram no-gpu test environment"
+      "community": 11,
+      "norm_label": "windows 16 gb ram no-gpu test environment",
+      "id": "01_product_definition_and_requirements_windows_16gb_target"
     },
     {
       "label": "Candidate Tech Stack (React/Vite/Tailwind/FastAPI/SQLite/Tauri/Electron)",
@@ -396,9 +1449,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "01_product_definition_and_requirements_tech_stack_candidates",
       "community": 2,
-      "norm_label": "candidate tech stack (react/vite/tailwind/fastapi/sqlite/tauri/electron)"
+      "norm_label": "candidate tech stack (react/vite/tailwind/fastapi/sqlite/tauri/electron)",
+      "id": "01_product_definition_and_requirements_tech_stack_candidates"
     },
     {
       "label": "Reusable UI & Skill Candidates (UI UX Pro Max, Stitch Skills, Superpowers, shadcn/ui)",
@@ -409,9 +1462,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "01_product_definition_and_requirements_reusable_ui_skills",
-      "community": 4,
-      "norm_label": "reusable ui & skill candidates (ui ux pro max, stitch skills, superpowers, shadcn/ui)"
+      "community": 10,
+      "norm_label": "reusable ui & skill candidates (ui ux pro max, stitch skills, superpowers, shadcn/ui)",
+      "id": "01_product_definition_and_requirements_reusable_ui_skills"
     },
     {
       "label": "02 Antigravity Discovery Assignment",
@@ -422,9 +1475,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "02_antigravity_discovery_assignment_doc",
       "community": 2,
-      "norm_label": "02 antigravity discovery assignment"
+      "norm_label": "02 antigravity discovery assignment",
+      "id": "02_antigravity_discovery_assignment_doc"
     },
     {
       "label": "Antigravity Standalone Chat Capability Verification",
@@ -435,9 +1488,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "02_antigravity_discovery_assignment_capability_verification",
-      "community": 3,
-      "norm_label": "antigravity standalone chat capability verification"
+      "community": 2,
+      "norm_label": "antigravity standalone chat capability verification",
+      "id": "02_antigravity_discovery_assignment_capability_verification"
     },
     {
       "label": "Read-Only Installed Skill Inventory & Reuse Plan",
@@ -448,9 +1501,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "02_antigravity_discovery_assignment_skill_inventory",
-      "community": 16,
-      "norm_label": "read-only installed skill inventory & reuse plan"
+      "community": 28,
+      "norm_label": "read-only installed skill inventory & reuse plan",
+      "id": "02_antigravity_discovery_assignment_skill_inventory"
     },
     {
       "label": "Architecture Alternatives Comparison (Tauri vs Electron & Fallbacks)",
@@ -461,9 +1514,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "02_antigravity_discovery_assignment_architecture_alternatives",
-      "community": 6,
-      "norm_label": "architecture alternatives comparison (tauri vs electron & fallbacks)"
+      "community": 11,
+      "norm_label": "architecture alternatives comparison (tauri vs electron & fallbacks)",
+      "id": "02_antigravity_discovery_assignment_architecture_alternatives"
     },
     {
       "label": "Multi-Provider Integration Capability Matrix",
@@ -474,9 +1527,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "02_antigravity_discovery_assignment_integration_matrix",
-      "community": 17,
-      "norm_label": "multi-provider integration capability matrix"
+      "community": 29,
+      "norm_label": "multi-provider integration capability matrix",
+      "id": "02_antigravity_discovery_assignment_integration_matrix"
     },
     {
       "label": "Prompt Optimizer Skill Feasibility & Invocation Fallbacks",
@@ -487,9 +1540,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "02_antigravity_discovery_assignment_prompt_optimizer_feasibility",
-      "community": 0,
-      "norm_label": "prompt optimizer skill feasibility & invocation fallbacks"
+      "community": 6,
+      "norm_label": "prompt optimizer skill feasibility & invocation fallbacks",
+      "id": "02_antigravity_discovery_assignment_prompt_optimizer_feasibility"
     },
     {
       "label": "Antigravity Version Recollection Uncertainty (2.4.0 vs 2.40.0)",
@@ -500,9 +1553,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "02_antigravity_discovery_assignment_version_uncertainty",
-      "community": 18,
-      "norm_label": "antigravity version recollection uncertainty (2.4.0 vs 2.40.0)"
+      "community": 30,
+      "norm_label": "antigravity version recollection uncertainty (2.4.0 vs 2.40.0)",
+      "id": "02_antigravity_discovery_assignment_version_uncertainty"
     },
     {
       "label": "03 Automated Testing Strategy Addendum",
@@ -513,9 +1566,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "03_automated_testing_strategy_addendum_doc",
       "community": 2,
-      "norm_label": "03 automated testing strategy addendum"
+      "norm_label": "03 automated testing strategy addendum",
+      "id": "03_automated_testing_strategy_addendum_doc"
     },
     {
       "label": "Multi-Layer Automated Testing (Unit, Integration, E2E, UI, Security, Perf)",
@@ -526,9 +1579,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "03_automated_testing_strategy_addendum_testing_layers",
-      "community": 6,
-      "norm_label": "multi-layer automated testing (unit, integration, e2e, ui, security, perf)"
+      "community": 11,
+      "norm_label": "multi-layer automated testing (unit, integration, e2e, ui, security, perf)",
+      "id": "03_automated_testing_strategy_addendum_testing_layers"
     },
     {
       "label": "Simulated AI Provider & Antigravity Connector Fixtures",
@@ -539,9 +1592,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "03_automated_testing_strategy_addendum_simulated_provider",
-      "community": 8,
-      "norm_label": "simulated ai provider & antigravity connector fixtures"
+      "community": 13,
+      "norm_label": "simulated ai provider & antigravity connector fixtures",
+      "id": "03_automated_testing_strategy_addendum_simulated_provider"
     },
     {
       "label": "Prompt Optimizer Rubric & Semantic Evaluation Dataset",
@@ -552,9 +1605,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "03_automated_testing_strategy_addendum_prompt_eval",
-      "community": 0,
-      "norm_label": "prompt optimizer rubric & semantic evaluation dataset"
+      "community": 6,
+      "norm_label": "prompt optimizer rubric & semantic evaluation dataset",
+      "id": "03_automated_testing_strategy_addendum_prompt_eval"
     },
     {
       "label": "Requirements-to-Execution Traceability Matrix",
@@ -565,9 +1618,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "03_automated_testing_strategy_addendum_traceability_matrix",
-      "community": 9,
-      "norm_label": "requirements-to-execution traceability matrix"
+      "community": 15,
+      "norm_label": "requirements-to-execution traceability matrix",
+      "id": "03_automated_testing_strategy_addendum_traceability_matrix"
     },
     {
       "label": "Candidate Testing Tooling (Pytest, Playwright, Vitest, Hypothesis, Ruff, mypy, GitHub Actions)",
@@ -578,9 +1631,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "03_automated_testing_strategy_addendum_testing_tooling",
-      "community": 19,
-      "norm_label": "candidate testing tooling (pytest, playwright, vitest, hypothesis, ruff, mypy, github actions)"
+      "community": 31,
+      "norm_label": "candidate testing tooling (pytest, playwright, vitest, hypothesis, ruff, mypy, github actions)",
+      "id": "03_automated_testing_strategy_addendum_testing_tooling"
     },
     {
       "label": "CI/CD & Mandatory Quality Gates",
@@ -591,9 +1644,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "03_automated_testing_strategy_addendum_ci_quality_gates",
-      "community": 20,
-      "norm_label": "ci/cd & mandatory quality gates"
+      "community": 32,
+      "norm_label": "ci/cd & mandatory quality gates",
+      "id": "03_automated_testing_strategy_addendum_ci_quality_gates"
     },
     {
       "label": "04 UI/UX and Google Stitch Workflow",
@@ -604,9 +1657,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "04_ui_ux_and_google_stitch_workflow_doc",
-      "community": 3,
-      "norm_label": "04 ui/ux and google stitch workflow"
+      "community": 2,
+      "norm_label": "04 ui/ux and google stitch workflow",
+      "id": "04_ui_ux_and_google_stitch_workflow_doc"
     },
     {
       "label": "Google Stitch Iterative Mockup Workflow",
@@ -617,9 +1670,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "04_ui_ux_and_google_stitch_workflow_google_stitch",
-      "community": 4,
-      "norm_label": "google stitch iterative mockup workflow"
+      "community": 10,
+      "norm_label": "google stitch iterative mockup workflow",
+      "id": "04_ui_ux_and_google_stitch_workflow_google_stitch"
     },
     {
       "label": "Core Screens Inventory (Overview, Estimator, Trends, Timeline, Health, Widget)",
@@ -630,9 +1683,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "04_ui_ux_and_google_stitch_workflow_screens_inventory",
-      "community": 0,
-      "norm_label": "core screens inventory (overview, estimator, trends, timeline, health, widget)"
+      "community": 6,
+      "norm_label": "core screens inventory (overview, estimator, trends, timeline, health, widget)",
+      "id": "04_ui_ux_and_google_stitch_workflow_screens_inventory"
     },
     {
       "label": "Design System & Explicit State Requirements",
@@ -643,9 +1696,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "04_ui_ux_and_google_stitch_workflow_design_system",
-      "community": 5,
-      "norm_label": "design system & explicit state requirements"
+      "community": 9,
+      "norm_label": "design system & explicit state requirements",
+      "id": "04_ui_ux_and_google_stitch_workflow_design_system"
     },
     {
       "label": "05 Documentation Deliverables and Approval Gates",
@@ -656,9 +1709,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "05_documentation_deliverables_and_approval_gates_doc",
       "community": 2,
-      "norm_label": "05 documentation deliverables and approval gates"
+      "norm_label": "05 documentation deliverables and approval gates",
+      "id": "05_documentation_deliverables_and_approval_gates_doc"
     },
     {
       "label": "16-Document Build-Ready Documentation Package",
@@ -669,9 +1722,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "05_documentation_deliverables_and_approval_gates_build_ready_package",
-      "community": 9,
-      "norm_label": "16-document build-ready documentation package"
+      "community": 15,
+      "norm_label": "16-document build-ready documentation package",
+      "id": "05_documentation_deliverables_and_approval_gates_build_ready_package"
     },
     {
       "label": "4-Party Collaboration Roles (User, Antigravity, ChatGPT, Google Stitch)",
@@ -682,9 +1735,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "05_documentation_deliverables_and_approval_gates_collaboration_roles",
-      "community": 21,
-      "norm_label": "4-party collaboration roles (user, antigravity, chatgpt, google stitch)"
+      "community": 33,
+      "norm_label": "4-party collaboration roles (user, antigravity, chatgpt, google stitch)",
+      "id": "05_documentation_deliverables_and_approval_gates_collaboration_roles"
     },
     {
       "label": "Six Approval Gates (Discovery to Implementation)",
@@ -695,9 +1748,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "05_documentation_deliverables_and_approval_gates_six_gates",
-      "community": 4,
-      "norm_label": "six approval gates (discovery to implementation)"
+      "community": 10,
+      "norm_label": "six approval gates (discovery to implementation)",
+      "id": "05_documentation_deliverables_and_approval_gates_six_gates"
     },
     {
       "label": "Definition of Done Criteria",
@@ -708,9 +1761,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "05_documentation_deliverables_and_approval_gates_definition_of_done",
-      "community": 22,
-      "norm_label": "definition of done criteria"
+      "community": 34,
+      "norm_label": "definition of done criteria",
+      "id": "05_documentation_deliverables_and_approval_gates_definition_of_done"
     },
     {
       "label": "06 Master Prompt for Antigravity",
@@ -721,9 +1774,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "06_master_prompt_for_antigravity_doc",
-      "community": 1,
-      "norm_label": "06 master prompt for antigravity"
+      "community": 2,
+      "norm_label": "06 master prompt for antigravity",
+      "id": "06_master_prompt_for_antigravity_doc"
     },
     {
       "label": "Antigravity Kickoff & Incremental Review Protocol",
@@ -734,9 +1787,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "06_master_prompt_for_antigravity_kickoff_protocol",
-      "community": 7,
-      "norm_label": "antigravity kickoff & incremental review protocol"
+      "community": 12,
+      "norm_label": "antigravity kickoff & incremental review protocol",
+      "id": "06_master_prompt_for_antigravity_kickoff_protocol"
     },
     {
       "label": "Contradiction Detection & Resolution Rule",
@@ -747,9 +1800,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "06_master_prompt_for_antigravity_contradiction_rule",
-      "community": 23,
-      "norm_label": "contradiction detection & resolution rule"
+      "community": 35,
+      "norm_label": "contradiction detection & resolution rule",
+      "id": "06_master_prompt_for_antigravity_contradiction_rule"
     },
     {
       "label": "07 Open-Source and Existing Product Landscape",
@@ -760,9 +1813,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "07_open_source_and_existing_product_landscape_doc",
       "community": 2,
-      "norm_label": "07 open-source and existing product landscape"
+      "norm_label": "07 open-source and existing product landscape",
+      "id": "07_open_source_and_existing_product_landscape_doc"
     },
     {
       "label": "Evaluate Open-Source Foundations Before From-Scratch Build",
@@ -773,9 +1826,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "07_open_source_and_existing_product_landscape_reuse_before_build",
-      "community": 10,
-      "norm_label": "evaluate open-source foundations before from-scratch build"
+      "community": 14,
+      "norm_label": "evaluate open-source foundations before from-scratch build",
+      "id": "07_open_source_and_existing_product_landscape_reuse_before_build"
     },
     {
       "label": "onWatch (GPL-3.0 Multi-Provider Quota Monitor)",
@@ -786,9 +1839,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "07_open_source_and_existing_product_landscape_onwatch",
-      "community": 1,
-      "norm_label": "onwatch (gpl-3.0 multi-provider quota monitor)"
+      "community": 2,
+      "norm_label": "onwatch (gpl-3.0 multi-provider quota monitor)",
+      "id": "07_open_source_and_existing_product_landscape_onwatch"
     },
     {
       "label": "TokenTelemetry (MIT Local-First Multi-Agent Observability)",
@@ -799,9 +1852,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "07_open_source_and_existing_product_landscape_tokentelemetry",
       "community": 2,
-      "norm_label": "tokentelemetry (mit local-first multi-agent observability)"
+      "norm_label": "tokentelemetry (mit local-first multi-agent observability)",
+      "id": "07_open_source_and_existing_product_landscape_tokentelemetry"
     },
     {
       "label": "AI Usage Hub (GPL-3.0 Tauri/Rust/React Windows Dashboard)",
@@ -812,9 +1865,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "07_open_source_and_existing_product_landscape_ai_usage_hub",
-      "community": 3,
-      "norm_label": "ai usage hub (gpl-3.0 tauri/rust/react windows dashboard)"
+      "community": 2,
+      "norm_label": "ai usage hub (gpl-3.0 tauri/rust/react windows dashboard)",
+      "id": "07_open_source_and_existing_product_landscape_ai_usage_hub"
     },
     {
       "label": "Additional OSS Candidates (AIUsage, Antigravity Usage Monitor, Langfuse, LiteLLM, Helicone)",
@@ -825,9 +1878,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "07_open_source_and_existing_product_landscape_additional_candidates",
-      "community": 24,
-      "norm_label": "additional oss candidates (aiusage, antigravity usage monitor, langfuse, litellm, helicone)"
+      "community": 36,
+      "norm_label": "additional oss candidates (aiusage, antigravity usage monitor, langfuse, litellm, helicone)",
+      "id": "07_open_source_and_existing_product_landscape_additional_candidates"
     },
     {
       "label": "Four Reuse Strategies & Weighted Evaluation Matrix",
@@ -838,9 +1891,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "07_open_source_and_existing_product_landscape_reuse_strategies",
-      "community": 25,
-      "norm_label": "four reuse strategies & weighted evaluation matrix"
+      "community": 37,
+      "norm_label": "four reuse strategies & weighted evaluation matrix",
+      "id": "07_open_source_and_existing_product_landscape_reuse_strategies"
     },
     {
       "label": "08 Native UI Interface Research Focus",
@@ -851,9 +1904,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "08_native_ui_interface_research_focus_doc",
-      "community": 1,
-      "norm_label": "08 native ui interface research focus"
+      "community": 2,
+      "norm_label": "08 native ui interface research focus",
+      "id": "08_native_ui_interface_research_focus_doc"
     },
     {
       "label": "Target Surface 1: Google Antigravity Standalone Chat",
@@ -864,9 +1917,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "08_native_ui_interface_research_focus_antigravity_standalone_chat",
-      "community": 3,
-      "norm_label": "target surface 1: google antigravity standalone chat"
+      "community": 2,
+      "norm_label": "target surface 1: google antigravity standalone chat",
+      "id": "08_native_ui_interface_research_focus_antigravity_standalone_chat"
     },
     {
       "label": "Target Surface 2: Claude Desktop vs Claude Code UI",
@@ -877,9 +1930,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "08_native_ui_interface_research_focus_claude_surfaces",
-      "community": 26,
-      "norm_label": "target surface 2: claude desktop vs claude code ui"
+      "community": 38,
+      "norm_label": "target surface 2: claude desktop vs claude code ui",
+      "id": "08_native_ui_interface_research_focus_claude_surfaces"
     },
     {
       "label": "Target Surface 3: OpenAI Codex App Interface",
@@ -890,9 +1943,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "08_native_ui_interface_research_focus_codex_app",
-      "community": 27,
-      "norm_label": "target surface 3: openai codex app interface"
+      "community": 39,
+      "norm_label": "target surface 3: openai codex app interface",
+      "id": "08_native_ui_interface_research_focus_codex_app"
     },
     {
       "label": "Strict Surface Separation Rule (Chat vs IDE vs CLI)",
@@ -903,9 +1956,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "08_native_ui_interface_research_focus_surface_separation_rule",
-      "community": 1,
-      "norm_label": "strict surface separation rule (chat vs ide vs cli)"
+      "community": 2,
+      "norm_label": "strict surface separation rule (chat vs ide vs cli)",
+      "id": "08_native_ui_interface_research_focus_surface_separation_rule"
     },
     {
       "label": "Comparative Native UI Deliverables & Opportunity Map",
@@ -916,9 +1969,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "08_native_ui_interface_research_focus_comparative_deliverables",
-      "community": 28,
-      "norm_label": "comparative native ui deliverables & opportunity map"
+      "community": 40,
+      "norm_label": "comparative native ui deliverables & opportunity map",
+      "id": "08_native_ui_interface_research_focus_comparative_deliverables"
     },
     {
       "label": "Native GUI & Companion Leads (Agent Workbench, getusage.app)",
@@ -929,12 +1982,2880 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "08_native_ui_interface_research_focus_gui_leads",
-      "community": 29,
-      "norm_label": "native gui & companion leads (agent workbench, getusage.app)"
+      "community": 41,
+      "norm_label": "native gui & companion leads (agent workbench, getusage.app)",
+      "id": "08_native_ui_interface_research_focus_gui_leads"
     }
   ],
   "links": [
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_src": "backend_app_main_py",
+      "_tgt": "backend_app_adapters_agy_cli_adapter_py",
+      "source": "backend_app_main_py",
+      "target": "backend_app_adapters_agy_cli_adapter_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "backend_app_main_py",
+      "_tgt": "backend_app_adapters_transcript_adapter_py",
+      "source": "backend_app_main_py",
+      "target": "backend_app_adapters_transcript_adapter_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_src": "backend_app_main_py",
+      "_tgt": "backend_app_models_py",
+      "source": "backend_app_main_py",
+      "target": "backend_app_models_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_src": "backend_app_main_py",
+      "_tgt": "backend_app_security_py",
+      "source": "backend_app_main_py",
+      "target": "backend_app_security_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_src": "backend_app_main_py",
+      "_tgt": "backend_app_services_optimizer_py",
+      "source": "backend_app_main_py",
+      "target": "backend_app_services_optimizer_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_src": "backend_app_main_py",
+      "_tgt": "backend_app_services_simulator_py",
+      "source": "backend_app_main_py",
+      "target": "backend_app_services_simulator_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "_src": "backend_app_main_py",
+      "_tgt": "backend_app_storage_py",
+      "source": "backend_app_main_py",
+      "target": "backend_app_storage_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_src": "backend_app_main_py",
+      "_tgt": "main_create_app",
+      "source": "backend_app_main_py",
+      "target": "main_create_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "main_rationale_1",
+      "_tgt": "backend_app_main_py",
+      "source": "backend_app_main_py",
+      "target": "main_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_src": "main_create_app",
+      "_tgt": "storage_localstorage",
+      "source": "main_create_app",
+      "target": "storage_localstorage"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "_src": "main_create_app",
+      "_tgt": "security_write_session_token_file",
+      "source": "main_create_app",
+      "target": "security_write_session_token_file"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L61",
+      "weight": 1.0,
+      "_src": "main_create_app",
+      "_tgt": "transcript_adapter_antigravitytranscriptadapter",
+      "source": "main_create_app",
+      "target": "transcript_adapter_antigravitytranscriptadapter"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "_src": "main_create_app",
+      "_tgt": "agy_cli_adapter_agycliadapter",
+      "source": "main_create_app",
+      "target": "agy_cli_adapter_agycliadapter"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "_src": "test_suite_client_and_dirs",
+      "_tgt": "main_create_app",
+      "source": "main_create_app",
+      "target": "test_suite_client_and_dirs"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "_src": "main_rationale_1",
+      "_tgt": "agy_cli_adapter_agycliadapter",
+      "source": "main_rationale_1",
+      "target": "agy_cli_adapter_agycliadapter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L15",
+      "weight": 0.8,
+      "_src": "main_rationale_1",
+      "_tgt": "transcript_adapter_antigravitytranscriptadapter",
+      "source": "main_rationale_1",
+      "target": "transcript_adapter_antigravitytranscriptadapter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L16",
+      "weight": 0.8,
+      "_src": "main_rationale_1",
+      "_tgt": "models_conversationrecord",
+      "source": "main_rationale_1",
+      "target": "models_conversationrecord",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L16",
+      "weight": 0.8,
+      "_src": "main_rationale_1",
+      "_tgt": "models_datanature",
+      "source": "main_rationale_1",
+      "target": "models_datanature",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L16",
+      "weight": 0.8,
+      "_src": "main_rationale_1",
+      "_tgt": "models_manualsnapshotrequest",
+      "source": "main_rationale_1",
+      "target": "models_manualsnapshotrequest",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L16",
+      "weight": 0.8,
+      "_src": "main_rationale_1",
+      "_tgt": "models_promptoptimizerequest",
+      "source": "main_rationale_1",
+      "target": "models_promptoptimizerequest",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L16",
+      "weight": 0.8,
+      "_src": "main_rationale_1",
+      "_tgt": "models_promptoptimizeresponse",
+      "source": "main_rationale_1",
+      "target": "models_promptoptimizeresponse",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L16",
+      "weight": 0.8,
+      "_src": "main_rationale_1",
+      "_tgt": "models_quotabucket",
+      "source": "main_rationale_1",
+      "target": "models_quotabucket",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L16",
+      "weight": 0.8,
+      "_src": "main_rationale_1",
+      "_tgt": "models_quotaoverview",
+      "source": "main_rationale_1",
+      "target": "models_quotaoverview",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L16",
+      "weight": 0.8,
+      "_src": "main_rationale_1",
+      "_tgt": "models_role",
+      "source": "main_rationale_1",
+      "target": "models_role",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L16",
+      "weight": 0.8,
+      "_src": "main_rationale_1",
+      "_tgt": "models_whatifrequest",
+      "source": "main_rationale_1",
+      "target": "models_whatifrequest",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L16",
+      "weight": 0.8,
+      "_src": "main_rationale_1",
+      "_tgt": "models_whatifresponse",
+      "source": "main_rationale_1",
+      "target": "models_whatifresponse",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L38",
+      "weight": 0.8,
+      "_src": "main_rationale_1",
+      "_tgt": "storage_localstorage",
+      "source": "main_rationale_1",
+      "target": "storage_localstorage",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "backend_app_models_py",
+      "_tgt": "enum",
+      "source": "backend_app_models_py",
+      "target": "enum",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "backend_app_models_py",
+      "_tgt": "models_datanature",
+      "source": "backend_app_models_py",
+      "target": "models_datanature",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_src": "backend_app_models_py",
+      "_tgt": "models_role",
+      "source": "backend_app_models_py",
+      "target": "models_role",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_src": "backend_app_models_py",
+      "_tgt": "models_coverageinfo",
+      "source": "backend_app_models_py",
+      "target": "models_coverageinfo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_src": "backend_app_models_py",
+      "_tgt": "models_quotabucket",
+      "source": "backend_app_models_py",
+      "target": "models_quotabucket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "_src": "backend_app_models_py",
+      "_tgt": "models_quotaoverview",
+      "source": "backend_app_models_py",
+      "target": "models_quotaoverview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "_src": "backend_app_models_py",
+      "_tgt": "models_conversationrecord",
+      "source": "backend_app_models_py",
+      "target": "models_conversationrecord",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L74",
+      "weight": 1.0,
+      "_src": "backend_app_models_py",
+      "_tgt": "models_manualsnapshotrequest",
+      "source": "backend_app_models_py",
+      "target": "models_manualsnapshotrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "_src": "backend_app_models_py",
+      "_tgt": "models_whatifrequest",
+      "source": "backend_app_models_py",
+      "target": "models_whatifrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L88",
+      "weight": 1.0,
+      "_src": "backend_app_models_py",
+      "_tgt": "models_whatifresponse",
+      "source": "backend_app_models_py",
+      "target": "models_whatifresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L98",
+      "weight": 1.0,
+      "_src": "backend_app_models_py",
+      "_tgt": "models_promptoptimizerequest",
+      "source": "backend_app_models_py",
+      "target": "models_promptoptimizerequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_src": "backend_app_models_py",
+      "_tgt": "models_promptoptimizeresponse",
+      "source": "backend_app_models_py",
+      "target": "models_promptoptimizeresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "models_rationale_1",
+      "_tgt": "backend_app_models_py",
+      "source": "backend_app_models_py",
+      "target": "models_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_src": "backend_app_security_py",
+      "_tgt": "backend_app_models_py",
+      "source": "backend_app_models_py",
+      "target": "backend_app_security_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "backend_app_storage_py",
+      "_tgt": "backend_app_models_py",
+      "source": "backend_app_models_py",
+      "target": "backend_app_storage_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "backend_app_adapters_agy_cli_adapter_py",
+      "_tgt": "backend_app_models_py",
+      "source": "backend_app_models_py",
+      "target": "backend_app_adapters_agy_cli_adapter_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "backend_app_adapters_transcript_adapter_py",
+      "_tgt": "backend_app_models_py",
+      "source": "backend_app_models_py",
+      "target": "backend_app_adapters_transcript_adapter_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\services\\optimizer.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "backend_app_services_optimizer_py",
+      "_tgt": "backend_app_models_py",
+      "source": "backend_app_models_py",
+      "target": "backend_app_services_optimizer_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\services\\simulator.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "backend_app_services_simulator_py",
+      "_tgt": "backend_app_models_py",
+      "source": "backend_app_models_py",
+      "target": "backend_app_services_simulator_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "models_datanature",
+      "_tgt": "str",
+      "source": "models_datanature",
+      "target": "str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "models_datanature",
+      "_tgt": "enum",
+      "source": "models_datanature",
+      "target": "enum",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "storage_localstorage",
+      "_tgt": "models_datanature",
+      "source": "models_datanature",
+      "target": "storage_localstorage",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "storage_rationale_1",
+      "_tgt": "models_datanature",
+      "source": "models_datanature",
+      "target": "storage_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "storage_rationale_16",
+      "_tgt": "models_datanature",
+      "source": "models_datanature",
+      "target": "storage_rationale_16",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L9",
+      "weight": 0.8,
+      "_src": "agy_cli_adapter_agycliadapter",
+      "_tgt": "models_datanature",
+      "source": "models_datanature",
+      "target": "agy_cli_adapter_agycliadapter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L9",
+      "weight": 0.8,
+      "_src": "agy_cli_adapter_rationale_1",
+      "_tgt": "models_datanature",
+      "source": "models_datanature",
+      "target": "agy_cli_adapter_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L9",
+      "weight": 0.8,
+      "_src": "agy_cli_adapter_rationale_13",
+      "_tgt": "models_datanature",
+      "source": "models_datanature",
+      "target": "agy_cli_adapter_rationale_13",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L9",
+      "weight": 0.8,
+      "_src": "agy_cli_adapter_rationale_30",
+      "_tgt": "models_datanature",
+      "source": "models_datanature",
+      "target": "agy_cli_adapter_rationale_30",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\services\\simulator.py",
+      "source_location": "L5",
+      "weight": 0.8,
+      "_src": "simulator_rationale_1",
+      "_tgt": "models_datanature",
+      "source": "models_datanature",
+      "target": "simulator_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_src": "models_role",
+      "_tgt": "str",
+      "source": "str",
+      "target": "models_role",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L74",
+      "weight": 1.0,
+      "_src": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
+      "_tgt": "str",
+      "source": "str",
+      "target": "agy_cli_adapter_agycliadapter_fetch_quota_buckets"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter_read_titles_readonly",
+      "_tgt": "str",
+      "source": "str",
+      "target": "transcript_adapter_antigravitytranscriptadapter_read_titles_readonly"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "_tgt": "str",
+      "source": "str",
+      "target": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L164",
+      "weight": 1.0,
+      "_src": "test_suite_test_tray_widget_loopback_validation",
+      "_tgt": "str",
+      "source": "str",
+      "target": "test_suite_test_tray_widget_loopback_validation"
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_src": "models_role",
+      "_tgt": "enum",
+      "source": "enum",
+      "target": "models_role",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "_src": "security_rationale_1",
+      "_tgt": "models_role",
+      "source": "models_role",
+      "target": "security_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "_src": "security_rationale_47",
+      "_tgt": "models_role",
+      "source": "models_role",
+      "target": "security_rationale_47",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "_src": "security_rationale_54",
+      "_tgt": "models_role",
+      "source": "models_role",
+      "target": "security_rationale_54",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "_src": "security_rationale_72",
+      "_tgt": "models_role",
+      "source": "models_role",
+      "target": "security_rationale_72",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "_src": "security_rationale_86",
+      "_tgt": "models_role",
+      "source": "models_role",
+      "target": "security_rationale_86",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "_src": "security_rationale_97",
+      "_tgt": "models_role",
+      "source": "models_role",
+      "target": "security_rationale_97",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "_src": "security_rationale_106",
+      "_tgt": "models_role",
+      "source": "models_role",
+      "target": "security_rationale_106",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L14",
+      "weight": 0.8,
+      "_src": "test_suite_rationale_1",
+      "_tgt": "models_role",
+      "source": "models_role",
+      "target": "test_suite_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_src": "models_coverageinfo",
+      "_tgt": "basemodel",
+      "source": "models_coverageinfo",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L10",
+      "weight": 0.8,
+      "_src": "transcript_adapter_schemadrifterror",
+      "_tgt": "models_coverageinfo",
+      "source": "models_coverageinfo",
+      "target": "transcript_adapter_schemadrifterror",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L10",
+      "weight": 0.8,
+      "_src": "transcript_adapter_antigravitytranscriptadapter",
+      "_tgt": "models_coverageinfo",
+      "source": "models_coverageinfo",
+      "target": "transcript_adapter_antigravitytranscriptadapter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L10",
+      "weight": 0.8,
+      "_src": "transcript_adapter_rationale_1",
+      "_tgt": "models_coverageinfo",
+      "source": "models_coverageinfo",
+      "target": "transcript_adapter_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L10",
+      "weight": 0.8,
+      "_src": "transcript_adapter_rationale_16",
+      "_tgt": "models_coverageinfo",
+      "source": "models_coverageinfo",
+      "target": "transcript_adapter_rationale_16",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L10",
+      "weight": 0.8,
+      "_src": "transcript_adapter_rationale_20",
+      "_tgt": "models_coverageinfo",
+      "source": "models_coverageinfo",
+      "target": "transcript_adapter_rationale_20",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L10",
+      "weight": 0.8,
+      "_src": "transcript_adapter_rationale_71",
+      "_tgt": "models_coverageinfo",
+      "source": "models_coverageinfo",
+      "target": "transcript_adapter_rationale_71",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter_compute_coverage",
+      "_tgt": "models_coverageinfo",
+      "source": "models_coverageinfo",
+      "target": "transcript_adapter_antigravitytranscriptadapter_compute_coverage"
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_src": "models_quotabucket",
+      "_tgt": "basemodel",
+      "source": "basemodel",
+      "target": "models_quotabucket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "_src": "models_quotaoverview",
+      "_tgt": "basemodel",
+      "source": "basemodel",
+      "target": "models_quotaoverview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "_src": "models_conversationrecord",
+      "_tgt": "basemodel",
+      "source": "basemodel",
+      "target": "models_conversationrecord",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L74",
+      "weight": 1.0,
+      "_src": "models_manualsnapshotrequest",
+      "_tgt": "basemodel",
+      "source": "basemodel",
+      "target": "models_manualsnapshotrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "_src": "models_whatifrequest",
+      "_tgt": "basemodel",
+      "source": "basemodel",
+      "target": "models_whatifrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L88",
+      "weight": 1.0,
+      "_src": "models_whatifresponse",
+      "_tgt": "basemodel",
+      "source": "basemodel",
+      "target": "models_whatifresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L98",
+      "weight": 1.0,
+      "_src": "models_promptoptimizerequest",
+      "_tgt": "basemodel",
+      "source": "basemodel",
+      "target": "models_promptoptimizerequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models.py",
+      "source_location": "L103",
+      "weight": 1.0,
+      "_src": "models_promptoptimizeresponse",
+      "_tgt": "basemodel",
+      "source": "basemodel",
+      "target": "models_promptoptimizeresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L9",
+      "weight": 0.8,
+      "_src": "agy_cli_adapter_agycliadapter",
+      "_tgt": "models_quotabucket",
+      "source": "models_quotabucket",
+      "target": "agy_cli_adapter_agycliadapter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L9",
+      "weight": 0.8,
+      "_src": "agy_cli_adapter_rationale_1",
+      "_tgt": "models_quotabucket",
+      "source": "models_quotabucket",
+      "target": "agy_cli_adapter_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L9",
+      "weight": 0.8,
+      "_src": "agy_cli_adapter_rationale_13",
+      "_tgt": "models_quotabucket",
+      "source": "models_quotabucket",
+      "target": "agy_cli_adapter_rationale_13",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L9",
+      "weight": 0.8,
+      "_src": "agy_cli_adapter_rationale_30",
+      "_tgt": "models_quotabucket",
+      "source": "models_quotabucket",
+      "target": "agy_cli_adapter_rationale_30",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L71",
+      "weight": 1.0,
+      "_src": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
+      "_tgt": "models_quotabucket",
+      "source": "models_quotabucket",
+      "target": "agy_cli_adapter_agycliadapter_fetch_quota_buckets"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "storage_localstorage",
+      "_tgt": "models_conversationrecord",
+      "source": "models_conversationrecord",
+      "target": "storage_localstorage",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "storage_rationale_1",
+      "_tgt": "models_conversationrecord",
+      "source": "models_conversationrecord",
+      "target": "storage_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "storage_rationale_16",
+      "_tgt": "models_conversationrecord",
+      "source": "models_conversationrecord",
+      "target": "storage_rationale_16",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L187",
+      "weight": 1.0,
+      "_src": "storage_localstorage_list_conversations",
+      "_tgt": "models_conversationrecord",
+      "source": "models_conversationrecord",
+      "target": "storage_localstorage_list_conversations"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "storage_localstorage",
+      "_tgt": "models_manualsnapshotrequest",
+      "source": "models_manualsnapshotrequest",
+      "target": "storage_localstorage",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "storage_rationale_1",
+      "_tgt": "models_manualsnapshotrequest",
+      "source": "models_manualsnapshotrequest",
+      "target": "storage_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "storage_rationale_16",
+      "_tgt": "models_manualsnapshotrequest",
+      "source": "models_manualsnapshotrequest",
+      "target": "storage_rationale_16",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\services\\simulator.py",
+      "source_location": "L5",
+      "weight": 0.8,
+      "_src": "simulator_rationale_1",
+      "_tgt": "models_whatifrequest",
+      "source": "models_whatifrequest",
+      "target": "simulator_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\services\\simulator.py",
+      "source_location": "L5",
+      "weight": 0.8,
+      "_src": "simulator_rationale_1",
+      "_tgt": "models_whatifresponse",
+      "source": "models_whatifresponse",
+      "target": "simulator_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\services\\simulator.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "simulator_simulate_workload",
+      "_tgt": "models_whatifresponse",
+      "source": "models_whatifresponse",
+      "target": "simulator_simulate_workload"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\services\\optimizer.py",
+      "source_location": "L5",
+      "weight": 0.8,
+      "_src": "optimizer_rationale_1",
+      "_tgt": "models_promptoptimizerequest",
+      "source": "models_promptoptimizerequest",
+      "target": "optimizer_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\services\\optimizer.py",
+      "source_location": "L5",
+      "weight": 0.8,
+      "_src": "optimizer_rationale_1",
+      "_tgt": "models_promptoptimizeresponse",
+      "source": "models_promptoptimizeresponse",
+      "target": "optimizer_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\services\\optimizer.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_src": "optimizer_optimize_prompt",
+      "_tgt": "models_promptoptimizeresponse",
+      "source": "models_promptoptimizeresponse",
+      "target": "optimizer_optimize_prompt"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "_src": "backend_app_security_py",
+      "_tgt": "security_write_session_token_file",
+      "source": "backend_app_security_py",
+      "target": "security_write_session_token_file",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L53",
+      "weight": 1.0,
+      "_src": "backend_app_security_py",
+      "_tgt": "security_redact_secrets",
+      "source": "backend_app_security_py",
+      "target": "security_redact_secrets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "_src": "backend_app_security_py",
+      "_tgt": "security_extract_host",
+      "source": "backend_app_security_py",
+      "target": "security_extract_host",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L71",
+      "weight": 1.0,
+      "_src": "backend_app_security_py",
+      "_tgt": "security_check_host_and_origin",
+      "source": "backend_app_security_py",
+      "target": "security_check_host_and_origin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_src": "backend_app_security_py",
+      "_tgt": "security_require_auth",
+      "source": "backend_app_security_py",
+      "target": "security_require_auth",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L96",
+      "weight": 1.0,
+      "_src": "backend_app_security_py",
+      "_tgt": "security_require_permission",
+      "source": "backend_app_security_py",
+      "target": "security_require_permission",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L105",
+      "weight": 1.0,
+      "_src": "backend_app_security_py",
+      "_tgt": "security_contains_banned_endpoint",
+      "source": "backend_app_security_py",
+      "target": "security_contains_banned_endpoint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "security_rationale_1",
+      "_tgt": "backend_app_security_py",
+      "source": "backend_app_security_py",
+      "target": "security_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_src": "backend_app_storage_py",
+      "_tgt": "backend_app_security_py",
+      "source": "backend_app_security_py",
+      "target": "backend_app_storage_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "backend_app_adapters_transcript_adapter_py",
+      "_tgt": "backend_app_security_py",
+      "source": "backend_app_security_py",
+      "target": "backend_app_adapters_transcript_adapter_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\services\\optimizer.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_src": "backend_app_services_optimizer_py",
+      "_tgt": "backend_app_security_py",
+      "source": "backend_app_security_py",
+      "target": "backend_app_services_optimizer_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "_src": "security_rationale_47",
+      "_tgt": "security_write_session_token_file",
+      "source": "security_write_session_token_file",
+      "target": "security_rationale_47",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "_src": "security_rationale_54",
+      "_tgt": "security_redact_secrets",
+      "source": "security_redact_secrets",
+      "target": "security_rationale_54",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "_src": "storage_localstorage_save_manual_snapshot",
+      "_tgt": "security_redact_secrets",
+      "source": "security_redact_secrets",
+      "target": "storage_localstorage_save_manual_snapshot"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L137",
+      "weight": 1.0,
+      "_src": "storage_localstorage_upsert_conversation_meta",
+      "_tgt": "security_redact_secrets",
+      "source": "security_redact_secrets",
+      "target": "storage_localstorage_upsert_conversation_meta"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L208",
+      "weight": 1.0,
+      "_src": "storage_localstorage_log_audit",
+      "_tgt": "security_redact_secrets",
+      "source": "security_redact_secrets",
+      "target": "storage_localstorage_log_audit"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter_read_titles_readonly",
+      "_tgt": "security_redact_secrets",
+      "source": "security_redact_secrets",
+      "target": "transcript_adapter_antigravitytranscriptadapter_read_titles_readonly"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L127",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "_tgt": "security_redact_secrets",
+      "source": "security_redact_secrets",
+      "target": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\services\\optimizer.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_src": "optimizer_optimize_prompt",
+      "_tgt": "security_redact_secrets",
+      "source": "security_redact_secrets",
+      "target": "optimizer_optimize_prompt"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L145",
+      "weight": 1.0,
+      "_src": "test_suite_test_secret_redaction_and_zero_non_loopback_egress",
+      "_tgt": "security_redact_secrets",
+      "source": "security_redact_secrets",
+      "target": "test_suite_test_secret_redaction_and_zero_non_loopback_egress"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_src": "security_check_host_and_origin",
+      "_tgt": "security_extract_host",
+      "source": "security_extract_host",
+      "target": "security_check_host_and_origin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "_src": "security_rationale_72",
+      "_tgt": "security_check_host_and_origin",
+      "source": "security_check_host_and_origin",
+      "target": "security_rationale_72",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L86",
+      "weight": 1.0,
+      "_src": "security_rationale_86",
+      "_tgt": "security_require_auth",
+      "source": "security_require_auth",
+      "target": "security_rationale_86",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "_src": "security_rationale_97",
+      "_tgt": "security_require_permission",
+      "source": "security_require_permission",
+      "target": "security_rationale_97",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\security.py",
+      "source_location": "L106",
+      "weight": 1.0,
+      "_src": "security_rationale_106",
+      "_tgt": "security_contains_banned_endpoint",
+      "source": "security_contains_banned_endpoint",
+      "target": "security_rationale_106",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L203",
+      "weight": 1.0,
+      "_src": "test_suite_test_static_guard_no_banned_endpoints",
+      "_tgt": "security_contains_banned_endpoint",
+      "source": "security_contains_banned_endpoint",
+      "target": "test_suite_test_static_guard_no_banned_endpoints"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "backend_app_storage_py",
+      "_tgt": "storage_localstorage",
+      "source": "backend_app_storage_py",
+      "target": "storage_localstorage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_src": "backend_app_storage_py",
+      "_tgt": "storage_connect",
+      "source": "backend_app_storage_py",
+      "target": "storage_connect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "storage_rationale_1",
+      "_tgt": "backend_app_storage_py",
+      "source": "backend_app_storage_py",
+      "target": "storage_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_src": "backend_app_adapters_transcript_adapter_py",
+      "_tgt": "backend_app_storage_py",
+      "source": "backend_app_storage_py",
+      "target": "backend_app_adapters_transcript_adapter_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_src": "storage_localstorage",
+      "_tgt": "storage_localstorage_init",
+      "source": "storage_localstorage",
+      "target": "storage_localstorage_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_src": "storage_localstorage",
+      "_tgt": "storage_localstorage_init_schema",
+      "source": "storage_localstorage",
+      "target": "storage_localstorage_init_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_src": "storage_localstorage",
+      "_tgt": "storage_localstorage_save_manual_snapshot",
+      "source": "storage_localstorage",
+      "target": "storage_localstorage_save_manual_snapshot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L106",
+      "weight": 1.0,
+      "_src": "storage_localstorage",
+      "_tgt": "storage_localstorage_get_latest_snapshot",
+      "source": "storage_localstorage",
+      "target": "storage_localstorage_get_latest_snapshot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L111",
+      "weight": 1.0,
+      "_src": "storage_localstorage",
+      "_tgt": "storage_localstorage_upsert_usage_steps_batch",
+      "source": "storage_localstorage",
+      "target": "storage_localstorage_upsert_usage_steps_batch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L130",
+      "weight": 1.0,
+      "_src": "storage_localstorage",
+      "_tgt": "storage_localstorage_upsert_conversation_meta",
+      "source": "storage_localstorage",
+      "target": "storage_localstorage_upsert_conversation_meta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L151",
+      "weight": 1.0,
+      "_src": "storage_localstorage",
+      "_tgt": "storage_localstorage_get_token_totals",
+      "source": "storage_localstorage",
+      "target": "storage_localstorage_get_token_totals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L164",
+      "weight": 1.0,
+      "_src": "storage_localstorage",
+      "_tgt": "storage_localstorage_list_conversations",
+      "source": "storage_localstorage",
+      "target": "storage_localstorage_list_conversations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L203",
+      "weight": 1.0,
+      "_src": "storage_localstorage",
+      "_tgt": "storage_localstorage_log_audit",
+      "source": "storage_localstorage",
+      "target": "storage_localstorage_log_audit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L211",
+      "weight": 1.0,
+      "_src": "storage_localstorage",
+      "_tgt": "storage_localstorage_wipe_all_data",
+      "source": "storage_localstorage",
+      "target": "storage_localstorage_wipe_all_data",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_src": "storage_rationale_16",
+      "_tgt": "storage_localstorage",
+      "source": "storage_localstorage",
+      "target": "storage_rationale_16",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "transcript_adapter_schemadrifterror",
+      "_tgt": "storage_localstorage",
+      "source": "storage_localstorage",
+      "target": "transcript_adapter_schemadrifterror",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "transcript_adapter_antigravitytranscriptadapter",
+      "_tgt": "storage_localstorage",
+      "source": "storage_localstorage",
+      "target": "transcript_adapter_antigravitytranscriptadapter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "transcript_adapter_rationale_1",
+      "_tgt": "storage_localstorage",
+      "source": "storage_localstorage",
+      "target": "transcript_adapter_rationale_1",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "transcript_adapter_rationale_16",
+      "_tgt": "storage_localstorage",
+      "source": "storage_localstorage",
+      "target": "transcript_adapter_rationale_16",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "transcript_adapter_rationale_20",
+      "_tgt": "storage_localstorage",
+      "source": "storage_localstorage",
+      "target": "transcript_adapter_rationale_20",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "transcript_adapter_rationale_71",
+      "_tgt": "storage_localstorage",
+      "source": "storage_localstorage",
+      "target": "transcript_adapter_rationale_71",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_src": "storage_localstorage_init",
+      "_tgt": "storage_localstorage_init_schema",
+      "source": "storage_localstorage_init",
+      "target": "storage_localstorage_init_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_src": "storage_localstorage_init_schema",
+      "_tgt": "storage_connect",
+      "source": "storage_connect",
+      "target": "storage_localstorage_init_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L87",
+      "weight": 1.0,
+      "_src": "storage_localstorage_save_manual_snapshot",
+      "_tgt": "storage_connect",
+      "source": "storage_connect",
+      "target": "storage_localstorage_save_manual_snapshot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L107",
+      "weight": 1.0,
+      "_src": "storage_localstorage_get_latest_snapshot",
+      "_tgt": "storage_connect",
+      "source": "storage_connect",
+      "target": "storage_localstorage_get_latest_snapshot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L114",
+      "weight": 1.0,
+      "_src": "storage_localstorage_upsert_usage_steps_batch",
+      "_tgt": "storage_connect",
+      "source": "storage_connect",
+      "target": "storage_localstorage_upsert_usage_steps_batch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L138",
+      "weight": 1.0,
+      "_src": "storage_localstorage_upsert_conversation_meta",
+      "_tgt": "storage_connect",
+      "source": "storage_connect",
+      "target": "storage_localstorage_upsert_conversation_meta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L152",
+      "weight": 1.0,
+      "_src": "storage_localstorage_get_token_totals",
+      "_tgt": "storage_connect",
+      "source": "storage_connect",
+      "target": "storage_localstorage_get_token_totals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L165",
+      "weight": 1.0,
+      "_src": "storage_localstorage_list_conversations",
+      "_tgt": "storage_connect",
+      "source": "storage_connect",
+      "target": "storage_localstorage_list_conversations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L205",
+      "weight": 1.0,
+      "_src": "storage_localstorage_log_audit",
+      "_tgt": "storage_connect",
+      "source": "storage_connect",
+      "target": "storage_localstorage_log_audit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\storage.py",
+      "source_location": "L212",
+      "weight": 1.0,
+      "_src": "storage_localstorage_wipe_all_data",
+      "_tgt": "storage_connect",
+      "source": "storage_connect",
+      "target": "storage_localstorage_wipe_all_data",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L115",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "_tgt": "storage_localstorage_upsert_usage_steps_batch",
+      "source": "storage_localstorage_upsert_usage_steps_batch",
+      "target": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L116",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "_tgt": "storage_localstorage_upsert_conversation_meta",
+      "source": "storage_localstorage_upsert_conversation_meta",
+      "target": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_src": "backend_app_adapters_agy_cli_adapter_py",
+      "_tgt": "agy_cli_adapter_agycliadapter",
+      "source": "backend_app_adapters_agy_cli_adapter_py",
+      "target": "agy_cli_adapter_agycliadapter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_src": "backend_app_adapters_agy_cli_adapter_py",
+      "_tgt": "agy_cli_adapter_parse_pct",
+      "source": "backend_app_adapters_agy_cli_adapter_py",
+      "target": "agy_cli_adapter_parse_pct",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "agy_cli_adapter_rationale_1",
+      "_tgt": "backend_app_adapters_agy_cli_adapter_py",
+      "source": "backend_app_adapters_agy_cli_adapter_py",
+      "target": "agy_cli_adapter_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_src": "agy_cli_adapter_agycliadapter",
+      "_tgt": "agy_cli_adapter_agycliadapter_find_binary",
+      "source": "agy_cli_adapter_agycliadapter",
+      "target": "agy_cli_adapter_agycliadapter_find_binary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_src": "agy_cli_adapter_agycliadapter",
+      "_tgt": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
+      "source": "agy_cli_adapter_agycliadapter",
+      "target": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "agy_cli_adapter_rationale_13",
+      "_tgt": "agy_cli_adapter_agycliadapter",
+      "source": "agy_cli_adapter_agycliadapter",
+      "target": "agy_cli_adapter_rationale_13",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_src": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
+      "_tgt": "agy_cli_adapter_agycliadapter_find_binary",
+      "source": "agy_cli_adapter_agycliadapter_find_binary",
+      "target": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "_src": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
+      "_tgt": "agy_cli_adapter_parse_pct",
+      "source": "agy_cli_adapter_parse_pct",
+      "target": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_src": "agy_cli_adapter_rationale_30",
+      "_tgt": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
+      "source": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
+      "target": "agy_cli_adapter_rationale_30",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_src": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
+      "_tgt": "tray_app_miniwidgetwindow_run",
+      "source": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
+      "target": "tray_app_miniwidgetwindow_run"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "backend_app_adapters_transcript_adapter_py",
+      "_tgt": "transcript_adapter_schemadrifterror",
+      "source": "backend_app_adapters_transcript_adapter_py",
+      "target": "transcript_adapter_schemadrifterror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_src": "backend_app_adapters_transcript_adapter_py",
+      "_tgt": "transcript_adapter_antigravitytranscriptadapter",
+      "source": "backend_app_adapters_transcript_adapter_py",
+      "target": "transcript_adapter_antigravitytranscriptadapter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "transcript_adapter_rationale_1",
+      "_tgt": "backend_app_adapters_transcript_adapter_py",
+      "source": "backend_app_adapters_transcript_adapter_py",
+      "target": "transcript_adapter_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "transcript_adapter_schemadrifterror",
+      "_tgt": "exception",
+      "source": "transcript_adapter_schemadrifterror",
+      "target": "exception",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L101",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "_tgt": "transcript_adapter_schemadrifterror",
+      "source": "transcript_adapter_schemadrifterror",
+      "target": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_src": "transcript_adapter_rationale_16",
+      "_tgt": "transcript_adapter_schemadrifterror",
+      "source": "transcript_adapter_schemadrifterror",
+      "target": "transcript_adapter_rationale_16",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter",
+      "_tgt": "transcript_adapter_antigravitytranscriptadapter_init",
+      "source": "transcript_adapter_antigravitytranscriptadapter",
+      "target": "transcript_adapter_antigravitytranscriptadapter_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter",
+      "_tgt": "transcript_adapter_antigravitytranscriptadapter_compute_coverage",
+      "source": "transcript_adapter_antigravitytranscriptadapter",
+      "target": "transcript_adapter_antigravitytranscriptadapter_compute_coverage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter",
+      "_tgt": "transcript_adapter_antigravitytranscriptadapter_read_titles_readonly",
+      "source": "transcript_adapter_antigravitytranscriptadapter",
+      "target": "transcript_adapter_antigravitytranscriptadapter_read_titles_readonly",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L70",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter",
+      "_tgt": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "source": "transcript_adapter_antigravitytranscriptadapter",
+      "target": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_src": "transcript_adapter_rationale_20",
+      "_tgt": "transcript_adapter_antigravitytranscriptadapter",
+      "source": "transcript_adapter_antigravitytranscriptadapter",
+      "target": "transcript_adapter_rationale_20",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "_tgt": "transcript_adapter_antigravitytranscriptadapter_compute_coverage",
+      "source": "transcript_adapter_antigravitytranscriptadapter_compute_coverage",
+      "target": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L77",
+      "weight": 1.0,
+      "_src": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "_tgt": "transcript_adapter_antigravitytranscriptadapter_read_titles_readonly",
+      "source": "transcript_adapter_antigravitytranscriptadapter_read_titles_readonly",
+      "target": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\adapters\\transcript_adapter.py",
+      "source_location": "L71",
+      "weight": 1.0,
+      "_src": "transcript_adapter_rationale_71",
+      "_tgt": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "source": "transcript_adapter_antigravitytranscriptadapter_sync_to_storage",
+      "target": "transcript_adapter_rationale_71",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\services\\optimizer.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "backend_app_services_optimizer_py",
+      "_tgt": "optimizer_optimize_prompt",
+      "source": "backend_app_services_optimizer_py",
+      "target": "optimizer_optimize_prompt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\services\\optimizer.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "optimizer_rationale_1",
+      "_tgt": "backend_app_services_optimizer_py",
+      "source": "backend_app_services_optimizer_py",
+      "target": "optimizer_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\services\\simulator.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "backend_app_services_simulator_py",
+      "_tgt": "simulator_simulate_workload",
+      "source": "backend_app_services_simulator_py",
+      "target": "simulator_simulate_workload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\services\\simulator.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "simulator_rationale_1",
+      "_tgt": "backend_app_services_simulator_py",
+      "source": "backend_app_services_simulator_py",
+      "target": "simulator_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_src": "backend_tests_test_suite_py",
+      "_tgt": "test_suite_client_and_dirs",
+      "source": "backend_tests_test_suite_py",
+      "target": "test_suite_client_and_dirs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_src": "backend_tests_test_suite_py",
+      "_tgt": "test_suite_auth_headers",
+      "source": "backend_tests_test_suite_py",
+      "target": "test_suite_auth_headers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "_src": "backend_tests_test_suite_py",
+      "_tgt": "test_suite_test_health_auth_and_host_guard",
+      "source": "backend_tests_test_suite_py",
+      "target": "test_suite_test_health_auth_and_host_guard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L80",
+      "weight": 1.0,
+      "_src": "backend_tests_test_suite_py",
+      "_tgt": "test_suite_test_rbac_viewer_cannot_delete_or_escalate_via_header",
+      "source": "backend_tests_test_suite_py",
+      "target": "test_suite_test_rbac_viewer_cannot_delete_or_escalate_via_header",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L95",
+      "weight": 1.0,
+      "_src": "backend_tests_test_suite_py",
+      "_tgt": "test_suite_test_overview_coverage_and_idempotent_ingestion",
+      "source": "backend_tests_test_suite_py",
+      "target": "test_suite_test_overview_coverage_and_idempotent_ingestion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L108",
+      "weight": 1.0,
+      "_src": "backend_tests_test_suite_py",
+      "_tgt": "test_suite_test_manual_snapshot_and_wipe",
+      "source": "backend_tests_test_suite_py",
+      "target": "test_suite_test_manual_snapshot_and_wipe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L131",
+      "weight": 1.0,
+      "_src": "backend_tests_test_suite_py",
+      "_tgt": "test_suite_test_schema_drift_circuit_breaker",
+      "source": "backend_tests_test_suite_py",
+      "target": "test_suite_test_schema_drift_circuit_breaker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L143",
+      "weight": 1.0,
+      "_src": "backend_tests_test_suite_py",
+      "_tgt": "test_suite_test_secret_redaction_and_zero_non_loopback_egress",
+      "source": "backend_tests_test_suite_py",
+      "target": "test_suite_test_secret_redaction_and_zero_non_loopback_egress",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L162",
+      "weight": 1.0,
+      "_src": "backend_tests_test_suite_py",
+      "_tgt": "test_suite_test_tray_widget_loopback_validation",
+      "source": "backend_tests_test_suite_py",
+      "target": "test_suite_test_tray_widget_loopback_validation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L172",
+      "weight": 1.0,
+      "_src": "backend_tests_test_suite_py",
+      "_tgt": "test_suite_test_prompt_optimizer_eval_suite",
+      "source": "backend_tests_test_suite_py",
+      "target": "test_suite_test_prompt_optimizer_eval_suite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L194",
+      "weight": 1.0,
+      "_src": "backend_tests_test_suite_py",
+      "_tgt": "test_suite_test_static_guard_no_banned_endpoints",
+      "source": "backend_tests_test_suite_py",
+      "target": "test_suite_test_static_guard_no_banned_endpoints",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "test_suite_rationale_1",
+      "_tgt": "backend_tests_test_suite_py",
+      "source": "backend_tests_test_suite_py",
+      "target": "test_suite_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "_src": "test_suite_test_overview_coverage_and_idempotent_ingestion",
+      "_tgt": "test_suite_auth_headers",
+      "source": "test_suite_auth_headers",
+      "target": "test_suite_test_overview_coverage_and_idempotent_ingestion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L112",
+      "weight": 1.0,
+      "_src": "test_suite_test_manual_snapshot_and_wipe",
+      "_tgt": "test_suite_auth_headers",
+      "source": "test_suite_auth_headers",
+      "target": "test_suite_test_manual_snapshot_and_wipe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L137",
+      "weight": 1.0,
+      "_src": "test_suite_test_schema_drift_circuit_breaker",
+      "_tgt": "test_suite_auth_headers",
+      "source": "test_suite_auth_headers",
+      "target": "test_suite_test_schema_drift_circuit_breaker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L159",
+      "weight": 1.0,
+      "_src": "test_suite_test_secret_redaction_and_zero_non_loopback_egress",
+      "_tgt": "test_suite_auth_headers",
+      "source": "test_suite_auth_headers",
+      "target": "test_suite_test_secret_redaction_and_zero_non_loopback_egress",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L176",
+      "weight": 1.0,
+      "_src": "test_suite_test_prompt_optimizer_eval_suite",
+      "_tgt": "test_suite_auth_headers",
+      "source": "test_suite_auth_headers",
+      "target": "test_suite_test_prompt_optimizer_eval_suite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\tests\\test_suite.py",
+      "source_location": "L167",
+      "weight": 1.0,
+      "_src": "test_suite_test_tray_widget_loopback_validation",
+      "_tgt": "tray_app_validate_loopback_url",
+      "source": "test_suite_test_tray_widget_loopback_validation",
+      "target": "tray_app_validate_loopback_url"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\App.tsx",
+      "source_location": "L46",
+      "weight": 1.0,
+      "_src": "frontend_src_app_tsx",
+      "_tgt": "app_syncfromlocalbackend",
+      "source": "frontend_src_app_tsx",
+      "target": "app_syncfromlocalbackend",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\App.tsx",
+      "source_location": "L74",
+      "weight": 1.0,
+      "_src": "frontend_src_app_tsx",
+      "_tgt": "app_handletogglemode",
+      "source": "frontend_src_app_tsx",
+      "target": "app_handletogglemode",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\App.tsx",
+      "source_location": "L86",
+      "weight": 1.0,
+      "_src": "frontend_src_app_tsx",
+      "_tgt": "app_handleapplysnapshot",
+      "source": "frontend_src_app_tsx",
+      "target": "app_handleapplysnapshot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\App.tsx",
+      "source_location": "L137",
+      "weight": 1.0,
+      "_src": "frontend_src_app_tsx",
+      "_tgt": "app_handleoptimize",
+      "source": "frontend_src_app_tsx",
+      "target": "app_handleoptimize",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\App.tsx",
+      "source_location": "L78",
+      "weight": 1.0,
+      "_src": "app_handletogglemode",
+      "_tgt": "app_syncfromlocalbackend",
+      "source": "app_syncfromlocalbackend",
+      "target": "app_handletogglemode",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\App.tsx",
+      "source_location": "L108",
+      "weight": 1.0,
+      "_src": "app_handleapplysnapshot",
+      "_tgt": "app_syncfromlocalbackend",
+      "source": "app_syncfromlocalbackend",
+      "target": "app_handleapplysnapshot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_src": "tray_widget_tray_app_py",
+      "_tgt": "tray_app_validate_loopback_url",
+      "source": "tray_widget_tray_app_py",
+      "target": "tray_app_validate_loopback_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_src": "tray_widget_tray_app_py",
+      "_tgt": "tray_app_load_session_token",
+      "source": "tray_widget_tray_app_py",
+      "target": "tray_app_load_session_token",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L45",
+      "weight": 1.0,
+      "_src": "tray_widget_tray_app_py",
+      "_tgt": "tray_app_enable_windows_dpi_awareness",
+      "source": "tray_widget_tray_app_py",
+      "target": "tray_app_enable_windows_dpi_awareness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "_src": "tray_widget_tray_app_py",
+      "_tgt": "tray_app_fetch_local_overview",
+      "source": "tray_widget_tray_app_py",
+      "target": "tray_app_fetch_local_overview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "_src": "tray_widget_tray_app_py",
+      "_tgt": "tray_app_create_tray_icon_image",
+      "source": "tray_widget_tray_app_py",
+      "target": "tray_app_create_tray_icon_image",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "_src": "tray_widget_tray_app_py",
+      "_tgt": "tray_app_miniwidgetwindow",
+      "source": "tray_widget_tray_app_py",
+      "target": "tray_app_miniwidgetwindow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L151",
+      "weight": 1.0,
+      "_src": "tray_widget_tray_app_py",
+      "_tgt": "tray_app_run_tray",
+      "source": "tray_widget_tray_app_py",
+      "target": "tray_app_run_tray",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "tray_app_rationale_1",
+      "_tgt": "tray_widget_tray_app_py",
+      "source": "tray_widget_tray_app_py",
+      "target": "tray_app_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "_src": "tray_app_fetch_local_overview",
+      "_tgt": "tray_app_load_session_token",
+      "source": "tray_app_load_session_token",
+      "target": "tray_app_fetch_local_overview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_src": "tray_app_miniwidgetwindow_init",
+      "_tgt": "tray_app_enable_windows_dpi_awareness",
+      "source": "tray_app_enable_windows_dpi_awareness",
+      "target": "tray_app_miniwidgetwindow_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L130",
+      "weight": 1.0,
+      "_src": "tray_app_miniwidgetwindow_refresh_worker",
+      "_tgt": "tray_app_fetch_local_overview",
+      "source": "tray_app_fetch_local_overview",
+      "target": "tray_app_miniwidgetwindow_refresh_worker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L53",
+      "weight": 1.0,
+      "_src": "tray_app_rationale_53",
+      "_tgt": "tray_app_fetch_local_overview",
+      "source": "tray_app_fetch_local_overview",
+      "target": "tray_app_rationale_53",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L163",
+      "weight": 1.0,
+      "_src": "tray_app_run_tray",
+      "_tgt": "tray_app_create_tray_icon_image",
+      "source": "tray_app_create_tray_icon_image",
+      "target": "tray_app_run_tray",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "_src": "tray_app_miniwidgetwindow",
+      "_tgt": "tray_app_miniwidgetwindow_init",
+      "source": "tray_app_miniwidgetwindow",
+      "target": "tray_app_miniwidgetwindow_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L125",
+      "weight": 1.0,
+      "_src": "tray_app_miniwidgetwindow",
+      "_tgt": "tray_app_miniwidgetwindow_refresh_async",
+      "source": "tray_app_miniwidgetwindow",
+      "target": "tray_app_miniwidgetwindow_refresh_async",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L128",
+      "weight": 1.0,
+      "_src": "tray_app_miniwidgetwindow",
+      "_tgt": "tray_app_miniwidgetwindow_refresh_worker",
+      "source": "tray_app_miniwidgetwindow",
+      "target": "tray_app_miniwidgetwindow_refresh_worker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L140",
+      "weight": 1.0,
+      "_src": "tray_app_miniwidgetwindow",
+      "_tgt": "tray_app_miniwidgetwindow_apply_ui",
+      "source": "tray_app_miniwidgetwindow",
+      "target": "tray_app_miniwidgetwindow_apply_ui",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L144",
+      "weight": 1.0,
+      "_src": "tray_app_miniwidgetwindow",
+      "_tgt": "tray_app_miniwidgetwindow_quit",
+      "source": "tray_app_miniwidgetwindow",
+      "target": "tray_app_miniwidgetwindow_quit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L147",
+      "weight": 1.0,
+      "_src": "tray_app_miniwidgetwindow",
+      "_tgt": "tray_app_miniwidgetwindow_run",
+      "source": "tray_app_miniwidgetwindow",
+      "target": "tray_app_miniwidgetwindow_run",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L152",
+      "weight": 1.0,
+      "_src": "tray_app_run_tray",
+      "_tgt": "tray_app_miniwidgetwindow",
+      "source": "tray_app_miniwidgetwindow",
+      "target": "tray_app_run_tray",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "_src": "tray_app_rationale_73",
+      "_tgt": "tray_app_miniwidgetwindow",
+      "source": "tray_app_miniwidgetwindow",
+      "target": "tray_app_rationale_73",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_src": "tray_app_miniwidgetwindow_init",
+      "_tgt": "tray_app_miniwidgetwindow_refresh_async",
+      "source": "tray_app_miniwidgetwindow_init",
+      "target": "tray_app_miniwidgetwindow_refresh_async",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L136",
+      "weight": 1.0,
+      "_src": "tray_app_miniwidgetwindow_refresh_worker",
+      "_tgt": "tray_app_miniwidgetwindow_apply_ui",
+      "source": "tray_app_miniwidgetwindow_refresh_worker",
+      "target": "tray_app_miniwidgetwindow_apply_ui",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "tray_widget\\tray_app.py",
+      "source_location": "L171",
+      "weight": 1.0,
+      "_src": "tray_app_run_tray",
+      "_tgt": "tray_app_miniwidgetwindow_run",
+      "source": "tray_app_miniwidgetwindow_run",
+      "target": "tray_app_run_tray",
+      "confidence_score": 1.0
+    },
     {
       "relation": "references",
       "confidence": "EXTRACTED",
@@ -1050,8 +4971,8 @@
       "source_file": "05_Documentation_Deliverables_and_Approval_Gates.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "05_documentation_deliverables_and_approval_gates_six_gates",
-      "_tgt": "readme_discovery_only_constraint",
+      "_src": "readme_discovery_only_constraint",
+      "_tgt": "05_documentation_deliverables_and_approval_gates_six_gates",
       "source": "readme_discovery_only_constraint",
       "target": "05_documentation_deliverables_and_approval_gates_six_gates"
     },
@@ -1062,8 +4983,8 @@
       "source_file": "06_Master_Prompt_for_Antigravity.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "06_master_prompt_for_antigravity_kickoff_protocol",
-      "_tgt": "readme_mandatory_sequence",
+      "_src": "readme_mandatory_sequence",
+      "_tgt": "06_master_prompt_for_antigravity_kickoff_protocol",
       "source": "readme_mandatory_sequence",
       "target": "06_master_prompt_for_antigravity_kickoff_protocol"
     },
@@ -1074,8 +4995,8 @@
       "source_file": "02_Antigravity_Discovery_Assignment.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "02_antigravity_discovery_assignment_capability_verification",
-      "_tgt": "readme_no_undocumented_apis_constraint",
+      "_src": "readme_no_undocumented_apis_constraint",
+      "_tgt": "02_antigravity_discovery_assignment_capability_verification",
       "source": "readme_no_undocumented_apis_constraint",
       "target": "02_antigravity_discovery_assignment_capability_verification"
     },
@@ -1086,8 +5007,8 @@
       "source_file": "07_Open_Source_and_Existing_Product_Landscape.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "07_open_source_and_existing_product_landscape_ai_usage_hub",
-      "_tgt": "readme_no_undocumented_apis_constraint",
+      "_src": "readme_no_undocumented_apis_constraint",
+      "_tgt": "07_open_source_and_existing_product_landscape_ai_usage_hub",
       "source": "readme_no_undocumented_apis_constraint",
       "target": "07_open_source_and_existing_product_landscape_ai_usage_hub"
     },
@@ -1110,8 +5031,8 @@
       "source_file": "06_Master_Prompt_for_Antigravity.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "06_master_prompt_for_antigravity_doc",
-      "_tgt": "00_product_manager_market_research_and_discovery_doc",
+      "_src": "00_product_manager_market_research_and_discovery_doc",
+      "_tgt": "06_master_prompt_for_antigravity_doc",
       "source": "00_product_manager_market_research_and_discovery_doc",
       "target": "06_master_prompt_for_antigravity_doc"
     },
@@ -1122,8 +5043,8 @@
       "source_file": "00_Product_Manager_Market_Research_and_Discovery.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "07_open_source_and_existing_product_landscape_onwatch",
-      "_tgt": "00_product_manager_market_research_and_discovery_doc",
+      "_src": "00_product_manager_market_research_and_discovery_doc",
+      "_tgt": "07_open_source_and_existing_product_landscape_onwatch",
       "source": "00_product_manager_market_research_and_discovery_doc",
       "target": "07_open_source_and_existing_product_landscape_onwatch"
     },
@@ -1134,8 +5055,8 @@
       "source_file": "08_Native_UI_Interface_Research_Focus.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "08_native_ui_interface_research_focus_surface_separation_rule",
-      "_tgt": "00_product_manager_market_research_and_discovery_doc",
+      "_src": "00_product_manager_market_research_and_discovery_doc",
+      "_tgt": "08_native_ui_interface_research_focus_surface_separation_rule",
       "source": "00_product_manager_market_research_and_discovery_doc",
       "target": "08_native_ui_interface_research_focus_surface_separation_rule"
     },
@@ -1158,8 +5079,8 @@
       "source_file": "03_Automated_Testing_Strategy_Addendum.md",
       "source_location": null,
       "weight": 0.8,
-      "_src": "03_automated_testing_strategy_addendum_simulated_provider",
-      "_tgt": "00_product_manager_market_research_and_discovery_free_sources_constraint",
+      "_src": "00_product_manager_market_research_and_discovery_free_sources_constraint",
+      "_tgt": "03_automated_testing_strategy_addendum_simulated_provider",
       "source": "00_product_manager_market_research_and_discovery_free_sources_constraint",
       "target": "03_automated_testing_strategy_addendum_simulated_provider"
     },
@@ -1242,8 +5163,8 @@
       "source_file": "07_Open_Source_and_Existing_Product_Landscape.md",
       "source_location": null,
       "weight": 0.85,
-      "_src": "07_open_source_and_existing_product_landscape_reuse_before_build",
-      "_tgt": "01_product_definition_and_requirements_local_first_principle",
+      "_src": "01_product_definition_and_requirements_local_first_principle",
+      "_tgt": "07_open_source_and_existing_product_landscape_reuse_before_build",
       "source": "01_product_definition_and_requirements_local_first_principle",
       "target": "07_open_source_and_existing_product_landscape_reuse_before_build"
     },
@@ -1266,8 +5187,8 @@
       "source_file": "04_UI_UX_and_Google_Stitch_Workflow.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "04_ui_ux_and_google_stitch_workflow_design_system",
-      "_tgt": "01_product_definition_and_requirements_measured_vs_estimated",
+      "_src": "01_product_definition_and_requirements_measured_vs_estimated",
+      "_tgt": "04_ui_ux_and_google_stitch_workflow_design_system",
       "source": "01_product_definition_and_requirements_measured_vs_estimated",
       "target": "04_ui_ux_and_google_stitch_workflow_design_system"
     },
@@ -1278,8 +5199,8 @@
       "source_file": "04_UI_UX_and_Google_Stitch_Workflow.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "04_ui_ux_and_google_stitch_workflow_screens_inventory",
-      "_tgt": "01_product_definition_and_requirements_desktop_companion_widget",
+      "_src": "01_product_definition_and_requirements_desktop_companion_widget",
+      "_tgt": "04_ui_ux_and_google_stitch_workflow_screens_inventory",
       "source": "01_product_definition_and_requirements_desktop_companion_widget",
       "target": "04_ui_ux_and_google_stitch_workflow_screens_inventory"
     },
@@ -1290,8 +5211,8 @@
       "source_file": "08_Native_UI_Interface_Research_Focus.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "08_native_ui_interface_research_focus_antigravity_standalone_chat",
-      "_tgt": "01_product_definition_and_requirements_desktop_companion_widget",
+      "_src": "01_product_definition_and_requirements_desktop_companion_widget",
+      "_tgt": "08_native_ui_interface_research_focus_antigravity_standalone_chat",
       "source": "01_product_definition_and_requirements_desktop_companion_widget",
       "target": "08_native_ui_interface_research_focus_antigravity_standalone_chat"
     },
@@ -1302,8 +5223,8 @@
       "source_file": "04_UI_UX_and_Google_Stitch_Workflow.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "04_ui_ux_and_google_stitch_workflow_screens_inventory",
-      "_tgt": "01_product_definition_and_requirements_central_analytics_dashboard",
+      "_src": "01_product_definition_and_requirements_central_analytics_dashboard",
+      "_tgt": "04_ui_ux_and_google_stitch_workflow_screens_inventory",
       "source": "01_product_definition_and_requirements_central_analytics_dashboard",
       "target": "04_ui_ux_and_google_stitch_workflow_screens_inventory"
     },
@@ -1314,8 +5235,8 @@
       "source_file": "02_Antigravity_Discovery_Assignment.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "02_antigravity_discovery_assignment_prompt_optimizer_feasibility",
-      "_tgt": "01_product_definition_and_requirements_goal_first_prompt_optimizer",
+      "_src": "01_product_definition_and_requirements_goal_first_prompt_optimizer",
+      "_tgt": "02_antigravity_discovery_assignment_prompt_optimizer_feasibility",
       "source": "01_product_definition_and_requirements_goal_first_prompt_optimizer",
       "target": "02_antigravity_discovery_assignment_prompt_optimizer_feasibility"
     },
@@ -1326,8 +5247,8 @@
       "source_file": "03_Automated_Testing_Strategy_Addendum.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "03_automated_testing_strategy_addendum_prompt_eval",
-      "_tgt": "01_product_definition_and_requirements_goal_first_prompt_optimizer",
+      "_src": "01_product_definition_and_requirements_goal_first_prompt_optimizer",
+      "_tgt": "03_automated_testing_strategy_addendum_prompt_eval",
       "source": "01_product_definition_and_requirements_goal_first_prompt_optimizer",
       "target": "03_automated_testing_strategy_addendum_prompt_eval"
     },
@@ -1350,8 +5271,8 @@
       "source_file": "02_Antigravity_Discovery_Assignment.md",
       "source_location": null,
       "weight": 0.85,
-      "_src": "02_antigravity_discovery_assignment_architecture_alternatives",
-      "_tgt": "01_product_definition_and_requirements_windows_16gb_target",
+      "_src": "01_product_definition_and_requirements_windows_16gb_target",
+      "_tgt": "02_antigravity_discovery_assignment_architecture_alternatives",
       "source": "01_product_definition_and_requirements_windows_16gb_target",
       "target": "02_antigravity_discovery_assignment_architecture_alternatives"
     },
@@ -1362,8 +5283,8 @@
       "source_file": "03_Automated_Testing_Strategy_Addendum.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "03_automated_testing_strategy_addendum_testing_layers",
-      "_tgt": "01_product_definition_and_requirements_windows_16gb_target",
+      "_src": "01_product_definition_and_requirements_windows_16gb_target",
+      "_tgt": "03_automated_testing_strategy_addendum_testing_layers",
       "source": "01_product_definition_and_requirements_windows_16gb_target",
       "target": "03_automated_testing_strategy_addendum_testing_layers"
     },
@@ -1374,8 +5295,8 @@
       "source_file": "02_Antigravity_Discovery_Assignment.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "02_antigravity_discovery_assignment_doc",
-      "_tgt": "01_product_definition_and_requirements_tech_stack_candidates",
+      "_src": "01_product_definition_and_requirements_tech_stack_candidates",
+      "_tgt": "02_antigravity_discovery_assignment_doc",
       "source": "01_product_definition_and_requirements_tech_stack_candidates",
       "target": "02_antigravity_discovery_assignment_doc"
     },
@@ -1386,8 +5307,8 @@
       "source_file": "07_Open_Source_and_Existing_Product_Landscape.md",
       "source_location": null,
       "weight": 0.8,
-      "_src": "07_open_source_and_existing_product_landscape_tokentelemetry",
-      "_tgt": "01_product_definition_and_requirements_tech_stack_candidates",
+      "_src": "01_product_definition_and_requirements_tech_stack_candidates",
+      "_tgt": "07_open_source_and_existing_product_landscape_tokentelemetry",
       "source": "01_product_definition_and_requirements_tech_stack_candidates",
       "target": "07_open_source_and_existing_product_landscape_tokentelemetry"
     },
@@ -1398,8 +5319,8 @@
       "source_file": "04_UI_UX_and_Google_Stitch_Workflow.md",
       "source_location": null,
       "weight": 0.85,
-      "_src": "04_ui_ux_and_google_stitch_workflow_google_stitch",
-      "_tgt": "01_product_definition_and_requirements_reusable_ui_skills",
+      "_src": "01_product_definition_and_requirements_reusable_ui_skills",
+      "_tgt": "04_ui_ux_and_google_stitch_workflow_google_stitch",
       "source": "01_product_definition_and_requirements_reusable_ui_skills",
       "target": "04_ui_ux_and_google_stitch_workflow_google_stitch"
     },
@@ -1458,8 +5379,8 @@
       "source_file": "05_Documentation_Deliverables_and_Approval_Gates.md",
       "source_location": null,
       "weight": 1.0,
-      "_src": "05_documentation_deliverables_and_approval_gates_six_gates",
-      "_tgt": "04_ui_ux_and_google_stitch_workflow_google_stitch",
+      "_src": "04_ui_ux_and_google_stitch_workflow_google_stitch",
+      "_tgt": "05_documentation_deliverables_and_approval_gates_six_gates",
       "source": "04_ui_ux_and_google_stitch_workflow_google_stitch",
       "target": "05_documentation_deliverables_and_approval_gates_six_gates"
     },

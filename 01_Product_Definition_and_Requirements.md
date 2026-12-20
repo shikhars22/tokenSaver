@@ -1,8 +1,20 @@
-# 01 — AI Usage Guardian: Product Definition and Requirements
+# 01 — AI Quota Saver: Product Definition and Requirements
 
-**Working product name:** AI Usage Guardian  
-**Document status:** Provisional hypothesis baseline v0.2 — MUST be reviewed and revised after Phase 0 market research in document 00  
-**Implementation status:** Not approved
+**Product name:** AI Quota Saver *(formerly working name: AI Usage Guardian)*  
+**Document status:** Phase 0 Round 2 Revision **v0.3** — Pending User & ChatGPT Gate 1 Sign-off (v0.2 baseline preserved at `stageOneResearch/01_v0.2_baseline.md`)  
+**Implementation status:** Not approved (waiting for Gate 1–4 sign-offs)
+
+## Evidence-Linked Change Log (v0.2 → v0.3, `2026-12-20`)
+
+| Change ID | Section / Req | Change Type | Evidence / Decision | Summary |
+| :--- | :--- | :--- | :--- | :--- |
+| CHG-01 | Sec 2 (User Problem) | Modify | `E-WS1-01`..`E-WS1-04` (Corrected H1) | Reframed problem from "absence of quota UI" to **insufficient depth, missing task attribution, and hidden 5h-vs-weekly interaction** in Antigravity standalone Chat. |
+| CHG-02 | Sec 4 & 7 (Data Access) | Modify | `E-WS2-01`, `E-WS2-02`, User Gate 0.5 Approval | Permitted **version-guarded, read-only local adapters** (`transcript.jsonl`, `conversations/*.db`) with mandatory `"internal/unverified"` badge and circuit-breaker on schema drift; kept `v1internal` HTTP endpoints & `DeleteConversation` RPC **prohibited**. |
+| CHG-03 | `WGT-011`, `DASH-003`/`008` | Add | `E-WS2-01`, `E-WS2-02`, Hostile Judge Audit | Mandated UI disclosures for partial transcript coverage (`"Coverage: X / Y conversations (Z%)"`) and shared App+IDE store (`"App + IDE combined — unattributed"`). |
+| CHG-04 | `WGT-001`, `DASH-001` | Modify | User `agy` Approval, Hostile Judge Audit | Added `agy usage --json` as an approved secondary CLI adapter when installed/parity-verified, with graceful fallback to **Manual Snapshot / Unavailable** when `agy` is absent. |
+| CHG-05 | `DASH-006` | Modify | `E-WS3-02`, Hostile Judge Audit | Explicitly banned conflating hardcoded fallback API pricing with AI Pro subscription quota `%` (any API-dollar estimate must be quarantined as `est_api_equiv`). |
+| CHG-06 | Sec 4 / Experience A | Modify | `E-WS3-01`, `E-WS3-02`, Hostile Judge Audit | Selected **from-scratch Windows tray/widget shell** + selective MIT module reuse from `qiudai0627/agy-usage` (with zero-egress guarantee). |
+| CHG-07 | Sec 6B (Experience D) | Add | User Scope Expansion (`2026-12-20`) | Added **Experience D: Integrated Landing Site, Product Docs & User Trainings** (`DOCS-001`–`DOCS-006`) linking to `https://github.com/shikhars22/tokenSaver`. |
 
 
 > **Important sequencing rule:** This document captures the initial product hypothesis, not validated requirements. Do not treat its feature list, personas, scope or architecture as approved. Complete `00_Product_Manager_Market_Research_and_Discovery.md` first. Then prepare a versioned revision (for example v0.3) that records every addition, deletion, reprioritization and unresolved assumption, with links to supporting evidence. Preserve this v0.2 baseline for traceability. The Product Owner must approve the revised product direction before it becomes the active requirements baseline.
@@ -13,19 +25,20 @@ After Phase 0, maintain a requirements decision log with: requirement ID, previo
 
 ## 1. Product vision
 
-AI Usage Guardian is a local-first AI consumption intelligence, quota protection, and productivity optimization platform. It should help an individual understand how AI tools are being used, anticipate consumption, avoid unexpected quota exhaustion, and improve the efficiency and quality of AI-assisted work.
+AI Quota Saver is a local-first AI consumption intelligence, quota protection, and productivity optimization platform. It should help an individual understand how AI tools are being used, anticipate consumption, avoid unexpected quota exhaustion, and improve the efficiency and quality of AI-assisted work.
 
 It is not merely an Antigravity quota counter. Antigravity is the first integration, not the permanent product boundary.
 
-The product has two primary user experiences and one reusable prompt-engineering capability:
+The product has three primary user experiences and one reusable prompt-engineering capability:
 
-1. A lightweight Windows desktop companion/widget.
-2. A central analytics dashboard.
-3. An Antigravity prompt-engineering skill that improves task instructions before execution where supported.
+1. A lightweight Windows desktop companion/widget (Experience A).
+2. A central analytics dashboard (Experience B).
+3. An Antigravity prompt-engineering skill that improves task instructions before execution where supported (Capability C).
+4. An integrated product landing site, documentation hub, and user-friendly training portal linked to GitHub (Experience D).
 
 ## 2. User problem and context
 
-The initial motivation is unexpected AI subscription quota exhaustion. The user experienced an Antigravity quota being exhausted within a few days and then had to wait for a reset. The product should help answer:
+The initial motivation is unexpected AI subscription quota exhaustion on **Google AI Pro** in Antigravity standalone Chat on Windows. Antigravity standalone Chat **does surface** usage/quota information (`Settings > Models & Usage`, `View Usage`, and an opt-in `Context and quota indicator` ring), **but** the view is limited in analysis—lacking task/conversation attribution, historical trends, and clear 5-hour vs. weekly ceiling interaction warnings (Corrected H1, `E-WS1-01`..`E-WS1-04`). The product should help answer:
 
 - How much usage or quota has been consumed?
 - What remains, and when does it reset?
@@ -82,11 +95,11 @@ Fallbacks to evaluate:
 - A separate companion panel.
 - Supported MCP or app integration, if the standalone client genuinely supports it.
 
-Do not use undocumented/private interfaces as a foundational dependency.
+Do not use undocumented/private HTTP/RPC endpoints or brittle UI scraping. Version-guarded, read-only local adapters (`transcript.jsonl`, `conversations/*.db`) are permitted as best-effort sources per Section 7 (`CHG-02`) with explicit `"internal/unverified"` labeling and circuit-breaker fallback.
 
 ### Widget requirements
 
-- WGT-001: Show integration connection state and last update time.
+- WGT-001: Show integration connection state, active data source (`agy usage --json` when installed/parity-verified, or **Manual Snapshot / Unavailable** fallback), and last update time (`CHG-04`).
 - WGT-002: Show measured quota/usage only when the source provides it.
 - WGT-003: Distinguish measured, estimated, stale, and unavailable values.
 - WGT-004: Display reset schedule/window when reliably available.
@@ -94,8 +107,9 @@ Do not use undocumented/private interfaces as a foundational dependency.
 - WGT-006: Provide configurable warning thresholds.
 - WGT-007: Provide a prompt optimization entry point.
 - WGT-008: Provide estimated task capacity with confidence/assumption disclosure.
-- WGT-009: Remain lightweight and unobtrusive.
-- WGT-010: Fail gracefully when the host application changes or a connector stops working.
+- WGT-009: Remain lightweight and unobtrusive (true Windows system tray + companion widget; zero outbound network calls).
+- WGT-010: Fail gracefully when the host application changes or a connector stops working (circuit-breaker disable on local schema drift).
+- WGT-011: Disclose partial local coverage (`"Coverage: X / Y conversations (Z%)"`, standardized on `conversations/*.db + *.pb` as `Y`), `"internal/unverified"` provenance for local files, and `"App + IDE combined — unattributed"` when source cannot be separated.
 
 ## 5. Primary experience B — central analytics dashboard
 
@@ -118,20 +132,20 @@ The dashboard provides historical insight, analysis, configuration, and recommen
 
 ### Dashboard requirements
 
-- DASH-001: Present a clear overview of current usage and quota state.
+- DASH-001: Present a clear overview of current usage and quota state (supporting `agy usage --json` when installed/parity-verified, with graceful fallback to **Manual Snapshot / Unavailable**, `CHG-04`).
 - DASH-002: Show historical trends across selectable time ranges.
-- DASH-003: Support breakdowns by provider/model/project/task only where source data exists.
+- DASH-003: Support breakdowns by provider/model/project/task only where source data exists, and disclose `"App + IDE combined — unattributed"` when local DB rows cannot be separated (`CHG-03`).
 - DASH-004: Display forecasts with confidence and data sufficiency indicators.
 - DASH-005: Provide a what-if workload simulator.
-- DASH-006: Separate subscription quota units, tokens, and actual financial spend.
+- DASH-006: Strictly separate subscription quota units (`%` / reset window), reported tokens, and actual financial spend; never conflate hardcoded fallback API pricing with AI Pro quota (quarantine any API-dollar conversion as `est_api_equiv`).
 - DASH-007: Display recommendations with evidence and expected benefit.
-- DASH-008: Show integration health and data freshness.
-- DASH-009: Support an aggregated activity timeline.
+- DASH-008: Show integration health, data freshness, partial-coverage disclosure (`"Coverage: X / Y conversations (Z%)"`, `CHG-03`), and circuit-breaker status on local schema drift.
+- DASH-009: Support an Antigravity standalone-Chat activity timeline (multi-provider aggregation deferred per `09_Deferred_Expansion_Charter_Claude_and_Codex.md`).
 - DASH-010: Support configurable dashboard views without compromising clarity.
 
 ## 6. Primary capability C — Antigravity Prompt Engineering Skill
 
-Working name: **AI Usage Guardian — Goal-First Prompt Optimizer**.
+Working name: **AI Quota Saver — Goal-First Prompt Optimizer**.
 
 The skill should transform vague or incomplete task instructions into structured, execution-ready prompts while preserving the user's actual objective.
 
@@ -159,6 +173,19 @@ It must not merely shorten prompts. It should improve clarity, completeness, sco
 - Do not spawn additional agents as a substitute for skill reuse.
 - Determine whether Antigravity supports a reliable new-conversation event or automatic skill invocation. If not, recommend a supported user-triggered fallback.
 
+## 6B. Primary experience D — integrated landing site, product docs & user trainings
+
+A production-level web portal integrated with the analytics web app (React/Vite/Next.js), linking directly to **https://github.com/shikhars22/tokenSaver**, to onboard users and explain every capability clearly.
+
+### Documentation & training requirements
+
+- DOCS-001: Provide a public landing page clearly explaining AI Quota Saver's value proposition, Windows Antigravity standalone Chat focus, privacy/local-first guarantees, and direct GitHub links (repo, releases, contributing).
+- DOCS-002: Include interactive step-by-step product walkthroughs and video/GIF script guides covering the Windows tray widget, analytics dashboard, and prompt optimizer.
+- DOCS-003: Provide a Quick-Start & Windows Installation Guide for Antigravity `2.42+` and optional `agy` CLI setup (`agy usage --json`), including Manual Snapshot fallback steps.
+- DOCS-004: Include an **AI Pro Quota & 5h-vs-Weekly Optimization Playbook** explaining rolling windows, weekly ceilings, thinking-level burn rates, and practical quota-saving workflows.
+- DOCS-005: Provide a Troubleshooting, FAQ, and GitHub Release/Contributing guide (covering common errors, schema-drift warnings, and zero-egress privacy verification).
+- DOCS-006: Keep all docs and trainings strictly accurate to implemented behavior—never document unbuilt or deferred features (e.g., Claude/Codex) as active.
+
 ## 7. Universal integration architecture
 
 Use a modular connector architecture:
@@ -185,7 +212,7 @@ Each connector must declare capabilities independently:
 
 Do not imply all integrations support all capabilities. Consumer subscription quota data may not be available even when API usage data is.
 
-Avoid undocumented endpoints and brittle scraping as core dependencies. Evaluate official APIs, documented extension points, supported local logs, MCP, and controlled experiments.
+Undocumented HTTP/RPC endpoints (`v1internal` `loadCodeAssist`, `retrieveUserQuotaSummary`, `DeleteConversation`) and brittle UI scraping are **unconditionally prohibited**. Version-guarded, read-only local adapters (`transcript.jsonl`, `conversations/*.db`) and the documented `agy usage --json` CLI adapter are permitted as best-effort sources with explicit `"internal/unverified"` labeling, zero-egress enforcement, and graceful fallback to Manual Snapshot.
 
 ## 8. Common data model and terminology
 
@@ -214,7 +241,7 @@ Never conflate:
 - Tokens.
 - Provider-specific subscription quota units.
 - API billable usage.
-- Currency cost.
+- Currency cost (and `est_api_equiv` fallback estimates, which must never be conflated with subscription quota).
 - Estimated task capacity.
 
 ## 9. Technology and architecture candidates

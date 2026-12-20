@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/data/*.db*
+backend/data/.session_token
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Archives
+*.zip

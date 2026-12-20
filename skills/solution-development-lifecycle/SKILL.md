@@ -39,16 +39,21 @@ When the user shares a new idea, **discuss the key details before execution**:
 - Translate discovery findings into versioned, testable requirements (functional, non-functional, security, performance, and explicit out-of-scope items).
 - Maintain an evidence-linked change log when requirements evolve.
 
-### Phase 2: Architecture & Technical Design
+### Phase 2: Architecture, System Design & Scalability
 - Compare architecture alternatives with clear pros/cons, cost/security trade-offs, and data models.
-- Prefer local-first, modular, maintainable designs and reuse existing OSS/libraries where licensing permits.
+- Prefer local-first, modular (ports & adapters), maintainable designs and reuse existing OSS/libraries where licensing permits.
+- **Mandatory System Design Checklist (1 to 10,000+ Users):**
+  - **Scaling & Modularity:** Define both single-user/local resource budgets (RAM, CPU, latency) and multi-user horizontal scaling paths (stateless APIs, connection pooling, caching, async queues, CDN static edge).
+  - **Failure Handling:** Specify timeouts, retries with jitter, circuit breakers, graceful degradation, and idempotency keys.
+  - **Security, Access Control & RBAC:** Define authentication, tenant/data isolation, Roles & Permissions matrix (`Viewer`, `Member`, `Admin`, `Auditor`), secrets/PII redaction, and audit logging.
+  - **Observability & Governance:** Define SLOs/SLIs, `/healthz` + `/readyz` probes, ADRs, and release/rollback strategy.
 
 ### Phase 3: UI/UX Design & Visual Review
 - Define user flows, screen inventories, and explicit UI states (loading, empty, error, stale/estimated vs. measured).
 - Produce visual mockups or interactive prototypes (e.g., via Google Stitch or HTML/UI previews) for user review before heavy frontend build-out.
 
-### Phase 4: Test Strategy & Quality Engineering
-- Design automated tests from the start: unit, integration, E2E/UI, security, and performance tests.
+### Phase 4: Test Strategy, Evals & Quality Engineering
+- Design automated tests from the start: unit, integration, E2E/UI, security, RBAC, failure-injection (circuit breakers/timeouts), load/performance tests, and AI prompt/agent evals with concrete input/output examples.
 - Build **simulated/mocked external providers** so routine automated tests never burn real paid API credits or user quota.
 - Maintain requirements-to-test traceability and CI quality gates.
 

@@ -1,0 +1,43 @@
+name: AI Quota Saver CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  backend-and-security:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install backend dependencies
+        run: pip install -r backend/requirements.txt
+      - name: Ruff lint (backend + tray_widget)
+        run: |
+          cd backend
+          python -m ruff check app tests ../tray_widget/tray_app.py
+      - name: Pytest suite (RBAC, zero-egress, circuit-breaker, tray loopback, banned-endpoint guard, optimizer evals)
+        run: |
+          cd backend
+          python -m pytest -v
+
+  frontend-and-build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install frontend dependencies
+        run: cd frontend && npm ci
+      - name: Vitest suite
+        run: cd frontend && npm test
+      - name: TypeScript & Vite production build
+        run: cd frontend && npm run build

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Quota Saver — Design Showcase (waithowstudio Editorial System)</title>
+  <style>
+    :root {
+      --bg-dark: #161616;
+      --card-dark: #101010;
+      --well-dark: #1c1c1c;
+      --bg-light: #E9E9E9;
+      --card-light: #FFFFFF;
+      --or: #ED2D06;
+      --orb: #D42804;
+      --text-light: #FFFFFF;
+      --text-muted-dark: #8F8F8F;
+      --text-dark: #111111;
+      --text-muted-light: #5C5C5C;
+      --radius-lg: 32px;
+      --radius-md: 22px;
+      --radius-pill: 9999px;
+      --font: 'Inter Tight', 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-family: var(--font); background: var(--bg-dark); color: var(--text-light); }
+    body { overflow-x: hidden; letter-spacing: -0.02em; line-height: 1.35; }
+
+    /* Dot Matrix Overlays */
+    .dot-dark {
+      background-color: var(--bg-dark);
+      background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+      background-size: 14px 14px;
+    }
+    .dot-light {
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      background-image: radial-gradient(rgba(0, 0, 0, 0.07) 1px, transparent 1px);
+      background-size: 14px 14px;
+    }
+
+    /* Floating Adaptive Chrome */
+    .chrome {
+      position: fixed; top: 20px; left: 3%; right: 3%; z-index: 100;
+      display: flex; justify-content: space-between; align-items: center;
+      pointer-events: none;
+    }
+    .chrome > * { pointer-events: auto; }
+    .monogram {
+      width: 46px; height: 46px; border-radius: 50%;
+      background: #222; color: #fff; border: 1px solid rgba(255,255,255,0.12);
+      display: grid; place-items: center; font-weight: 700; font-size: 16px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+      transition: transform 0.25s cubic-bezier(.22,1,.36,1);
+      text-decoration: none;
+    }
+    .monogram:hover { transform: scale(1.06); }
+    .nav-cluster {
+      display: flex; gap: 10px; align-items: center;
+      background: rgba(26,26,26,0.88); backdrop-filter: blur(12px);
+      padding: 6px; border-radius: var(--radius-pill);
+      border: 1px solid rgba(255,255,255,0.1);
+      box-shadow: 0 14px 35px rgba(0,0,0,0.4);
+    }
+    .nav-btn {
+      padding: 10px 18px; border-radius: var(--radius-pill); border: none;
+      font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+      color: #fff; background: #282828; text-decoration: none;
+      display: inline-flex; align-items: center; gap: 8px;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .nav-btn:hover { transform: translateY(-1px); background: #333; }
+    .nav-btn.primary { background: var(--orb); }
+    .nav-btn.primary:hover { background: var(--or); box-shadow: 0 0 24px rgba(237,45,6,0.45); }
+
+    /* Sections */
+    .wrap { padding: 110px 3% 96px; max-width: 1400px; margin: 0 auto; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--or); margin-bottom: 18px;
+    }
+    .eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--or); }
+
+    h1 {
+      font-size: clamp(40px, 6.5vw, 88px); line-height: 0.98; letter-spacing: -0.04em;
+      font-weight: 700; margin-bottom: 24px;
+    }
+    h2 {
+      font-size: clamp(28px, 4vw, 52px); line-height: 1.04; letter-spacing: -0.035em;
+      font-weight: 700; margin-bottom: 20px;
+    }
+    .muted-dark { color: var(--text-muted-dark); }
+    .muted-light { color: var(--text-muted-light); }
+
+    /* Magnetic Pill CTA */
+    .pill {
+      display: inline-flex; align-items: center; gap: 12px;
+      padding: 14px 22px; border-radius: var(--radius-pill);
+      background: var(--or); color: #fff; font-weight: 600; font-size: 15px;
+      border: none; cursor: pointer; text-decoration: none;
+      transition: transform 0.25s cubic-bezier(.22,1,.36,1), box-shadow 0.25s ease;
+    }
+    .pill:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(237,45,6,0.4); }
+    .pill .arrow {
+      width: 28px; height: 28px; border-radius: 50%; background: #fff; color: var(--or);
+      display: grid; place-items: center; font-weight: 700;
+      transition: transform 0.25s cubic-bezier(.22,1,.36,1);
+    }
+    .pill:hover .arrow { transform: rotate(-45deg); }
+    .pill.ghost { background: #262626; color: #fff; border: 1px solid rgba(255,255,255,0.12); }
+    .pill.ghost .arrow { background: #3a3a3a; color: #fff; }
+
+    /* Bento & Spotlight Cards */
+    .bento {
+      display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; margin-top: 40px;
+    }
+    .card {
+      position: relative; overflow: hidden;
+      background: var(--card-dark); border: 1px solid rgba(255,255,255,0.07);
+      border-radius: var(--radius-lg); padding: 28px;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.35);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .card::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgba(237,45,6,0.14), transparent 70%);
+      opacity: 0; transition: opacity 0.25s ease;
+    }
+    .card:hover::before { opacity: 1; }
+    .card:hover { transform: translateY(-4px); border-color: rgba(255,255,255,0.16); }
+
+    .span-5 { grid-column: span 5; }
+    .span-7 { grid-column: span 7; }
+    .span-4 { grid-column: span 4; }
+    .span-6 { grid-column: span 6; }
+    .span-8 { grid-column: span 8; }
+    .span-12 { grid-column: span 12; }
+    @media (max-width: 900px) {
+      .span-5, .span-7, .span-4, .span-6, .span-8 { grid-column: span 12; }
+    }
+
+    /* Provenance & State Badges */
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 10px; border-radius: var(--radius-pill);
+      font-size: 11px; font-weight: 600; letter-spacing: 0.02em;
+    }
+    .b-measured { background: rgba(34,197,94,0.15); color: #4ade80; border: 1px solid rgba(74,222,128,0.3); }
+    .b-estimated { background: rgba(245,158,11,0.15); color: #fbbf24; border: 1px solid rgba(251,191,36,0.3); }
+    .b-internal { background: rgba(148,163,184,0.15); color: #cbd5e1; border: 1px solid rgba(203,213,225,0.25); }
+    .b-unavail { background: rgba(237,45,6,0.14); color: #ff6b4a; border: 1px solid rgba(237,45,6,0.3); }
+
+    /* Toggle Squash Switch */
+    .squash-toggle {
+      position: relative; width: 62px; height: 34px; border-radius: var(--radius-pill);
+      background: #2b2b2b; border: none; cursor: pointer; padding: 4px;
+      transition: background 0.25s ease;
+    }
+    .squash-toggle[aria-checked="true"] { background: var(--or); }
+    .squash-knob {
+      width: 26px; height: 26px; border-radius: 50%; background: #fff;
+      transition: transform 0.35s cubic-bezier(.34,1.56,.64,1), width 0.2s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.35);
+    }
+    .squash-toggle:active .squash-knob { width: 32px; }
+    .squash-toggle[aria-checked="true"] .squash-knob { transform: translateX(28px); }
+
+    /* Tab Pill Glide */
+    .tabs {
+      display: inline-flex; gap: 6px; padding: 6px; border-radius: var(--radius-pill);
+      background: #1c1c1c; border: 1px solid rgba(255,255,255,0.08);
+      margin-bottom: 24px;
+    }
+    .tab {
+      padding: 10px 18px; border-radius: var(--radius-pill); border: none;
+      background: transparent; color: #9a9a9a; font-family: inherit;
+      font-weight: 600; font-size: 13px; cursor: pointer; transition: all 0.2s ease;
+    }
+    .tab.active { background: var(--or); color: #fff; }
+
+    /* Light Act Cards & Sticky Sidebar */
+    .light-card {
+      background: var(--card-light); border-radius: var(--radius-lg); padding: 28px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.06); color: var(--text-dark);
+    }
+    .split-layout { display: flex; gap: 24px; align-items: flex-start; flex-wrap: wrap; }
+    .split-main { flex: 999 1 560px; display: grid; gap: 16px; }
+    .split-sticky {
+      flex: 1 1 320px; position: sticky; top: 90px;
+      background: var(--card-light); border-radius: var(--radius-lg); padding: 24px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.1); border: 1px solid rgba(0,0,0,0.06);
+    }
+    .sticky-header {
+      background: #555; color: #fff; border-radius: var(--radius-md); padding: 18px;
+      background-image: radial-gradient(rgba(255,255,255,0.14) 1px, transparent 1px);
+      background-size: 7px 7px; margin-bottom: 16px;
+    }
+
+    /* Sliders */
+    input[type="range"] {
+      width: 100%; accent-color: var(--or); cursor: pointer; height: 6px;
+    }
+
+    /* Progress Bars */
+    .bar-track { height: 10px; border-radius: 99px; background: #262626; overflow: hidden; margin-top: 8px; }
+    .bar-fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg, #F47B48, var(--or)); }
+
+    /* Windows Mini Widget Mockup */
+    .tray-widget {
+      width: 340px; background: #101010; border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 24px; padding: 20px; box-shadow: 0 28px 64px rgba(0,0,0,0.6);
+    }
+
+    /* FAQ */
+    details {
+      background: #fff; border-radius: 20px; padding: 18px 22px; margin-bottom: 10px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.04); cursor: pointer;
+    }
+    summary { font-weight: 600; font-size: 16px; list-style: none; display: flex; justify-content: space-between; }
+    details p { margin-top: 12px; color: var(--text-muted-light); font-size: 14px; }
+
+    .giant-wordmark {
+      font-size: clamp(36px, 9.5vw, 130px); font-weight: 700; letter-spacing: -0.05em;
+      line-height: 0.9; text-transform: uppercase; color: rgba(255,255,255,0.08);
+      margin-top: 48px; user-select: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Adaptive Header Chrome -->
+  <header class="chrome">
+    <a href="#hero" class="monogram">AG</a>
+    <nav class="nav-cluster">
+      <a href="#dashboard" class="nav-btn">Dashboard</a>
+      <a href="#simulator" class="nav-btn">Simulator</a>
+      <a href="#trainings" class="nav-btn">Trainings</a>
+      <a href="https://github.com/shikhars22/tokenSaver" target="_blank" class="nav-btn primary">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <!-- ACT 1: DARK EDITORIAL HERO & DASHBOARD -->
+  <section id="hero" class="dot-dark">
+    <div class="wrap">
+      <div class="eyebrow"><span class="dot"></span> Design Mockup · Antigravity 2.42 Standalone Chat (Windows)</div>
+      <h1>Never lose Antigravity <span class="muted-dark">quota unexpectedly.</span></h1>
+      <p style="max-width: 640px; color: #b9b9b9; font-size: 18px; margin-bottom: 28px;">
+        Local-first quota protection, honest token attribution, a Goal-First Prompt Optimizer, and interactive trainings—built with zero AI slop and zero outbound telemetry.
+      </p>
+      <div style="display:flex; gap:14px; flex-wrap:wrap; align-items:center;">
+        <a href="#dashboard" class="pill">Explore Interactive Mockup <span class="arrow">→</span></a>
+        <a href="https://github.com/shikhars22/tokenSaver" target="_blank" class="pill ghost">View on GitHub <span class="arrow">↗</span></a>
+        <div style="display:flex; align-items:center; gap:10px; margin-left:12px;">
+          <button class="squash-toggle" id="demoToggle" role="switch" aria-checked="true" onclick="toggleSwitch(this)">
+            <div class="squash-knob"></div>
+          </button>
+          <span style="font-size:13px; color:#b9b9b9;" id="demoLabel">AI Pro Mode: Active</span>
+        </div>
+      </div>
+
+      <!-- Bento Dashboard Preview (Exp B + Exp A) -->
+      <div id="dashboard" class="bento">
+        <div class="card span-7">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+            <span style="font-weight:600; font-size:15px;">01. 5-Hour vs. Weekly Ceiling</span>
+            <span class="badge b-unavail">Manual Snapshot / agy Fallback</span>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+            <div style="background:var(--well-dark); border-radius:20px; padding:18px;">
+              <div style="font-size:12px; color:var(--text-muted-dark);">5-HOUR ROLLING WINDOW</div>
+              <div style="font-size:46px; font-weight:700; letter-spacing:-0.04em;">68%</div>
+              <div style="font-size:12px; color:#b9b9b9;">Resets in 2h 14m</div>
+              <div class="bar-track"><div class="bar-fill" style="width:68%"></div></div>
+            </div>
+            <div style="background:var(--well-dark); border-radius:20px; padding:18px;">
+              <div style="font-size:12px; color:var(--text-muted-dark);">7-DAY WEEKLY CEILING</div>
+              <div style="font-size:46px; font-weight:700; letter-spacing:-0.04em; color:var(--or);">29%</div>
+              <div style="font-size:12px; color:#b9b9b9;">Warning: Weekly cap tighter than 5h</div>
+              <div class="bar-track"><div class="bar-fill" style="width:29%"></div></div>
+            </div>
+          </div>
+          <div style="margin-top:16px; display:flex; gap:8px; flex-wrap:wrap;">
+            <span class="badge b-measured">Measured (Transcripts)</span>
+            <span class="badge b-internal">Internal / Unverified Schema</span>
+            <span class="badge b-estimated">Coverage: 13 / 54 conversations (24.1%)</span>
+            <span class="badge b-internal">App + IDE combined — unattributed</span>
+          </div>
+        </div>
+
+        <!-- Experience A: Windows Tray Widget Preview -->
+        <div class="card span-5" style="display:flex; flex-direction:column; align-items:center; justify-content:center;">
+          <div style="font-size:12px; color:var(--text-muted-dark); margin-bottom:12px; align-self:flex-start;">02. EXPERIENCE A — WINDOWS TRAY WIDGET</div>
+          <div class="tray-widget">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+              <strong style="font-size:14px;">AI Quota Saver</strong>
+              <span class="badge b-measured" style="font-size:10px;">Zero Egress</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
+              <span style="font-size:12px; color:#9a9a9a;">5h Window</span><strong style="font-size:13px;">68% · 2h 14m</strong>
+            </div>
+            <div style="display:flex; justify-content:space-between; margin-bottom:14px;">
+              <span style="font-size:12px; color:#9a9a9a;">Weekly Cap</span><strong style="font-size:13px; color:var(--or);">29% · 3d 11h</strong>
+            </div>
+            <div style="display:flex; gap:8px;">
+              <a href="#simulator" class="nav-btn primary" style="flex:1; justify-content:center; font-size:12px; padding:8px;">Dashboard</a>
+              <a href="#optimizer" class="nav-btn" style="flex:1; justify-content:center; font-size:12px; padding:8px;">Optimize</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Capability C: Goal-First Prompt Optimizer -->
+        <div id="optimizer" class="card span-12">
+          <div class="tabs">
+            <button class="tab active" onclick="switchTab(this, 'opt')">Goal-First Prompt Optimizer (Cap C)</button>
+            <button class="tab" onclick="switchTab(this, 'timeline')">Standalone Chat Timeline</button>
+          </div>
+          <div id="tab-opt" style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+            <div style="background:var(--well-dark); border-radius:20px; padding:18px;">
+              <div style="font-size:12px; color:var(--text-muted-dark); margin-bottom:8px;">DRAFT PROMPT (LOCAL ONLY · NO AUTO-SUBMIT)</div>
+              <p style="font-size:14px; color:#d4d4d4;">"Check my repo and fix the login bug and add tests."</p>
+              <button class="pill" style="margin-top:16px; padding:10px 18px; font-size:13px;" onclick="this.innerHTML='Refined ✓ <span class=arrow>→</span>'">
+                Refine Prompt <span class="arrow">→</span>
+              </button>
+            </div>
+            <div style="background:var(--well-dark); border-radius:20px; padding:18px;">
+              <div style="font-size:12px; color:var(--or); margin-bottom:8px;">STRUCTURED OUTPUT · SAVES ~45% REWORK</div>
+              <p style="font-size:13px; color:#e5e5e5;"><strong>Goal:</strong> Isolate auth failure in target module.<br/><strong>Strategy:</strong> Inspect auth file first (skip full-repo scan); run targeted pytest.<br/><strong>Assumptions:</strong> Uses existing test fixture.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="giant-wordmark">AI QUOTA SAVER</div>
+    </div>
+  </section>
+
+  <!-- ACT 2: LIGHT EDITORIAL SIMULATOR, TRAININGS & FAQ -->
+  <section id="simulator" class="dot-light">
+    <div class="wrap">
+      <div class="eyebrow"><span class="dot"></span> Interactive Simulator & Training Portal</div>
+      <h2>Test your weekly runway <span class="muted-light">before you burn it.</span></h2>
+
+      <div class="split-layout">
+        <div class="split-main">
+          <div class="light-card">
+            <h3 style="margin-bottom:16px;">What-If Workload Simulator (Estimated)</h3>
+            <div style="margin-bottom:16px;">
+              <div style="display:flex; justify-content:space-between; font-size:14px; font-weight:600;">
+                <span>High-Thinking Agent Tasks / day</span><span id="v1">4</span>
+              </div>
+              <input type="range" min="0" max="15" value="4" oninput="updateSim()" id="s1" />
+            </div>
+            <div style="margin-bottom:16px;">
+              <div style="display:flex; justify-content:space-between; font-size:14px; font-weight:600;">
+                <span>Standard Coding / Q&A Prompts / day</span><span id="v2">18</span>
+              </div>
+              <input type="range" min="0" max="50" value="18" oninput="updateSim()" id="s2" />
+            </div>
+            <span class="badge b-estimated" style="color:#b45309; background:rgba(245,158,11,0.18);">Estimated Capacity · Never conflates API $ with AI Pro %</span>
+          </div>
+
+          <!-- Experience D: 4 Training Modules -->
+          <div id="trainings" class="light-card">
+            <h3 style="margin-bottom:14px;">Product Docs & 4 Training Modules (Experience D)</h3>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+              <div style="background:#f5f5f5; padding:16px; border-radius:18px;">
+                <strong>01. Interactive Walkthroughs</strong>
+                <p style="font-size:13px; color:var(--text-muted-light); margin-top:4px;">Step-by-step guided tours & video/GIF scripts for Widget, Dashboard, and Optimizer.</p>
+              </div>
+              <div style="background:#f5f5f5; padding:16px; border-radius:18px;">
+                <strong>02. Windows Quick-Start</strong>
+                <p style="font-size:13px; color:var(--text-muted-light); margin-top:4px;">Antigravity 2.42+ setup, optional `agy` CLI parity check, and Manual Snapshot fallback.</p>
+              </div>
+              <div style="background:#f5f5f5; padding:16px; border-radius:18px;">
+                <strong>03. AI Pro Quota Playbook</strong>
+                <p style="font-size:13px; color:var(--text-muted-light); margin-top:4px;">5h-vs-weekly ceiling mechanics, thinking-level burn rates, and prompt scoping.</p>
+              </div>
+              <div style="background:#f5f5f5; padding:16px; border-radius:18px;">
+                <strong>04. Troubleshooting & GitHub</strong>
+                <p style="font-size:13px; color:var(--text-muted-light); margin-top:4px;">Schema-drift circuit breaker, zero-egress verification, FAQ & Releases.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Accordions -->
+          <div>
+            <details open>
+              <summary>Does this read my private prompts or send data online? <span>▾</span></summary>
+              <p>No. Local runtime enforces zero non-loopback network calls and strips raw prompts and thinking traces from analytics.</p>
+            </details>
+            <details>
+              <summary>What if I don't have the `agy` CLI installed on Windows? <span>▾</span></summary>
+              <p>It gracefully falls back to Manual Snapshot entry for live quota %, while still reading your available local transcript metadata.</p>
+            </details>
+          </div>
+        </div>
+
+        <!-- Sticky Right-Hand Quota Summary Sidebar -->
+        <aside class="split-sticky">
+          <div class="sticky-header">
+            <div style="font-size:11px; opacity:0.85; text-transform:uppercase;">Sticky Runway Summary</div>
+            <div style="font-size:44px; font-weight:700; letter-spacing:-0.04em;" id="runway">~3.2 days</div>
+            <div style="font-size:12px; opacity:0.9;">Estimated AI Pro weekly runway</div>
+          </div>
+          <p style="font-size:13px; color:var(--text-muted-light); margin-bottom:16px;">
+            Adjust the workload sliders to see how high-thinking loops impact your 7-day ceiling.
+          </p>
+          <a href="https://github.com/shikhars22/tokenSaver" target="_blank" class="pill" style="width:100%; justify-content:space-between;">
+            Download on GitHub <span class="arrow">↗</span>
+          </a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Cursor-tracking spotlight on dark cards
+    document.querySelectorAll('.card').forEach(c => {
+      c.addEventListener('mousemove', e => {
+        const r = c.getBoundingClientRect();
+        c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
+    });
+    function toggleSwitch(btn) {
+      const next = btn.getAttribute('aria-checked') !== 'true';
+      btn.setAttribute('aria-checked', String(next));
+      document.getElementById('demoLabel').textContent = next ? 'AI Pro Mode: Active' : 'Static Demo Mode';
+    }
+    function switchTab(btn) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+    }
+    function updateSim() {
+      const s1 = +document.getElementById('s1').value;
+      const s2 = +document.getElementById('s2').value;
+      document.getElementById('v1').textContent = s1;
+      document.getElementById('v2').textContent = s2;
+      const load = s1 * 2.4 + s2 * 0.35;
+      const days = Math.max(0.4, (28 / Math.max(1, load))).toFixed(1);
+      document.getElementById('runway').textContent = `~${days} days`;
+    }
+  </script>
+</body>
+</html>
