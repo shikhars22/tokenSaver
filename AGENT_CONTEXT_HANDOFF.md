@@ -122,7 +122,13 @@ When opening this repo in **Antigravity on your office laptop**:
    - `cd backend && .\.venv\Scripts\python.exe -m ruff check app tests ../tray_widget/tray_app.py`
    - `cd backend && .\.venv\Scripts\python.exe -m pytest -v` (`9 passed`)
    - `cd frontend && npm.cmd test && npm.cmd run build` (`3 passed`)
-3. **Current SDLC Phase:** **Phase 6 — Formalized UAT**.
-   - Ask the user for their UAT feedback from testing `http://127.0.0.1:5173/`, `Local Backend Mode` (using `backend/data/.session_token`), and `tray_widget/tray_app.py`.
+3. **Current SDLC Phase:** **Phase 6 — Formalized UAT (Iteration 1)**.
+   - **User UAT Feedback (`2026-12-21`):**
+     1. Replace `AQ` badge with a custom SVG logo.
+     2. Pressing **Sync** in `Privacy` gave no visible feedback (errors/success were hidden on `Overview` tab).
+     3. Auto-connect local backend token via `start_all.bat` / `start_all.sh` (`?token=...`) instead of manual copy-paste.
+     4. Simulator (`What-If`) must clearly show **how many prompts remain** (`~X big tasks` / `~Y quick questions`), not just days.
+     5. Mirror `goal-first-prompt-optimizer` skill in `.agents/skills/` so it works natively inside Antigravity Chat.
+     6. Fix and verify Windows Tray Widget (`tray_widget/tray_app.py`) visibility & startup.
    - Fix any UAT issues, re-run **Hostile Judge** + all tests, then proceed to **Phase 7 (Continuous Release)** and update `skills/solution-development-lifecycle/SKILL.md` with retrospective learnings.
    - Keep `AGENT_CONTEXT_HANDOFF.md` and `graphify update .` current after code changes.

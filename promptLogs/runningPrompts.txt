@@ -43,3 +43,4 @@
 [2026-12-20T23:07:06+05:30] Created start_all.bat and start_all.sh one-click launchers.
 [2026-12-20T23:11:10+05:30] Created backend/.venv, installed all dependencies, and updated start_all.sh / start_all.bat to auto-setup environments.
 [2026-12-20T23:35:50+05:30] Expanded AGENT_CONTEXT_HANDOFF.md with complete conversation history and office-laptop Antigravity onboarding context.
+[2026-12-21T00:19:32+05:30] UAT Feedback Round 1: custom SVG logo, Privacy Sync feedback, auto-connect token, Simulator prompt counts, Prompt Helper skill inside Antigravity Chat, Windows tray widget visibility, and pre/post handoff update.

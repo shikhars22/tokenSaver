@@ -40,7 +40,13 @@ echo Starting AI Quota Saver Windows Tray Widget...
 start "AQS Tray Widget" /D "%ROOT%" "%VENV_PYW%" tray_widget\tray_app.py
 
 timeout /t 2 /nobreak >nul
-start "" "http://127.0.0.1:5173/"
+set TOKEN=
+if exist "%BACKEND%\data\.session_token" set /p TOKEN=<"%BACKEND%\data\.session_token"
+if defined TOKEN (
+  start "" "http://127.0.0.1:5173/?token=%TOKEN%"
+) else (
+  start "" "http://127.0.0.1:5173/"
+)
 
 echo.
 echo AI Quota Saver is running!

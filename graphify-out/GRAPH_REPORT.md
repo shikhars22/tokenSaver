@@ -1,7 +1,7 @@
 # Graph Report - tokenSaver  (2026-12-21)
 
 ## Corpus Check
-- 33 files · ~56,391 words
+- 33 files · ~56,847 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary

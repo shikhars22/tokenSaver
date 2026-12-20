@@ -35,6 +35,7 @@ export function App() {
   const [liveMode, setLiveMode] = useState(false);
   const [isLiveSynced, setIsLiveSynced] = useState(false);
   const [bearerToken, setBearerToken] = useState('');
+  const [syncMessage, setSyncMessage] = useState<string | null>(null);
   const [backendError, setBackendError] = useState<string | null>(null);
   const [overview, setOverview] = useState<QuotaOverview>(DEMO_OVERVIEW);
   const [conversations, setConversations] = useState<ConversationRecord[]>(DEMO_CONVERSATIONS);
@@ -66,6 +67,8 @@ export function App() {
   const weeklyPct = overview.weekly_bucket.remaining_pct ?? 29;
   const dailyBurn = highTasks * 3.8 + stdPrompts * 0.45 + repoScans * 2.5;
   const runwayDays = dailyBurn <= 0 ? 7.0 : Math.min(7.0, weeklyPct / dailyBurn);
+  const estBigTasksLeft = Math.max(0, Math.floor(weeklyPct / 3.8));
+  const estQuickQuestionsLeft = Math.max(0, Math.floor(weeklyPct / 0.45));
   const coachTip =
     runwayDays >= 4
       ? 'Tip: Your current daily pace fits comfortably inside your 7-day ceiling.'
@@ -77,14 +80,16 @@ export function App() {
             ? 'Tip: Skip Full Folder Scans today to stretch your weekly runway.'
             : 'Tip: Trim Normal Quick Questions today to protect your 7-day ceiling.';
 
-  async function syncFromLocalBackend() {
-    const tok = bearerToken.trim();
+  async function syncFromLocalBackend(tokenOverride?: string) {
+    const tok = (tokenOverride ?? bearerToken).trim();
     if (!tok) {
-      setBackendError('Optional: paste your local token in Privacy to read live logs, or just type your numbers below.');
+      setSyncMessage(null);
+      setBackendError('Optional: paste your local token below to read live Antigravity logs, or launch via start_all.bat to auto-connect.');
       return;
     }
     try {
       setBackendError(null);
+      setSyncMessage('Connecting to local Antigravity logs...');
       const headers = { Authorization: `Bearer ${tok}` };
       const [ovRes, convRes] = await Promise.all([
         fetch(`${API_BASE}/api/v1/overview`, { headers }),
@@ -92,17 +97,33 @@ export function App() {
       ]);
       if (!ovRes.ok) {
         setIsLiveSynced(false);
+        setSyncMessage(null);
         setBackendError(`Local backend returned HTTP ${ovRes.status}. Check your token.`);
         return;
       }
-      setOverview(await ovRes.json());
+      const ovData: QuotaOverview = await ovRes.json();
+      setOverview(ovData);
       if (convRes.ok) setConversations(await convRes.json());
       setIsLiveSynced(true);
+      setLiveMode(true);
+      setSyncMessage(`Connected! Loaded ${ovData.coverage.covered_conversations} chats (${(ovData.total_input_tokens + ovData.total_output_tokens).toLocaleString()} tokens).`);
     } catch {
       setIsLiveSynced(false);
-      setBackendError('Local backend is not running on 127.0.0.1:8000 yet. Preview mode stays active.');
+      setSyncMessage(null);
+      setBackendError('Local backend is not running on 127.0.0.1:8000 yet. Start it with start_all.bat (or keep using Demo Mode).');
     }
   }
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const urlTok = params.get('token')?.trim();
+    if (urlTok) {
+      setBearerToken(urlTok);
+      window.history.replaceState({}, '', window.location.pathname);
+      void syncFromLocalBackend(urlTok);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   async function handleApplySnapshot(e: React.FormEvent) {
     e.preventDefault();
@@ -220,7 +241,14 @@ export function App() {
       {/* Top Bar */}
       <header style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 16, marginBottom: 28 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-          <div className="neu-logo-badge" aria-hidden="true">AQ</div>
+          <div className="neu-logo-badge" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="14" r="10.5" stroke="var(--well)" strokeWidth="3" />
+              <path d="M6.5 18.5A9 9 0 1 1 21.5 18.5" stroke="var(--accent)" strokeWidth="3" strokeLinecap="round" />
+              <line x1="14" y1="14" x2="19.5" y2="8.5" stroke="var(--text)" strokeWidth="2.4" strokeLinecap="round" />
+              <circle cx="14" cy="14" r="2.2" fill="var(--accent)" />
+            </svg>
+          </div>
           <div>
             <strong style={{ fontSize: 16 }}>AI Quota Saver</strong>
             <div style={{ fontSize: 12, color: 'var(--muted)' }}>For Antigravity Chat on Windows</div>
@@ -603,6 +631,20 @@ export function App() {
               </div>
               <button type="button" className="neu-cta" onClick={() => void syncFromLocalBackend()}>Sync</button>
             </div>
+            {syncMessage && (
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+                <span className="neu-badge accent">{syncMessage}</span>
+                {isLiveSynced && (
+                  <button type="button" className="neu-btn-soft" onClick={() => setActiveTab('overview')}>
+                    View Live Overview <ArrowRight size={13} />
+                  </button>
+                )}
+              </div>
+            )}
+            {backendError && <div className="neu-badge accent">{backendError}</div>}
+            <p style={{ fontSize: 12, color: 'var(--muted)' }}>
+              Note: Antigravity Chat does not expose your 5h/7d % to third-party apps yet, so type those two % numbers in Overview once per session.
+            </p>
           </div>
         </section>
       )}
@@ -612,8 +654,11 @@ export function App() {
         <div className="grid-2" style={{ alignItems: 'center' }}>
           <div style={{ display: 'grid', gap: 14 }}>
             <div>
-              <span className="neu-badge accent">WHAT-IF SIMULATOR</span>
-              <h2 style={{ fontSize: 26, marginTop: 8 }}>Will your weekly quota survive today?</h2>
+              <span className="neu-badge accent">HOW MANY PROMPTS DO YOU HAVE LEFT?</span>
+              <h2 style={{ fontSize: 26, marginTop: 8 }}>Plan your prompts before you run out</h2>
+              <p style={{ fontSize: 13, color: 'var(--muted)', marginTop: 4 }}>
+                Slide how many prompts you plan to send each day. The dial estimates how long your <strong>{weeklyPct}%</strong> weekly quota will last.
+              </p>
             </div>
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
               <button
@@ -661,6 +706,12 @@ export function App() {
 
           <div style={{ display: 'grid', gap: 14, justifyItems: 'center' }}>
             <TickRunwayDial days={runwayDays} weeklyPct={weeklyPct} />
+            <div className="neu-well" style={{ width: '100%', textAlign: 'center', display: 'grid', gap: 4 }}>
+              <div style={{ fontSize: 12, fontWeight: 700, color: 'var(--accent-text)' }}>ESTIMATED PROMPTS REMAINING</div>
+              <div style={{ fontSize: 15, fontWeight: 700 }}>
+                ~{estBigTasksLeft} Big Tasks <span style={{ color: 'var(--muted)', fontWeight: 500 }}>or</span> ~{estQuickQuestionsLeft} Quick Questions
+              </div>
+            </div>
             <a href={`${GITHUB_REPO_URL}/releases`} target="_blank" rel="noreferrer" className="neu-cta">
               Get App & Docs on GitHub <ArrowUpRight size={16} />
             </a>
