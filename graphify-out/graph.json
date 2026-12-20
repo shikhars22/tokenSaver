@@ -90,7 +90,7 @@
       "source_file": "backend\\app\\main.py",
       "source_location": "L44",
       "id": "main_create_app",
-      "community": 8,
+      "community": 5,
       "norm_label": "create_app()"
     },
     {
@@ -117,7 +117,7 @@
       "source_file": "backend\\app\\models.py",
       "source_location": "L11",
       "id": "models_datanature",
-      "community": 5,
+      "community": 0,
       "norm_label": "datanature"
     },
     {
@@ -135,7 +135,7 @@
       "source_file": "",
       "source_location": "",
       "id": "enum",
-      "community": 1,
+      "community": 3,
       "norm_label": "enum"
     },
     {
@@ -144,7 +144,7 @@
       "source_file": "backend\\app\\models.py",
       "source_location": "L18",
       "id": "models_role",
-      "community": 1,
+      "community": 3,
       "norm_label": "role"
     },
     {
@@ -171,7 +171,7 @@
       "source_file": "backend\\app\\models.py",
       "source_location": "L34",
       "id": "models_quotabucket",
-      "community": 5,
+      "community": 0,
       "norm_label": "quotabucket"
     },
     {
@@ -252,7 +252,7 @@
       "source_file": "backend\\app\\security.py",
       "source_location": "L1",
       "id": "backend_app_security_py",
-      "community": 0,
+      "community": 3,
       "norm_label": "security.py"
     },
     {
@@ -261,7 +261,7 @@
       "source_file": "backend\\app\\security.py",
       "source_location": "L46",
       "id": "security_write_session_token_file",
-      "community": 8,
+      "community": 3,
       "norm_label": "write_session_token_file()"
     },
     {
@@ -279,7 +279,7 @@
       "source_file": "backend\\app\\security.py",
       "source_location": "L63",
       "id": "security_extract_host",
-      "community": 0,
+      "community": 3,
       "norm_label": "_extract_host()"
     },
     {
@@ -288,7 +288,7 @@
       "source_file": "backend\\app\\security.py",
       "source_location": "L71",
       "id": "security_check_host_and_origin",
-      "community": 0,
+      "community": 3,
       "norm_label": "check_host_and_origin()"
     },
     {
@@ -297,7 +297,7 @@
       "source_file": "backend\\app\\security.py",
       "source_location": "L85",
       "id": "security_require_auth",
-      "community": 0,
+      "community": 3,
       "norm_label": "require_auth()"
     },
     {
@@ -306,7 +306,7 @@
       "source_file": "backend\\app\\security.py",
       "source_location": "L96",
       "id": "security_require_permission",
-      "community": 0,
+      "community": 3,
       "norm_label": "require_permission()"
     },
     {
@@ -315,7 +315,7 @@
       "source_file": "backend\\app\\security.py",
       "source_location": "L105",
       "id": "security_contains_banned_endpoint",
-      "community": 4,
+      "community": 3,
       "norm_label": "contains_banned_endpoint()"
     },
     {
@@ -323,7 +323,7 @@
       "file_type": "rationale",
       "source_file": "backend\\app\\security.py",
       "source_location": "L1",
-      "community": 0,
+      "community": 3,
       "norm_label": "security hardening: localhost auth, host/origin allowlist, server-side rbac, and",
       "id": "security_rationale_1"
     },
@@ -332,7 +332,7 @@
       "file_type": "rationale",
       "source_file": "backend\\app\\security.py",
       "source_location": "L47",
-      "community": 8,
+      "community": 3,
       "norm_label": "write session token for local windows tray ipc.",
       "id": "security_rationale_47"
     },
@@ -350,7 +350,7 @@
       "file_type": "rationale",
       "source_file": "backend\\app\\security.py",
       "source_location": "L72",
-      "community": 0,
+      "community": 3,
       "norm_label": "return 403 jsonresponse on missing/untrusted host or untrusted origin.",
       "id": "security_rationale_72"
     },
@@ -359,7 +359,7 @@
       "file_type": "rationale",
       "source_file": "backend\\app\\security.py",
       "source_location": "L86",
-      "community": 0,
+      "community": 3,
       "norm_label": "verify per-session bearer token against server-side role registry.",
       "id": "security_rationale_86"
     },
@@ -368,7 +368,7 @@
       "file_type": "rationale",
       "source_file": "backend\\app\\security.py",
       "source_location": "L97",
-      "community": 0,
+      "community": 3,
       "norm_label": "enforce rbac permission matrix.",
       "id": "security_rationale_97"
     },
@@ -377,7 +377,7 @@
       "file_type": "rationale",
       "source_file": "backend\\app\\security.py",
       "source_location": "L106",
-      "community": 4,
+      "community": 3,
       "norm_label": "static guard helper for ci: detect unconditionally prohibited endpoints.",
       "id": "security_rationale_106"
     },
@@ -522,7 +522,7 @@
       "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
       "source_location": "L1",
       "id": "backend_app_adapters_agy_cli_adapter_py",
-      "community": 5,
+      "community": 0,
       "norm_label": "agy_cli_adapter.py"
     },
     {
@@ -531,7 +531,7 @@
       "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
       "source_location": "L12",
       "id": "agy_cli_adapter_agycliadapter",
-      "community": 5,
+      "community": 0,
       "norm_label": "agycliadapter"
     },
     {
@@ -540,7 +540,7 @@
       "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
       "source_location": "L18",
       "id": "agy_cli_adapter_agycliadapter_find_binary",
-      "community": 5,
+      "community": 0,
       "norm_label": ".find_binary()"
     },
     {
@@ -549,7 +549,7 @@
       "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
       "source_location": "L22",
       "id": "agy_cli_adapter_parse_pct",
-      "community": 5,
+      "community": 0,
       "norm_label": "_parse_pct()"
     },
     {
@@ -558,7 +558,7 @@
       "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
       "source_location": "L29",
       "id": "agy_cli_adapter_agycliadapter_fetch_quota_buckets",
-      "community": 5,
+      "community": 0,
       "norm_label": ".fetch_quota_buckets()"
     },
     {
@@ -566,7 +566,7 @@
       "file_type": "rationale",
       "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
       "source_location": "L1",
-      "community": 5,
+      "community": 0,
       "norm_label": "hardened optional adapter for official `agy usage --json` cli.",
       "id": "agy_cli_adapter_rationale_1"
     },
@@ -575,7 +575,7 @@
       "file_type": "rationale",
       "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
       "source_location": "L13",
-      "community": 5,
+      "community": 0,
       "norm_label": "runs `agy usage --json` with strict subprocess hardening and graceful fallback.",
       "id": "agy_cli_adapter_rationale_13"
     },
@@ -584,7 +584,7 @@
       "file_type": "rationale",
       "source_file": "backend\\app\\adapters\\agy_cli_adapter.py",
       "source_location": "L30",
-      "community": 5,
+      "community": 0,
       "norm_label": "return (agy_available, five_hour_bucket, weekly_bucket, warning).",
       "id": "agy_cli_adapter_rationale_30"
     },
@@ -594,7 +594,7 @@
       "source_file": "backend\\app\\adapters\\transcript_adapter.py",
       "source_location": "L1",
       "id": "backend_app_adapters_transcript_adapter_py",
-      "community": 0,
+      "community": 1,
       "norm_label": "transcript_adapter.py"
     },
     {
@@ -665,7 +665,7 @@
       "file_type": "rationale",
       "source_file": "backend\\app\\adapters\\transcript_adapter.py",
       "source_location": "L1",
-      "community": 0,
+      "community": 1,
       "norm_label": "read-only, version-guarded adapter for antigravity local files with streaming &",
       "id": "transcript_adapter_rationale_1"
     },
@@ -756,7 +756,7 @@
       "source_file": "backend\\tests\\test_suite.py",
       "source_location": "L1",
       "id": "backend_tests_test_suite_py",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_suite.py"
     },
     {
@@ -765,7 +765,7 @@
       "source_file": "backend\\tests\\test_suite.py",
       "source_location": "L27",
       "id": "test_suite_client_and_dirs",
-      "community": 8,
+      "community": 5,
       "norm_label": "client_and_dirs()"
     },
     {
@@ -774,7 +774,7 @@
       "source_file": "backend\\tests\\test_suite.py",
       "source_location": "L68",
       "id": "test_suite_auth_headers",
-      "community": 4,
+      "community": 5,
       "norm_label": "_auth_headers()"
     },
     {
@@ -783,7 +783,7 @@
       "source_file": "backend\\tests\\test_suite.py",
       "source_location": "L72",
       "id": "test_suite_test_health_auth_and_host_guard",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_health_auth_and_host_guard()"
     },
     {
@@ -792,7 +792,7 @@
       "source_file": "backend\\tests\\test_suite.py",
       "source_location": "L80",
       "id": "test_suite_test_rbac_viewer_cannot_delete_or_escalate_via_header",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_rbac_viewer_cannot_delete_or_escalate_via_header()"
     },
     {
@@ -801,7 +801,7 @@
       "source_file": "backend\\tests\\test_suite.py",
       "source_location": "L95",
       "id": "test_suite_test_overview_coverage_and_idempotent_ingestion",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_overview_coverage_and_idempotent_ingestion()"
     },
     {
@@ -810,7 +810,7 @@
       "source_file": "backend\\tests\\test_suite.py",
       "source_location": "L108",
       "id": "test_suite_test_manual_snapshot_and_wipe",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_manual_snapshot_and_wipe()"
     },
     {
@@ -819,7 +819,7 @@
       "source_file": "backend\\tests\\test_suite.py",
       "source_location": "L131",
       "id": "test_suite_test_schema_drift_circuit_breaker",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_schema_drift_circuit_breaker()"
     },
     {
@@ -828,7 +828,7 @@
       "source_file": "backend\\tests\\test_suite.py",
       "source_location": "L143",
       "id": "test_suite_test_secret_redaction_and_zero_non_loopback_egress",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_secret_redaction_and_zero_non_loopback_egress()"
     },
     {
@@ -837,7 +837,7 @@
       "source_file": "backend\\tests\\test_suite.py",
       "source_location": "L162",
       "id": "test_suite_test_tray_widget_loopback_validation",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_tray_widget_loopback_validation()"
     },
     {
@@ -846,7 +846,7 @@
       "source_file": "backend\\tests\\test_suite.py",
       "source_location": "L172",
       "id": "test_suite_test_prompt_optimizer_eval_suite",
-      "community": 4,
+      "community": 5,
       "norm_label": "test_prompt_optimizer_eval_suite()"
     },
     {
@@ -855,7 +855,7 @@
       "source_file": "backend\\tests\\test_suite.py",
       "source_location": "L194",
       "id": "test_suite_test_static_guard_no_banned_endpoints",
-      "community": 4,
+      "community": 3,
       "norm_label": "test_static_guard_no_banned_endpoints()"
     },
     {
@@ -863,7 +863,7 @@
       "file_type": "rationale",
       "source_file": "backend\\tests\\test_suite.py",
       "source_location": "L1",
-      "community": 4,
+      "community": 5,
       "norm_label": "automated backend test suite, security checks, and prompt optimizer evals.",
       "id": "test_suite_rationale_1"
     },
@@ -873,7 +873,7 @@
       "source_file": "frontend\\vite.config.ts",
       "source_location": "L1",
       "id": "frontend_vite_config_ts",
-      "community": 16,
+      "community": 15,
       "norm_label": "vite.config.ts"
     },
     {
@@ -882,44 +882,44 @@
       "source_file": "frontend\\src\\App.tsx",
       "source_location": "L1",
       "id": "frontend_src_app_tsx",
-      "community": 7,
+      "community": 6,
       "norm_label": "app.tsx"
     },
     {
       "label": "syncFromLocalBackend()",
       "file_type": "code",
-      "source_file": "frontend\\src\\App.tsx",
-      "source_location": "L46",
+      "source_file": "frontend\\versions\\v5\\App.tsx",
+      "source_location": "L80",
       "id": "app_syncfromlocalbackend",
-      "community": 7,
+      "community": 6,
       "norm_label": "syncfromlocalbackend()"
-    },
-    {
-      "label": "handleToggleMode()",
-      "file_type": "code",
-      "source_file": "frontend\\src\\App.tsx",
-      "source_location": "L74",
-      "id": "app_handletogglemode",
-      "community": 7,
-      "norm_label": "handletogglemode()"
     },
     {
       "label": "handleApplySnapshot()",
       "file_type": "code",
-      "source_file": "frontend\\src\\App.tsx",
-      "source_location": "L86",
+      "source_file": "frontend\\versions\\v5\\App.tsx",
+      "source_location": "L107",
       "id": "app_handleapplysnapshot",
-      "community": 7,
+      "community": 6,
       "norm_label": "handleapplysnapshot()"
     },
     {
       "label": "handleOptimize()",
       "file_type": "code",
-      "source_file": "frontend\\src\\App.tsx",
-      "source_location": "L137",
+      "source_file": "frontend\\versions\\v5\\App.tsx",
+      "source_location": "L155",
       "id": "app_handleoptimize",
-      "community": 7,
+      "community": 6,
       "norm_label": "handleoptimize()"
+    },
+    {
+      "label": "handleCopyImproved()",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v5\\App.tsx",
+      "source_location": "L203",
+      "id": "app_handlecopyimproved",
+      "community": 6,
+      "norm_label": "handlecopyimproved()"
     },
     {
       "label": "main.tsx",
@@ -927,7 +927,7 @@
       "source_file": "frontend\\src\\main.tsx",
       "source_location": "L1",
       "id": "frontend_src_main_tsx",
-      "community": 17,
+      "community": 16,
       "norm_label": "main.tsx"
     },
     {
@@ -936,7 +936,7 @@
       "source_file": "frontend\\src\\setupTests.ts",
       "source_location": "L1",
       "id": "frontend_src_setuptests_ts",
-      "community": 18,
+      "community": 17,
       "norm_label": "setuptests.ts"
     },
     {
@@ -945,7 +945,7 @@
       "source_file": "frontend\\src\\types.ts",
       "source_location": "L1",
       "id": "frontend_src_types_ts",
-      "community": 19,
+      "community": 18,
       "norm_label": "types.ts"
     },
     {
@@ -954,7 +954,7 @@
       "source_file": "frontend\\src\\components\\TactileControls.tsx",
       "source_location": "L1",
       "id": "frontend_src_components_tactilecontrols_tsx",
-      "community": 20,
+      "community": 19,
       "norm_label": "tactilecontrols.tsx"
     },
     {
@@ -963,7 +963,7 @@
       "source_file": "frontend\\src\\data\\demoData.ts",
       "source_location": "L1",
       "id": "frontend_src_data_demodata_ts",
-      "community": 21,
+      "community": 20,
       "norm_label": "demodata.ts"
     },
     {
@@ -972,8 +972,143 @@
       "source_file": "frontend\\src\\__tests__\\App.test.tsx",
       "source_location": "L1",
       "id": "frontend_src_tests_app_test_tsx",
-      "community": 22,
+      "community": 21,
       "norm_label": "app.test.tsx"
+    },
+    {
+      "label": "App.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v1\\App.tsx",
+      "source_location": "L1",
+      "id": "frontend_versions_v1_app_tsx",
+      "community": 6,
+      "norm_label": "app.tsx"
+    },
+    {
+      "label": "demoData.ts",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v1\\demoData.ts",
+      "source_location": "L1",
+      "id": "frontend_versions_v1_demodata_ts",
+      "community": 22,
+      "norm_label": "demodata.ts"
+    },
+    {
+      "label": "TactileControls.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v1\\TactileControls.tsx",
+      "source_location": "L1",
+      "id": "frontend_versions_v1_tactilecontrols_tsx",
+      "community": 23,
+      "norm_label": "tactilecontrols.tsx"
+    },
+    {
+      "label": "App.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v2\\App.tsx",
+      "source_location": "L1",
+      "id": "frontend_versions_v2_app_tsx",
+      "community": 6,
+      "norm_label": "app.tsx"
+    },
+    {
+      "label": "demoData.ts",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v2\\demoData.ts",
+      "source_location": "L1",
+      "id": "frontend_versions_v2_demodata_ts",
+      "community": 24,
+      "norm_label": "demodata.ts"
+    },
+    {
+      "label": "TactileControls.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v2\\TactileControls.tsx",
+      "source_location": "L1",
+      "id": "frontend_versions_v2_tactilecontrols_tsx",
+      "community": 25,
+      "norm_label": "tactilecontrols.tsx"
+    },
+    {
+      "label": "App.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v3\\App.tsx",
+      "source_location": "L1",
+      "id": "frontend_versions_v3_app_tsx",
+      "community": 6,
+      "norm_label": "app.tsx"
+    },
+    {
+      "label": "demoData.ts",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v3\\demoData.ts",
+      "source_location": "L1",
+      "id": "frontend_versions_v3_demodata_ts",
+      "community": 26,
+      "norm_label": "demodata.ts"
+    },
+    {
+      "label": "TactileControls.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v3\\TactileControls.tsx",
+      "source_location": "L1",
+      "id": "frontend_versions_v3_tactilecontrols_tsx",
+      "community": 27,
+      "norm_label": "tactilecontrols.tsx"
+    },
+    {
+      "label": "App.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v4\\App.tsx",
+      "source_location": "L1",
+      "id": "frontend_versions_v4_app_tsx",
+      "community": 6,
+      "norm_label": "app.tsx"
+    },
+    {
+      "label": "demoData.ts",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v4\\demoData.ts",
+      "source_location": "L1",
+      "id": "frontend_versions_v4_demodata_ts",
+      "community": 28,
+      "norm_label": "demodata.ts"
+    },
+    {
+      "label": "TactileControls.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v4\\TactileControls.tsx",
+      "source_location": "L1",
+      "id": "frontend_versions_v4_tactilecontrols_tsx",
+      "community": 29,
+      "norm_label": "tactilecontrols.tsx"
+    },
+    {
+      "label": "App.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v5\\App.tsx",
+      "source_location": "L1",
+      "id": "frontend_versions_v5_app_tsx",
+      "community": 6,
+      "norm_label": "app.tsx"
+    },
+    {
+      "label": "demoData.ts",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v5\\demoData.ts",
+      "source_location": "L1",
+      "id": "frontend_versions_v5_demodata_ts",
+      "community": 30,
+      "norm_label": "demodata.ts"
+    },
+    {
+      "label": "TactileControls.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\versions\\v5\\TactileControls.tsx",
+      "source_location": "L1",
+      "id": "frontend_versions_v5_tactilecontrols_tsx",
+      "community": 31,
+      "norm_label": "tactilecontrols.tsx"
     },
     {
       "label": "tray_app.py",
@@ -981,7 +1116,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L1",
       "id": "tray_widget_tray_app_py",
-      "community": 3,
+      "community": 4,
       "norm_label": "tray_app.py"
     },
     {
@@ -990,7 +1125,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L22",
       "id": "tray_app_validate_loopback_url",
-      "community": 4,
+      "community": 5,
       "norm_label": "_validate_loopback_url()"
     },
     {
@@ -999,7 +1134,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L35",
       "id": "tray_app_load_session_token",
-      "community": 3,
+      "community": 4,
       "norm_label": "_load_session_token()"
     },
     {
@@ -1008,7 +1143,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L45",
       "id": "tray_app_enable_windows_dpi_awareness",
-      "community": 3,
+      "community": 4,
       "norm_label": "_enable_windows_dpi_awareness()"
     },
     {
@@ -1017,7 +1152,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L52",
       "id": "tray_app_fetch_local_overview",
-      "community": 3,
+      "community": 4,
       "norm_label": "fetch_local_overview()"
     },
     {
@@ -1026,7 +1161,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L64",
       "id": "tray_app_create_tray_icon_image",
-      "community": 3,
+      "community": 4,
       "norm_label": "_create_tray_icon_image()"
     },
     {
@@ -1035,7 +1170,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L72",
       "id": "tray_app_miniwidgetwindow",
-      "community": 3,
+      "community": 4,
       "norm_label": "miniwidgetwindow"
     },
     {
@@ -1044,7 +1179,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L75",
       "id": "tray_app_miniwidgetwindow_init",
-      "community": 3,
+      "community": 4,
       "norm_label": ".__init__()"
     },
     {
@@ -1053,7 +1188,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L125",
       "id": "tray_app_miniwidgetwindow_refresh_async",
-      "community": 3,
+      "community": 4,
       "norm_label": ".refresh_async()"
     },
     {
@@ -1062,7 +1197,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L128",
       "id": "tray_app_miniwidgetwindow_refresh_worker",
-      "community": 3,
+      "community": 4,
       "norm_label": "._refresh_worker()"
     },
     {
@@ -1071,7 +1206,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L140",
       "id": "tray_app_miniwidgetwindow_apply_ui",
-      "community": 3,
+      "community": 4,
       "norm_label": "._apply_ui()"
     },
     {
@@ -1080,7 +1215,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L144",
       "id": "tray_app_miniwidgetwindow_quit",
-      "community": 3,
+      "community": 4,
       "norm_label": ".quit()"
     },
     {
@@ -1089,7 +1224,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L147",
       "id": "tray_app_miniwidgetwindow_run",
-      "community": 3,
+      "community": 4,
       "norm_label": ".run()"
     },
     {
@@ -1098,7 +1233,7 @@
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L151",
       "id": "tray_app_run_tray",
-      "community": 3,
+      "community": 4,
       "norm_label": "run_tray()"
     },
     {
@@ -1106,7 +1241,7 @@
       "file_type": "rationale",
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L1",
-      "community": 3,
+      "community": 4,
       "norm_label": "experience a \u2014 lightweight windows system tray & dpi-aware floating widget (<50",
       "id": "tray_app_rationale_1"
     },
@@ -1115,7 +1250,7 @@
       "file_type": "rationale",
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L53",
-      "community": 3,
+      "community": 4,
       "norm_label": "read overview strictly from loopback fastapi backend (zero non-loopback egress).",
       "id": "tray_app_rationale_53"
     },
@@ -1124,7 +1259,7 @@
       "file_type": "rationale",
       "source_file": "tray_widget\\tray_app.py",
       "source_location": "L73",
-      "community": 3,
+      "community": 4,
       "norm_label": "english-first, matte-black & safety-orange floating companion card.",
       "id": "tray_app_rationale_73"
     },
@@ -1150,7 +1285,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 10,
+      "community": 9,
       "norm_label": "discovery-only constraint (no implementation)",
       "id": "readme_discovery_only_constraint"
     },
@@ -1163,7 +1298,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 12,
+      "community": 11,
       "norm_label": "mandatory discovery sequence",
       "id": "readme_mandatory_sequence"
     },
@@ -1215,7 +1350,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 13,
+      "community": 12,
       "norm_label": "free public sources only constraint",
       "id": "00_product_manager_market_research_and_discovery_free_sources_constraint"
     },
@@ -1228,7 +1363,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 23,
+      "community": 32,
       "norm_label": "voice-of-customer evidence ledger (csv)",
       "id": "00_product_manager_market_research_and_discovery_evidence_ledger"
     },
@@ -1241,7 +1376,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 24,
+      "community": 33,
       "norm_label": "youtube best-practice watchlist (8-12 videos)",
       "id": "00_product_manager_market_research_and_discovery_youtube_watchlist"
     },
@@ -1254,7 +1389,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 25,
+      "community": 34,
       "norm_label": "target user segments & personas",
       "id": "00_product_manager_market_research_and_discovery_user_segments"
     },
@@ -1267,7 +1402,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 6,
+      "community": 7,
       "norm_label": "quota unpredictability & hidden buckets",
       "id": "00_product_manager_market_research_and_discovery_quota_unpredictability"
     },
@@ -1280,7 +1415,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 26,
+      "community": 35,
       "norm_label": "product positioning & mvp wedge options",
       "id": "00_product_manager_market_research_and_discovery_positioning_options"
     },
@@ -1293,7 +1428,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 27,
+      "community": 36,
       "norm_label": "quora automated access limitation",
       "id": "00_product_manager_market_research_and_discovery_quora_limitation"
     },
@@ -1332,7 +1467,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 6,
+      "community": 7,
       "norm_label": "ai usage guardian product vision",
       "id": "01_product_definition_and_requirements_ai_usage_guardian"
     },
@@ -1358,7 +1493,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 8,
       "norm_label": "measured vs estimated vs stale data distinction",
       "id": "01_product_definition_and_requirements_measured_vs_estimated"
     },
@@ -1371,7 +1506,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 6,
+      "community": 7,
       "norm_label": "experience a: windows desktop companion widget (wgt-001 to wgt-010)",
       "id": "01_product_definition_and_requirements_desktop_companion_widget"
     },
@@ -1384,7 +1519,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 6,
+      "community": 7,
       "norm_label": "experience b: central analytics dashboard (dash-001 to dash-010)",
       "id": "01_product_definition_and_requirements_central_analytics_dashboard"
     },
@@ -1397,7 +1532,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 6,
+      "community": 7,
       "norm_label": "capability c: goal-first prompt optimizer skill",
       "id": "01_product_definition_and_requirements_goal_first_prompt_optimizer"
     },
@@ -1410,7 +1545,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 8,
       "norm_label": "universal modular connector architecture",
       "id": "01_product_definition_and_requirements_modular_connector_architecture"
     },
@@ -1423,7 +1558,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 8,
       "norm_label": "common data model & provenance",
       "id": "01_product_definition_and_requirements_common_data_model"
     },
@@ -1436,7 +1571,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 10,
       "norm_label": "windows 16 gb ram no-gpu test environment",
       "id": "01_product_definition_and_requirements_windows_16gb_target"
     },
@@ -1462,7 +1597,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 10,
+      "community": 9,
       "norm_label": "reusable ui & skill candidates (ui ux pro max, stitch skills, superpowers, shadcn/ui)",
       "id": "01_product_definition_and_requirements_reusable_ui_skills"
     },
@@ -1501,7 +1636,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 28,
+      "community": 37,
       "norm_label": "read-only installed skill inventory & reuse plan",
       "id": "02_antigravity_discovery_assignment_skill_inventory"
     },
@@ -1514,7 +1649,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 10,
       "norm_label": "architecture alternatives comparison (tauri vs electron & fallbacks)",
       "id": "02_antigravity_discovery_assignment_architecture_alternatives"
     },
@@ -1527,7 +1662,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 29,
+      "community": 38,
       "norm_label": "multi-provider integration capability matrix",
       "id": "02_antigravity_discovery_assignment_integration_matrix"
     },
@@ -1540,7 +1675,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 6,
+      "community": 7,
       "norm_label": "prompt optimizer skill feasibility & invocation fallbacks",
       "id": "02_antigravity_discovery_assignment_prompt_optimizer_feasibility"
     },
@@ -1553,7 +1688,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 30,
+      "community": 39,
       "norm_label": "antigravity version recollection uncertainty (2.4.0 vs 2.40.0)",
       "id": "02_antigravity_discovery_assignment_version_uncertainty"
     },
@@ -1579,7 +1714,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 10,
       "norm_label": "multi-layer automated testing (unit, integration, e2e, ui, security, perf)",
       "id": "03_automated_testing_strategy_addendum_testing_layers"
     },
@@ -1592,7 +1727,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 13,
+      "community": 12,
       "norm_label": "simulated ai provider & antigravity connector fixtures",
       "id": "03_automated_testing_strategy_addendum_simulated_provider"
     },
@@ -1605,7 +1740,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 6,
+      "community": 7,
       "norm_label": "prompt optimizer rubric & semantic evaluation dataset",
       "id": "03_automated_testing_strategy_addendum_prompt_eval"
     },
@@ -1618,7 +1753,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 15,
+      "community": 13,
       "norm_label": "requirements-to-execution traceability matrix",
       "id": "03_automated_testing_strategy_addendum_traceability_matrix"
     },
@@ -1631,7 +1766,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 31,
+      "community": 40,
       "norm_label": "candidate testing tooling (pytest, playwright, vitest, hypothesis, ruff, mypy, github actions)",
       "id": "03_automated_testing_strategy_addendum_testing_tooling"
     },
@@ -1644,7 +1779,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 32,
+      "community": 41,
       "norm_label": "ci/cd & mandatory quality gates",
       "id": "03_automated_testing_strategy_addendum_ci_quality_gates"
     },
@@ -1670,7 +1805,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 10,
+      "community": 9,
       "norm_label": "google stitch iterative mockup workflow",
       "id": "04_ui_ux_and_google_stitch_workflow_google_stitch"
     },
@@ -1683,7 +1818,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 6,
+      "community": 7,
       "norm_label": "core screens inventory (overview, estimator, trends, timeline, health, widget)",
       "id": "04_ui_ux_and_google_stitch_workflow_screens_inventory"
     },
@@ -1696,7 +1831,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 8,
       "norm_label": "design system & explicit state requirements",
       "id": "04_ui_ux_and_google_stitch_workflow_design_system"
     },
@@ -1722,7 +1857,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 15,
+      "community": 13,
       "norm_label": "16-document build-ready documentation package",
       "id": "05_documentation_deliverables_and_approval_gates_build_ready_package"
     },
@@ -1735,7 +1870,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 33,
+      "community": 42,
       "norm_label": "4-party collaboration roles (user, antigravity, chatgpt, google stitch)",
       "id": "05_documentation_deliverables_and_approval_gates_collaboration_roles"
     },
@@ -1748,7 +1883,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 10,
+      "community": 9,
       "norm_label": "six approval gates (discovery to implementation)",
       "id": "05_documentation_deliverables_and_approval_gates_six_gates"
     },
@@ -1761,7 +1896,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 34,
+      "community": 43,
       "norm_label": "definition of done criteria",
       "id": "05_documentation_deliverables_and_approval_gates_definition_of_done"
     },
@@ -1787,7 +1922,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 12,
+      "community": 11,
       "norm_label": "antigravity kickoff & incremental review protocol",
       "id": "06_master_prompt_for_antigravity_kickoff_protocol"
     },
@@ -1800,7 +1935,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 35,
+      "community": 44,
       "norm_label": "contradiction detection & resolution rule",
       "id": "06_master_prompt_for_antigravity_contradiction_rule"
     },
@@ -1878,7 +2013,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 36,
+      "community": 45,
       "norm_label": "additional oss candidates (aiusage, antigravity usage monitor, langfuse, litellm, helicone)",
       "id": "07_open_source_and_existing_product_landscape_additional_candidates"
     },
@@ -1891,7 +2026,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 37,
+      "community": 46,
       "norm_label": "four reuse strategies & weighted evaluation matrix",
       "id": "07_open_source_and_existing_product_landscape_reuse_strategies"
     },
@@ -1930,7 +2065,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 38,
+      "community": 47,
       "norm_label": "target surface 2: claude desktop vs claude code ui",
       "id": "08_native_ui_interface_research_focus_claude_surfaces"
     },
@@ -1943,7 +2078,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 39,
+      "community": 48,
       "norm_label": "target surface 3: openai codex app interface",
       "id": "08_native_ui_interface_research_focus_codex_app"
     },
@@ -1969,7 +2104,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 40,
+      "community": 49,
       "norm_label": "comparative native ui deliverables & opportunity map",
       "id": "08_native_ui_interface_research_focus_comparative_deliverables"
     },
@@ -1982,7 +2117,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 41,
+      "community": 50,
       "norm_label": "native gui & companion leads (agent workbench, getusage.app)",
       "id": "08_native_ui_interface_research_focus_gui_leads"
     }
@@ -4500,7 +4635,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend\\src\\App.tsx",
-      "source_location": "L46",
+      "source_location": "L80",
       "weight": 1.0,
       "_src": "frontend_src_app_tsx",
       "_tgt": "app_syncfromlocalbackend",
@@ -4512,19 +4647,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend\\src\\App.tsx",
-      "source_location": "L74",
-      "weight": 1.0,
-      "_src": "frontend_src_app_tsx",
-      "_tgt": "app_handletogglemode",
-      "source": "frontend_src_app_tsx",
-      "target": "app_handletogglemode",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend\\src\\App.tsx",
-      "source_location": "L86",
+      "source_location": "L107",
       "weight": 1.0,
       "_src": "frontend_src_app_tsx",
       "_tgt": "app_handleapplysnapshot",
@@ -4536,7 +4659,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend\\src\\App.tsx",
-      "source_location": "L137",
+      "source_location": "L155",
       "weight": 1.0,
       "_src": "frontend_src_app_tsx",
       "_tgt": "app_handleoptimize",
@@ -4545,27 +4668,255 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "calls",
+      "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend\\src\\App.tsx",
-      "source_location": "L78",
+      "source_location": "L203",
       "weight": 1.0,
-      "_src": "app_handletogglemode",
-      "_tgt": "app_syncfromlocalbackend",
-      "source": "app_syncfromlocalbackend",
-      "target": "app_handletogglemode",
+      "_src": "frontend_src_app_tsx",
+      "_tgt": "app_handlecopyimproved",
+      "source": "frontend_src_app_tsx",
+      "target": "app_handlecopyimproved",
       "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "confidence": "EXTRACTED",
-      "source_file": "frontend\\src\\App.tsx",
-      "source_location": "L108",
+      "source_file": "frontend\\versions\\v5\\App.tsx",
+      "source_location": "L126",
       "weight": 1.0,
       "_src": "app_handleapplysnapshot",
       "_tgt": "app_syncfromlocalbackend",
       "source": "app_syncfromlocalbackend",
       "target": "app_handleapplysnapshot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v1\\App.tsx",
+      "source_location": "L45",
+      "weight": 1.0,
+      "_src": "frontend_versions_v1_app_tsx",
+      "_tgt": "app_syncfromlocalbackend",
+      "source": "app_syncfromlocalbackend",
+      "target": "frontend_versions_v1_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v2\\App.tsx",
+      "source_location": "L66",
+      "weight": 1.0,
+      "_src": "frontend_versions_v2_app_tsx",
+      "_tgt": "app_syncfromlocalbackend",
+      "source": "app_syncfromlocalbackend",
+      "target": "frontend_versions_v2_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v3\\App.tsx",
+      "source_location": "L70",
+      "weight": 1.0,
+      "_src": "frontend_versions_v3_app_tsx",
+      "_tgt": "app_syncfromlocalbackend",
+      "source": "app_syncfromlocalbackend",
+      "target": "frontend_versions_v3_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v4\\App.tsx",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_src": "frontend_versions_v4_app_tsx",
+      "_tgt": "app_syncfromlocalbackend",
+      "source": "app_syncfromlocalbackend",
+      "target": "frontend_versions_v4_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v5\\App.tsx",
+      "source_location": "L80",
+      "weight": 1.0,
+      "_src": "frontend_versions_v5_app_tsx",
+      "_tgt": "app_syncfromlocalbackend",
+      "source": "app_syncfromlocalbackend",
+      "target": "frontend_versions_v5_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v1\\App.tsx",
+      "source_location": "L69",
+      "weight": 1.0,
+      "_src": "frontend_versions_v1_app_tsx",
+      "_tgt": "app_handleapplysnapshot",
+      "source": "app_handleapplysnapshot",
+      "target": "frontend_versions_v1_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v2\\App.tsx",
+      "source_location": "L90",
+      "weight": 1.0,
+      "_src": "frontend_versions_v2_app_tsx",
+      "_tgt": "app_handleapplysnapshot",
+      "source": "app_handleapplysnapshot",
+      "target": "frontend_versions_v2_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v3\\App.tsx",
+      "source_location": "L94",
+      "weight": 1.0,
+      "_src": "frontend_versions_v3_app_tsx",
+      "_tgt": "app_handleapplysnapshot",
+      "source": "app_handleapplysnapshot",
+      "target": "frontend_versions_v3_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v4\\App.tsx",
+      "source_location": "L100",
+      "weight": 1.0,
+      "_src": "frontend_versions_v4_app_tsx",
+      "_tgt": "app_handleapplysnapshot",
+      "source": "app_handleapplysnapshot",
+      "target": "frontend_versions_v4_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v5\\App.tsx",
+      "source_location": "L107",
+      "weight": 1.0,
+      "_src": "frontend_versions_v5_app_tsx",
+      "_tgt": "app_handleapplysnapshot",
+      "source": "app_handleapplysnapshot",
+      "target": "frontend_versions_v5_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v1\\App.tsx",
+      "source_location": "L105",
+      "weight": 1.0,
+      "_src": "frontend_versions_v1_app_tsx",
+      "_tgt": "app_handleoptimize",
+      "source": "app_handleoptimize",
+      "target": "frontend_versions_v1_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v2\\App.tsx",
+      "source_location": "L138",
+      "weight": 1.0,
+      "_src": "frontend_versions_v2_app_tsx",
+      "_tgt": "app_handleoptimize",
+      "source": "app_handleoptimize",
+      "target": "frontend_versions_v2_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v3\\App.tsx",
+      "source_location": "L142",
+      "weight": 1.0,
+      "_src": "frontend_versions_v3_app_tsx",
+      "_tgt": "app_handleoptimize",
+      "source": "app_handleoptimize",
+      "target": "frontend_versions_v3_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v4\\App.tsx",
+      "source_location": "L148",
+      "weight": 1.0,
+      "_src": "frontend_versions_v4_app_tsx",
+      "_tgt": "app_handleoptimize",
+      "source": "app_handleoptimize",
+      "target": "frontend_versions_v4_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v5\\App.tsx",
+      "source_location": "L155",
+      "weight": 1.0,
+      "_src": "frontend_versions_v5_app_tsx",
+      "_tgt": "app_handleoptimize",
+      "source": "app_handleoptimize",
+      "target": "frontend_versions_v5_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v2\\App.tsx",
+      "source_location": "L186",
+      "weight": 1.0,
+      "_src": "frontend_versions_v2_app_tsx",
+      "_tgt": "app_handlecopyimproved",
+      "source": "app_handlecopyimproved",
+      "target": "frontend_versions_v2_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v3\\App.tsx",
+      "source_location": "L190",
+      "weight": 1.0,
+      "_src": "frontend_versions_v3_app_tsx",
+      "_tgt": "app_handlecopyimproved",
+      "source": "app_handlecopyimproved",
+      "target": "frontend_versions_v3_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v4\\App.tsx",
+      "source_location": "L196",
+      "weight": 1.0,
+      "_src": "frontend_versions_v4_app_tsx",
+      "_tgt": "app_handlecopyimproved",
+      "source": "app_handlecopyimproved",
+      "target": "frontend_versions_v4_app_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\versions\\v5\\App.tsx",
+      "source_location": "L203",
+      "weight": 1.0,
+      "_src": "frontend_versions_v5_app_tsx",
+      "_tgt": "app_handlecopyimproved",
+      "source": "app_handlecopyimproved",
+      "target": "frontend_versions_v5_app_tsx",
       "confidence_score": 1.0
     },
     {

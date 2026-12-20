@@ -2,32 +2,39 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import App from '../App';
 
-describe('AI Quota Saver UI', () => {
-  it('renders hero, coverage disclosure, and exploded view layers', () => {
+describe('AI Quota Saver v2 Neumorphic Light + Dark UI', () => {
+  it('renders plain-human hero, interactive 3-slide walkthrough, and Light/Dark toggle', () => {
     render(<App />);
-    expect(screen.getByText(/Never lose Antigravity/i)).toBeInTheDocument();
-    expect(screen.getByText(/Coverage: 13 \/ 54 conversations \(24.1%\)/i)).toBeInTheDocument();
-    expect(screen.getByText(/Visible Prompt/i)).toBeInTheDocument();
-    expect(screen.getByText(/5-Hour vs\. 7-Day Quota State/i)).toBeInTheDocument();
+    expect(screen.getByText(/Know when your Antigravity quota will run out/i)).toBeInTheDocument();
+    expect(screen.getByText(/THE 5-HOUR ILLUSION/i)).toBeInTheDocument();
+
+    fireEvent.click(screen.getByLabelText(/Next slide/i));
+    expect(screen.getByText(/THE HIDDEN 7-DAY CEILING/i)).toBeInTheDocument();
+
+    const toggle = screen.getByRole('switch');
+    expect(document.documentElement.getAttribute('data-theme')).toBe('light');
+    fireEvent.click(toggle);
+    expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
   });
 
-  it('runs Goal-First Prompt Optimizer with simple-task bypass and scoped output', () => {
+  it('runs Prompt Helper with sample chips, copy button, and simple-question bypass', () => {
     render(<App />);
-    fireEvent.click(screen.getByRole('button', { name: /Optimizer/i }));
-    fireEvent.click(screen.getByRole('button', { name: /Refine Prompt/i }));
-    expect(screen.getByText(/Scoped Execution Plan/i)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Prompt Helper/i }));
+    fireEvent.click(screen.getByRole('button', { name: /Try: Vague repo fix/i }));
+    expect(screen.getByText(/Scoped Plan Ready/i)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Copy Prompt/i })).toBeInTheDocument();
 
-    const textarea = screen.getByLabelText(/Draft Prompt/i);
-    fireEvent.change(textarea, { target: { value: 'What is FastAPI?' } });
-    fireEvent.click(screen.getByRole('button', { name: /Refine Prompt/i }));
-    expect(screen.getByText(/Simple-Task Bypass Active/i)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Try: Quick question/i }));
+    expect(screen.getByText(/Simple Question — Kept Short/i)).toBeInTheDocument();
   });
 
-  it('renders all 4 training modules and does not advertise deferred Claude/Codex as active', () => {
+  it('renders Simple Guide master-detail and TickRunwayDial with preset buttons', () => {
     render(<App />);
-    fireEvent.click(screen.getByRole('button', { name: /Docs & Trainings/i }));
-    expect(screen.getByText(/Interactive Walkthroughs & Video Scripts/i)).toBeInTheDocument();
-    expect(screen.getByText(/AI Pro 5h-vs-Weekly Optimization Playbook/i)).toBeInTheDocument();
-    expect(screen.queryByText(/Claude Code Active/i)).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Simple Guide/i }));
+    expect(screen.getByText(/Beat the 5-Hour vs\. 7-Day Trap/i)).toBeInTheDocument();
+    expect(screen.getByText(/~1\.1d/i)).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: /Light Day/i }));
+    expect(screen.getByText(/~3\.9d/i)).toBeInTheDocument();
   });
 });
